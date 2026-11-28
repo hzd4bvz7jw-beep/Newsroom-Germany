@@ -1,6 +1,30 @@
 {
   "de": [
     {
+      "title": "Ein mächtiger Gegner von Superman kehrt jetzt nach 25 Jahren zurück, hat die Kraft eines Urknalls",
+      "link": "https://mein-mmo.de/superman-gegner-loescht-universum-aus/",
+      "pubDate": "28.11.2026 um 20:36 Uhr",
+      "timestamp": 1795898218.0,
+      "source": "Mein-MMO",
+      "summary": "Superman stellt sich regelmäßig übermächtigen Feinden, doch für einen, stellt die Vernichtung ganzer Universen kein Problem dar. Der Beitrag Ein mächt..."
+    },
+    {
+      "title": "OLED Engine 2.0: Windows-Tool dimmt Lebensbalken und Minimap",
+      "link": "https://www.computerbase.de/news/apps/oled-engine-2-0-kostenloses-windows-tool-soll-burn-in-vorbeugen.100579/",
+      "pubDate": "28.11.2026 um 21:22 Uhr",
+      "timestamp": 1795897320.0,
+      "source": "ComputerBase",
+      "summary": "Lebensbalken, Minimap oder die Symbolleisten des täglich genutzten Browsers: Mit OLED Engine 2.0 lassen sich einzelne Bildbereiche gezielt abdunkeln. ..."
+    },
+    {
+      "title": "Fortnite lüftet bald das Geheimnis um Captain X – zum Ende von Kapitel 7 gibt es obendrein gratis Loot",
+      "link": "https://mein-mmo.de/fortnite-out-of-time-event/",
+      "pubDate": "28.11.2026 um 20:00 Uhr",
+      "timestamp": 1795896000.0,
+      "source": "Mein-MMO",
+      "summary": "Der mysteriöse Captain X wird am 5. Dezember demaskiert und das scheinbar Standesgemäß mit Musik und gratis Loot. Der Beitrag Fortnite lüftet bald das..."
+    },
+    {
       "title": "Erst im September erschienen, jetzt um die Hälfte günstiger: Fußballsimulation EA Sports FC 27 zum Tiefpreis am Black Friday",
       "link": "https://mein-mmo.de/im-september-erschienen-jetzt-die-haelfte-guenstiger-fussballsimulation-ea-sports-fc-27-tiefpreis-black-friday/",
       "pubDate": "28.11.2026 um 16:33 Uhr",
@@ -31,14 +55,6 @@
       "timestamp": 1795881270.0,
       "source": "PlayCentral",
       "summary": "Blizzard nimmt dem Barbaren in Diablo 4 noch vor dem Start von Saison 16 seine vorübergehende Unsterblichkeit. Im öffentlichen Testrealm konnten mehre..."
-    },
-    {
-      "title": "Ein mächtiger Gegner von Superman löscht das Universum mit einem Schlag aus, kehrt jetzt nach 25 Jahren zurück",
-      "link": "https://mein-mmo.de/superman-gegner-loescht-universum-aus/",
-      "pubDate": "28.11.2026 um 15:45 Uhr",
-      "timestamp": 1795880700.0,
-      "source": "Mein-MMO",
-      "summary": "Superman stellt sich regelmäßig übermächtigen Feinden, doch für einen, stellt die Vernichtung ganzer Universen kein Problem dar. Der Beitrag Ein mächt..."
     },
     {
       "title": "Hardware-Bäckerei: Bei Thermal Grizzly kommen CPUs in den Ofen",
@@ -127,168 +143,152 @@
       "timestamp": 1795866040.0,
       "source": "Eurogamer.de News",
       "summary": "Crunch ist leider kein neuer Begriff in der Welt der Videospiele. Meistens bedeutet es Unmengen an &Uuml;berstunden und dass Freizeit quasi nicht mehr..."
-    },
-    {
-      "title": "GTA 6 auf dem Mac: Inoffizieller Port läuft mit knapp 5 FPS auf Apple Silicon",
-      "link": "https://www.computerbase.de/news/gaming/gta-6-auf-dem-mac-inoffizieller-port-laeuft-mit-knapp-5-fps-auf-apple-silicon.100575/",
-      "pubDate": "28.11.2026 um 12:00 Uhr",
-      "timestamp": 1795863600.0,
-      "source": "ComputerBase",
-      "summary": "Nachdem die Entwicklung eines inoffiziellen Ports von GTA 6 auf dem PC stark an Fahrt aufgenommen hat, gibt es erste Projekte bereits für den Mac. Mit..."
-    },
-    {
-      "title": "Cyberpunk 2077 nutzte Handy Nachrichten nach Vorbild von Persona 5 für mehr Tiefe im Spiel",
-      "link": "https://www.eurogamer.de/cyberpunk-2077-textnachrichten-vorbild-persona-5",
-      "pubDate": "28.11.2026 um 10:35 Uhr",
-      "timestamp": 1795862150.0,
-      "source": "Eurogamer.de News",
-      "summary": "Es gibt viel zu sehen und zu erleben in Night City, doch ausgerechnet ein Feature aus Persona 5 hat die Welt gepr&auml;gt. In den sozialen Medien erkl..."
     }
   ],
   "int": [
     {
-      "title": "Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date",
-      "link": "https://www.rockpapershotgun.com/warframe-is-ready-to-welcome-you-to-its-second-solar-system-as-its-big-free-tau-update-gets-an-early-december-release-date",
-      "pubDate": "28.11.2026 um 17:47 Uhr",
-      "timestamp": 1795888070.0,
+      "title": "Steam's 20th Best-Rated Game Ever Is a Free Stealth Sim You've Never Played",
+      "link": "https://www.polygon.com/werecleaner-steam-free-stealth-game/",
+      "pubDate": "28.11.2026 um 23:00 Uhr",
+      "timestamp": 1795906817.0,
+      "source": "Polygon.com",
+      "summary": "The WereCleaner is the 20th highest rated game on Steam, but chances are you haven't played it. Oh, and it's also free."
+    },
+    {
+      "title": "Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more",
+      "link": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
+      "pubDate": "28.11.2026 um 22:52 Uhr",
+      "timestamp": 1795906320.0,
       "source": "Rock Paper Shotgun News",
-      "summary": "Warframe continues to be a game that whenever I hear it's getting a new anything I just think, \"wow, that thing's still going!\" Not in a \"why would an..."
+      "summary": "Another Subnautica 2 update is on the way! You've likely seen bits and pieces of it teased here and there, notably the new mech suit that's a revamp o..."
     },
     {
-      "title": "This RTX 5070 gaming laptop just dropped in price again for Cyber Monday – Ryzen 7, 1 TB SSD, and 16 GB of DDR5",
-      "link": "https://www.pcgamer.com/hardware/gaming-laptops/forget-the-turkey-the-best-thing-on-your-plate-this-thanksgiving-is-this-rtx-5070-laptop-for-just-usd1-299/",
-      "pubDate": "28.11.2026 um 17:37 Uhr",
-      "timestamp": 1795887420.0,
-      "source": "PCGamer latest",
-      "summary": "It's actually cheaper now than it was over Black Friday."
+      "title": "Ginuwine Drops AI-Made Beat-Em-Up About Breaking Into Sony And Stealing His Masters",
+      "link": "https://kotaku.com/ginuwine-drops-ai-made-beat-em-up-about-breaking-into-sony-and-stealing-his-masters-2001001584",
+      "pubDate": "28.11.2026 um 22:26 Uhr",
+      "timestamp": 1795904802.0,
+      "source": "Kotaku",
+      "summary": "My Ride: The Ginuwine Story Game is no Streets of Rage I'll say that much"
     },
     {
-      "title": "Persona Studio Director Wants Younger Developers To Help Shape Persona 6",
-      "link": "https://www.polygon.com/persona-6-next-generation-of-devs/",
-      "pubDate": "28.11.2026 um 17:21 Uhr",
-      "timestamp": 1795886503.0,
+      "title": "Fortnite Officially Teases Its Biggest Live Event Yet with Surprise Guest",
+      "link": "https://www.polygon.com/fortnite-out-of-time-event-teaser-captain-x-reveal/",
+      "pubDate": "28.11.2026 um 22:15 Uhr",
+      "timestamp": 1795904138.0,
       "source": "Polygon.com",
-      "summary": "Kazuhisa Wada hopes future generations of developers can give Persona 6 and other titles 'their own spin and their own flavor'"
+      "summary": "Epic Games will reveal the identity of Captain X before he performs a one-of-a-kind live show during Fortnite's Out of Time event."
     },
     {
-      "title": "58-Years Later, 'Blade Runner' Finally Adapts Philip K. Dick’s Weirdest Idea From the Book",
-      "link": "https://www.polygon.com/blade-runner-2099-showrunner-interview/",
-      "pubDate": "28.11.2026 um 17:01 Uhr",
-      "timestamp": 1795885278.0,
-      "source": "Polygon.com",
-      "summary": "“His mind was so incredible and so rich”"
+      "title": "The XGIMI Horizon Pro 30 4K Laser Projector Is $600 Off During Black Friday",
+      "link": "https://www.ign.com/articles/xgimi-horizon-pro-30-4k-laser-projector-deal-black-friday-sale-2026",
+      "pubDate": "28.11.2026 um 22:15 Uhr",
+      "timestamp": 1795904100.0,
+      "source": "IGN All",
+      "summary": "It's a pretty good alternative to a 100\" TV."
     },
     {
-      "title": "Do you think 3-4 hour long MMO dungeons should make a comeback?",
-      "link": "https://www.pcgamer.com/games/mmo/do-you-think-3-4-hour-long-mmo-dungeons-should-make-a-comeback/",
-      "pubDate": "28.11.2026 um 17:00 Uhr",
-      "timestamp": 1795885200.0,
-      "source": "PCGamer latest",
-      "summary": "After 4 hours in Blackrock Depths, I'm not sure anymore."
+      "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
+      "link": "https://www.ign.com/articles/sony-playstation-dualsense-edge-controller-deal-black-friday-sale-2026",
+      "pubDate": "28.11.2026 um 22:10 Uhr",
+      "timestamp": 1795903800.0,
+      "source": "IGN All",
+      "summary": "Worth it for Grand Theft Auto 6."
     },
     {
-      "title": "The Botanist and the Translator is a planet-wide plant mystery puzzle game published by Team Cherry and made by Hollow Knight: Silksong's own Hornet",
-      "link": "https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet",
-      "pubDate": "28.11.2026 um 16:52 Uhr",
-      "timestamp": 1795884730.0,
+      "title": "Save 10% Off the New Xbox Nano Retro-Inspired Gamepad-Style Wireless Controller for Black Friday",
+      "link": "https://www.ign.com/articles/xbox-nano-controller-deal-black-friday-sale-2026",
+      "pubDate": "28.11.2026 um 22:00 Uhr",
+      "timestamp": 1795903200.0,
+      "source": "IGN All",
+      "summary": "Bigger isn't always better."
+    },
+    {
+      "title": "Alienware Makes Some of the Best OLED Gaming Monitors Around and They're All on Sale for Black Friday",
+      "link": "https://www.ign.com/articles/alienware-gaming-monitor-deals-black-friday-sale-2026",
+      "pubDate": "28.11.2026 um 21:50 Uhr",
+      "timestamp": 1795902600.0,
+      "source": "IGN All",
+      "summary": "Backed by a 3 year warranty that covers OLED burn-in."
+    },
+    {
+      "title": "Save $100 Off the Apple MacBook Neo Laptop for Black Friday, Drops Back Down to Pre-Price Hike MSRP",
+      "link": "https://www.ign.com/articles/apple-macbook-neo-laptop-deal-black-friday-2026",
+      "pubDate": "28.11.2026 um 21:50 Uhr",
+      "timestamp": 1795902600.0,
+      "source": "IGN All",
+      "summary": ""
+    },
+    {
+      "title": "While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang",
+      "link": "https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang",
+      "pubDate": "28.11.2026 um 21:26 Uhr",
+      "timestamp": 1795901200.0,
       "source": "Rock Paper Shotgun News",
-      "summary": "It's been a little over a year since Hollow Knight: Silksong launched after an eon of comments on Nintendo Directs asking \"SILKSONG???\", and now yeste..."
+      "summary": "A certain Toby Fox is obviously a bit of a trickster in many ways, at least certainly when it comes to how he dishes out the story for Deltarune to hi..."
     },
     {
-      "title": "GTA 6's Long Development Cycle Even Made Rockstar Question If It Would Ever Launch",
-      "link": "https://www.polygon.com/gta-6-rockstar-questioning-launch/",
-      "pubDate": "28.11.2026 um 16:40 Uhr",
-      "timestamp": 1795884006.0,
-      "source": "Polygon.com",
-      "summary": "Rockstar's Rob Nelson admitted that some within studio felt like GTA 6's launch day would never come"
-    },
-    {
-      "title": "Call of Duty movie will \"probably\" feature Captain Price",
-      "link": "https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg",
-      "pubDate": "28.11.2026 um 16:33 Uhr",
-      "timestamp": 1795883620.0,
-      "source": "Eurogamer.net News",
-      "summary": "Captain Price will \"probably\" pop up in the upcoming Call of Duty film. Read more"
-    },
-    {
-      "title": "Don’t Snooze on These Sleeping Pokémon Plushies, Now 50% Off for Black Friday Weekend",
-      "link": "https://www.ign.com/articles/sleeping-pokemon-plushies-deal-black-friday-2026",
-      "pubDate": "28.11.2026 um 16:17 Uhr",
-      "timestamp": 1795882620.0,
+      "title": "Sebastian Stan Says Thunderbolts 'Felt Like a Success' Because It 'Had More Nuance' Than Recent MCU Movies",
+      "link": "https://www.ign.com/articles/sebastian-stan-says-thunderbolts-felt-like-a-success-because-it-had-more-nuance-than-recent-mcu-movies",
+      "pubDate": "28.11.2026 um 21:26 Uhr",
+      "timestamp": 1795901169.0,
       "source": "IGN All",
-      "summary": "Gotta catch some Zzzs!"
+      "summary": "Sebastian Stan has said Thunderbolts* had \"more nuance\" than other recent MCU movies after the film struggled to perform in theaters."
     },
     {
-      "title": "So, Did GTA 6 Live up to the Hype?",
-      "link": "https://www.polygon.com/gta-6-launch-week-expectations/",
-      "pubDate": "28.11.2026 um 16:01 Uhr",
-      "timestamp": 1795881678.0,
-      "source": "Polygon.com",
-      "summary": "Grand Theft Auto 6 was hyped up for 13 years, and Rockstar just might have actually delivered on the impossible expectations."
-    },
-    {
-      "title": "GTA 6 has successfully done what only one other game has ever managed: a good nightclub",
-      "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-has-successfully-done-what-only-one-other-game-has-ever-managed-a-good-nightclub/",
-      "pubDate": "28.11.2026 um 16:00 Uhr",
-      "timestamp": 1795881600.0,
-      "source": "PCGamer latest",
-      "summary": "I'm obsessed with Leonida's nightlife."
-    },
-    {
-      "title": "Xbox players Angry They Aren't Getting The Next Official Yooka-Laylee Release",
-      "link": "https://www.polygon.com/yooka-laylee-and-the-impossible-lair-no-xbox-port/",
-      "pubDate": "28.11.2026 um 15:34 Uhr",
-      "timestamp": 1795880068.0,
-      "source": "Polygon.com",
-      "summary": "Yooka-Laylee and the Impossible Lair: Definitive Edition is not coming to Xbox consoles"
-    },
-    {
-      "title": "The Past, Present, and Future of Persona with P-Studio Head Kazuhisa Wada | IGN30 Interview",
-      "link": "https://www.ign.com/articles/the-past-present-and-future-of-persona-with-kazuhisa-wada-ign30-interview",
-      "pubDate": "28.11.2026 um 15:18 Uhr",
-      "timestamp": 1795879120.0,
+      "title": "The Nintendo Switch 2 \"Choose Your Game\" Bundle Is Back in Stock for Black Friday",
+      "link": "https://www.ign.com/articles/nintendo-switch-2-choose-your-game-console-deal-black-friday-sale-2026",
+      "pubDate": "28.11.2026 um 21:25 Uhr",
+      "timestamp": 1795901100.0,
       "source": "IGN All",
-      "summary": "From Persona 3 saving Atlus to empowering younger developers, Wada-san tells us his story of coming up through the ranks and leading the Persona serie..."
+      "summary": "Choose between Pokemon Pokopia, Donkey Kong Banana, and Mario Kart World."
     },
     {
-      "title": "The Imagine Dragons capture-the-flag game, Last Flag, is one of the most innovative shooters of 2026 and deserved better",
-      "link": "https://www.pcgamer.com/games/third-person-shooter/the-imagine-dragons-capture-the-flag-game-last-flag-is-one-of-the-most-innovative-shooters-of-2026-and-deserved-better/",
-      "pubDate": "28.11.2026 um 15:00 Uhr",
-      "timestamp": 1795878000.0,
+      "title": "The New Solos AirGo™ V2 Glasses Are 20% Off for Black Friday",
+      "link": "https://www.ign.com/articles/solos-airgo-v2-smart-glasses",
+      "pubDate": "28.11.2026 um 21:20 Uhr",
+      "timestamp": 1795900800.0,
+      "source": "IGN All",
+      "summary": "For those interested in exploring stylish smart glasses of the future, the Solos lineup is setup for making every day a bit easier, via meeting remind..."
+    },
+    {
+      "title": "Skate Ending Seasonal Updates, Live-Service Passes, In-Game Currency And Other Live-Service Staples",
+      "link": "https://kotaku.com/skate-ending-seasonal-updates-live-service-passes-in-game-currency-and-other-live-service-staples-2001001580",
+      "pubDate": "28.11.2026 um 21:08 Uhr",
+      "timestamp": 1795900129.0,
+      "source": "Kotaku",
+      "summary": "Developer Full Circle says the Early Access game will still receive support, but are seeking a more 'agile' approach to updates"
+    },
+    {
+      "title": "Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'",
+      "link": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
+      "pubDate": "28.11.2026 um 20:46 Uhr",
+      "timestamp": 1795898781.0,
       "source": "PCGamer latest",
-      "summary": "Night Street Games' team-based shooter may not be perfect, but it is pretty clever."
+      "summary": "Rockstar North co-studio head Rob Nelson said it was designed for players who choose to engage with it."
     },
     {
-      "title": "Queen's Domain review: The finest metroidvania ever made",
-      "link": "https://www.pcgamer.com/games/rpg/queens-domain-review/",
-      "pubDate": "28.11.2026 um 15:00 Uhr",
-      "timestamp": 1795878000.0,
-      "source": "PCGamer latest",
-      "summary": "50 hours, four endings, and 52 achievements of pure videogames."
-    },
-    {
-      "title": "Marvel Snap's Black Friday Deal Went Terribly Wrong",
-      "link": "https://www.polygon.com/marvel-snap-black-friday-deal-problem/",
-      "pubDate": "28.11.2026 um 14:50 Uhr",
-      "timestamp": 1795877451.0,
+      "title": "Fortnite Pirate Shop Token Gets Highest Odds Yet Ahead of End of Chapter Live Event",
+      "link": "https://www.polygon.com/fortnite-pirate-shop-token-odd-boost-out-of-time-event/",
+      "pubDate": "28.11.2026 um 20:00 Uhr",
+      "timestamp": 1795896017.0,
       "source": "Polygon.com",
-      "summary": "Marvel Snap's anticipated Black Friday discounts didn't happen for most players"
+      "summary": "As Chapter 7 reaches the end, Epic Games will give Fortnite players a final chance to nab the Pirate Shop Access token with its best drop rate yet."
     },
     {
-      "title": "GTA 6 took so long partly because devs \"took months\" to animate characters with their hands full",
-      "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-took-so-long-partly-because-rockstar-took-months-to-animate-characters-with-their-hands-full-but-darn-it-it-matters/",
-      "pubDate": "28.11.2026 um 14:50 Uhr",
-      "timestamp": 1795877449.0,
+      "title": "Fortnite Out of Time event will give everyone a Gold skin that's even rarer than the Pirate Token",
+      "link": "https://www.gamesradar.com/games/fortnite/fortnite-out-of-time-event-will-give-everyone-a-solid-gold-skin-thats-even-rarer-than-the-pirate-token/",
+      "pubDate": "28.11.2026 um 20:00 Uhr",
+      "timestamp": 1795896000.0,
       "source": "Latest from GamesRadar+",
-      "summary": "\"A massive pain\""
+      "summary": "But you won't be able to pick which one you get"
     },
     {
-      "title": "Team Ninja producer says the Nioh studio uses AI 'to streamline certain workflows', but insists 'deciding how to craft the game and what makes it enjoyable must be done by humans'",
-      "link": "https://www.pcgamer.com/gaming-industry/game-development/team-ninja-producer-says-the-nioh-studio-uses-ai-to-streamline-certain-workflows-but-insists-deciding-how-to-craft-the-game-and-what-makes-it-enjoyable-must-be-done-by-humans/",
-      "pubDate": "28.11.2026 um 14:07 Uhr",
-      "timestamp": 1795874857.0,
-      "source": "PCGamer latest",
-      "summary": "\"Using AI itself should never be the goal.\""
+      "title": "2026's Best Silksong Replacement Is Officially A Hit On Steam",
+      "link": "https://www.polygon.com/well-dweller-silksong-replacement/",
+      "pubDate": "28.11.2026 um 19:12 Uhr",
+      "timestamp": 1795893162.0,
+      "source": "Polygon.com",
+      "summary": "Well Dweller has become one of the best Metroidvanias of 2026, and is a must-play for fans of the genre."
     }
   ],
   "sim": [
