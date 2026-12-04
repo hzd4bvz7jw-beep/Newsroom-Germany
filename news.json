@@ -1,12 +1,140 @@
 {
   "de": [
     {
-      "title": "Final Fantasy XIV: Brief des Produzenten 94 – Zusammenfassung, Inhalte, Neuerungen und mehr im Live-Ticker auf Deutsch",
+      "title": "Nova Lake: Intels 52-Kern-Flaggschiff soll 4990X BFC heißen",
+      "link": "https://www.computerbase.de/news/prozessoren/nova-lake-intels-52-kern-flaggschiff-soll-4990x-bfc-heissen.100682/",
+      "pubDate": "04.12.2026 um 21:02 Uhr",
+      "timestamp": 1796414520.0,
+      "source": "ComputerBase",
+      "summary": "Gestaffelt wird Intel Nova Lake nächstes Jahr an den Start gehen. Das Startaufgebot ist nahezu schon bekannt, doch zu den später folgenden Flaggschiff..."
+    },
+    {
+      "title": "Blind Descent: Sci-Fi-Survivalspiel schickt Spieler in den Mars",
+      "link": "https://www.computerbase.de/news/gaming/blind-descent-sci-fi-survivalspiel-schickt-spieler-in-den-mars.100681/",
+      "pubDate": "04.12.2026 um 19:13 Uhr",
+      "timestamp": 1796407980.0,
+      "source": "ComputerBase",
+      "summary": "Blind Descent ist auf Steam, auf GOG und im Epic Games Store in den Early Access gestartet. Das Sci-Fi-Survival-Spiel des türkischen Entwicklers Pokuc..."
+    },
+    {
+      "title": "Mehr Speicherplatz: KI beschleunigt Suche nach neuem Material für HDDs",
+      "link": "https://www.computerbase.de/news/storage/mehr-speicherplatz-ki-beschleunigt-suche-nach-neuem-material-fuer-hdds.100679/",
+      "pubDate": "04.12.2026 um 18:30 Uhr",
+      "timestamp": 1796405400.0,
+      "source": "ComputerBase",
+      "summary": "Japanische Forscher des National Institute for Materials Science (NIMS) haben mit Hilfe von KI eine Materialkombination herausgefunden, mit der sich d..."
+    },
+    {
+      "title": "Marvel’s Iron Man wird noch auf Disc erscheinen, bevor Sony die Produktion einstellt",
+      "link": "https://www.eurogamer.de/marvels-iron-man-sony-disc-veroeffentlichung",
+      "pubDate": "04.12.2026 um 17:12 Uhr",
+      "timestamp": 1796404320.0,
+      "source": "Eurogamer.de News",
+      "summary": "Gestern konnten wir nach Jahren des Wartens einen ersten Blick auf Marvel&rsquo;s Iron Man werfen. Im Ank&uuml;ndigungs-Trailer versprach EA uns eine ..."
+    },
+    {
+      "title": "Rimworld: Abkehr von Unity multipliziert FPS und kürzt Ladezeiten",
+      "link": "https://www.computerbase.de/news/gaming/rimworld-abkehr-von-unity-multipliziert-fps-und-kuerzt-ladezeiten.100678/",
+      "pubDate": "04.12.2026 um 17:53 Uhr",
+      "timestamp": 1796403180.0,
+      "source": "ComputerBase",
+      "summary": "Mit Update 1.7 hat Ludeon Studios sein Kolonie-Aufbauspiel RimWorld auf eine eigene Engine umgestellt. Die Waylith Engine ersetzt Unity und soll laut ..."
+    },
+    {
+      "title": "Der neue Chef von Twitch ist ein Gamer und WoW-Gildenleiter, aber eine Sache macht mir trotzdem Sorgen",
+      "link": "https://mein-mmo.de/twitch-ceo-discord-entwicklung/",
+      "pubDate": "04.12.2026 um 15:30 Uhr",
+      "timestamp": 1796398200.0,
+      "source": "Mein-MMO",
+      "summary": "Twitch bekommt einen waschechten Gamer als neuen Chef, mit Erfahrungen in der Tech-Branche und... spannenden Ansichten.  Der Beitrag Der neue Chef von..."
+    },
+    {
+      "title": "Light No Fire: Hello Games-Chef Sean Murray stellt Release in Aussicht, hält Details aber zurück",
+      "link": "https://www.eurogamer.de/light-no-fire-sean-murray-entwicklung-fortschritt",
+      "pubDate": "04.12.2026 um 15:29 Uhr",
+      "timestamp": 1796398160.0,
+      "source": "Eurogamer.de News",
+      "summary": "Es ist nun fast drei Jahre her, seit Light No Fire, der Nachfolger von No Man&rsquo;s Sky, sein faszinierendes Deb&uuml;t bei den Game Awards feierte,..."
+    },
+    {
+      "title": "The Witcher IV: CD Projekt deutet neue Details bei den Game Awards an",
+      "link": "https://www.computerbase.de/news/gaming/the-game-awards-veranstaltung-lockt-mit-neuigkeiten-zu-the-witcher-iv.100675/",
+      "pubDate": "04.12.2026 um 15:57 Uhr",
+      "timestamp": 1796396220.0,
+      "source": "ComputerBase",
+      "summary": "Vor zwei Jahren gab es zu den Game Awards 2024 einen ersten Trailer zu The Witcher IV, dieses Jahr könnte es den zweiten geben: Moderator Geoff Keighl..."
+    },
+    {
+      "title": "Guilty Gear Strive führt Capcoms umstrittene Steuerung ein",
+      "link": "https://www.eurogamer.de/guilty-gear-strive-nexus-controls-steuerung",
+      "pubDate": "04.12.2026 um 14:48 Uhr",
+      "timestamp": 1796395730.0,
+      "source": "Eurogamer.de News",
+      "summary": "Arc System Works hat die sogenannten &bdquo;Nexus Controls&ldquo; f&uuml;r Guilty Gear Strive angek&uuml;ndigt. Das brillante Fighting Game erschien b..."
+    },
+    {
+      "title": "Path of Exile 2 präsentiert kleines, aber feines Feature, das die Community jetzt schon als Gamechanger sieht",
+      "link": "https://mein-mmo.de/path-of-exile-2-pausen-feature-begeisterung/",
+      "pubDate": "04.12.2026 um 14:45 Uhr",
+      "timestamp": 1796395545.0,
+      "source": "Mein-MMO",
+      "summary": "Path of Exile 2 hat ein neues kleines Feature angekündigt. Obwohl es unscheinbar wirkt, kommt es bei Spielern jetzt schon großartig an. Der Beitrag Pa..."
+    },
+    {
+      "title": "Monopoly GO: Alle gratis Würfel im Dezember 2026 – Die neuen Codes von heute",
+      "link": "https://mein-mmo.de/monopoly-go-kostenlose-wuerfel-bekommen/",
+      "pubDate": "04.12.2026 um 14:44 Uhr",
+      "timestamp": 1796395470.0,
+      "source": "Mein-MMO",
+      "summary": "In Monopoly GO! kostenlose Würfel bekommen, ist nicht schwer. In unserem Guide zeigen wir euch, wie ihr ganz einfach an Würfel kommt. Der Beitrag Mono..."
+    },
+    {
+      "title": "Avengers Doomsday: Zuschauer müssen laut Russo-Brüdern nur zwei Marvel-Produktionen kennen",
+      "link": "https://www.eurogamer.de/avengers-doomsday-russo-bruedern-loki-und-endgame-reichen",
+      "pubDate": "04.12.2026 um 14:37 Uhr",
+      "timestamp": 1796395040.0,
+      "source": "Eurogamer.de News",
+      "summary": "Mit Avengers: Doomsday startet am 17. Dezember das n&auml;chste gro&szlig;e Marvel-Spektakel. Mit einem derart vollbesetzten Cast ist eigentlich ebens..."
+    },
+    {
+      "title": "Ein Jahr nach dem Crucial-Aus: Micron stellt DDR5-9200 vor, Gamer dürfen nur zuschauen",
+      "link": "https://www.computerbase.de/news/arbeitsspeicher/ein-jahr-nach-dem-crucial-aus-micron-stellt-ddr5-9200-vor-aber-gamer-duerfen-nur-zuschauen.100674/",
+      "pubDate": "04.12.2026 um 15:37 Uhr",
+      "timestamp": 1796395020.0,
+      "source": "ComputerBase",
+      "summary": "Fast auf den Tag genau ein Jahr nach dem angekündigten Aus für Crucial stellt Micron neue DDR5-Speichermodule für Desktop-PCs und Notebooks vor. Mit 6..."
+    },
+    {
+      "title": "Final Fantasy XIV: Brief des Produzenten 94 – Zusammenfassung, Inhalte, Neuerungen und mehr auf Deutsch im Live-Ticker",
       "link": "https://mein-mmo.de/ff14-live-letter-94-ticker/",
-      "pubDate": "04.12.2026 um 14:20 Uhr",
-      "timestamp": 1796394035.0,
+      "pubDate": "04.12.2026 um 14:30 Uhr",
+      "timestamp": 1796394645.0,
       "source": "Mein-MMO",
       "summary": "Am 4. Dezember 2026 läuft der 94. Live-Letter von FF14. MeinMMO ist für euch live dabei und versorgt euch mit den wichtigsten Neuerungen und Ankündigu..."
+    },
+    {
+      "title": "Die neue Season von Diablo 4 kickt direkt nach dem Start 3 Uniques raus",
+      "link": "https://mein-mmo.de/diablo-4-season-16-uniques-gesperrt/",
+      "pubDate": "04.12.2026 um 14:30 Uhr",
+      "timestamp": 1796394600.0,
+      "source": "Mein-MMO",
+      "summary": "Die 16. Season von Diablo 4 startet mit der Sperrung von 3 Items. Eins davon konnte euch einen krassen Leveling-Boost geben. Der Beitrag Die neue Seas..."
+    },
+    {
+      "title": "Über 300.000 Menschen wollen sie verbieten: Ein Netflix-Hit bekommt jetzt trotzdem eine 2. Staffel",
+      "link": "https://mein-mmo.de/netflix-verlaengert-hit-serie-trotz-petition/",
+      "pubDate": "04.12.2026 um 14:30 Uhr",
+      "timestamp": 1796394600.0,
+      "source": "Mein-MMO",
+      "summary": "Eine skandalöse Netflix-Serie wird jetzt verlängert, doch das freut nicht alle. Eine Petition will es verhindern. Der Beitrag Über 300.000 Menschen wo..."
+    },
+    {
+      "title": "Die 30 besten Survival-Games 2026 für PS5, Steam und Xbox",
+      "link": "https://mein-mmo.de/beste-survival-games/",
+      "pubDate": "04.12.2026 um 14:30 Uhr",
+      "timestamp": 1796394600.0,
+      "source": "Mein-MMO",
+      "summary": "Seid ihr hart genug, um euer Überleben zu sichern? Der Beitrag Die 30 besten Survival-Games 2026 für PS5, Steam und Xbox erschien zuerst auf Mein-MMO."
     },
     {
       "title": "GTA 6: Jagd freischalten, alle 15 Target Decks von Bret Vogel und seltene Tiere finden",
@@ -15,283 +143,171 @@
       "timestamp": 1796393974.0,
       "source": "PlayCentral",
       "summary": "Spielt nach Coffee Break in Kapitel 2 als Jason und wartet auf die Nachricht von Bret Vogel. Reist allein zur Hütte in Lummox County, um Veteran Hunte..."
-    },
-    {
-      "title": "Stalker 2: Heart of Chornobyl feiert 2. Geburtstag mit Trailer, Statistiken und 40 Prozent Rabatt",
-      "link": "https://www.eurogamer.de/stalker-2-geburtstag-statistiken-rabatt",
-      "pubDate": "04.12.2026 um 14:12 Uhr",
-      "timestamp": 1796393530.0,
-      "source": "Eurogamer.de News",
-      "summary": "GSC Game World zelebriert den zweiten Geburtstag von Stalker 2: Heart of Chornobyl unter anderem mit der Ver&ouml;ffentlichung neuer Statistiken und e..."
-    },
-    {
-      "title": "Mit 20 Millionen Aufrufen, 8 Folgen und einer Bewertung von 87 % verlängert Netflix seine „blasphemische“ Serie trotz einer Petition mit über 300.000 Unterschriften",
-      "link": "https://mein-mmo.de/netflix-verlaengert-hit-serie-trotz-petition/",
-      "pubDate": "04.12.2026 um 13:55 Uhr",
-      "timestamp": 1796392507.0,
-      "source": "Mein-MMO",
-      "summary": "Eine skandalöse Netflix-Serie wird jetzt verlängert, doch das freut nicht alle. Eine Petition will es verhindern. Der Beitrag Mit 20 Millionen Aufrufe..."
-    },
-    {
-      "title": "GTA 6: Alle 14 Top-Fun-Drohnenrennen finden und die Trophäe „Top Fun“ freischalten",
-      "link": "https://www.playcentral.de/gta-6-top-fun-drohnenrennen-standorte-trophaee/",
-      "pubDate": "04.12.2026 um 13:53 Uhr",
-      "timestamp": 1796392437.0,
-      "source": "PlayCentral",
-      "summary": "Alle 14 Top-Fun-Drohnenstandorte in GTA 6 mit direkter Karte. So unterscheidet ihr die Trophäe „Top Fun“ von den Aufgaben für 100 Prozent."
-    },
-    {
-      "title": "Genshin Impact 7.3: Finale Konfrontation und zwei neue 5-Sterne-Figuren am 16. Dezember",
-      "link": "https://www.eurogamer.de/genshin-impact-version-7-3-release",
-      "pubDate": "04.12.2026 um 13:41 Uhr",
-      "timestamp": 1796391660.0,
-      "source": "Eurogamer.de News",
-      "summary": "Kurz vor Weihnachten ver&ouml;ffentlicht HoYoverse am 16. Dezember Version 7.3 von Genshin Impact. Mehr"
-    },
-    {
-      "title": "Darkshaper: Caesar enthüllt – Als Caesars Schatten-Assassine durch ein Dark-Fantasy-Rom",
-      "link": "https://www.eurogamer.de/darkshaper-caesar-stealth-action-enthuellt",
-      "pubDate": "04.12.2026 um 13:40 Uhr",
-      "timestamp": 1796391610.0,
-      "source": "Eurogamer.de News",
-      "summary": "Das Entwicklerstudio Stormind Games hat mit Darkshaper: Caesar ein brandneues Singleplayer-Stealth-Actionspiel enth&uuml;llt. In der Third-Person-Pers..."
-    },
-    {
-      "title": "GTA Online: Knecht Unrecht finden und das Outfit freischalten",
-      "link": "https://www.playcentral.de/gta-online-knecht-unrecht-outfit-bedingungen/",
-      "pubDate": "04.12.2026 um 13:14 Uhr",
-      "timestamp": 1796390072.0,
-      "source": "PlayCentral",
-      "summary": "Während sich die meisten Bewohner von Los Santos auf Weihnachten freuen, treibt in GTA Online eine ziemlich fiese Gestalt ihr Unwesen. Knecht Unrecht,..."
-    },
-    {
-      "title": "GTA Online: Weazel Plaza Shootout finden und die WM-29-Pistole freischalten",
-      "link": "https://www.playcentral.de/gta-online-weazel-plaza-wm-29-pistole/",
-      "pubDate": "04.12.2026 um 13:10 Uhr",
-      "timestamp": 1796389826.0,
-      "source": "PlayCentral",
-      "summary": "Rockstar Games hat in GTA Online zahlreiche Anspielungen auf bekannte Filme versteckt. Eine davon erwartet euch während der Weihnachtszeit auf dem Dac..."
-    },
-    {
-      "title": "Eine Lane in LoL quält mich seit 12 Jahren, aber ich kann nicht aufhören, sie zu spielen",
-      "link": "https://mein-mmo.de/position-lol-quaelt-mich-12-jahren-kehre-immer-wieder-zurueck/",
-      "pubDate": "04.12.2026 um 13:10 Uhr",
-      "timestamp": 1796389800.0,
-      "source": "Mein-MMO",
-      "summary": "MeinMMO-Redakteur Nikolas Hernes hat mit einer Lane in LoL seit 12 Jahren eine Hassliebe, doch er versucht es immer wieder. Der Beitrag Eine Lane in L..."
-    },
-    {
-      "title": "GTA Online: Happy Holidays Hauler finden und kostenlose Weihnachtsgeschenke sammeln",
-      "link": "https://www.playcentral.de/gta-online-happy-holidays-hauler-route-geschenke/",
-      "pubDate": "04.12.2026 um 13:06 Uhr",
-      "timestamp": 1796389592.0,
-      "source": "PlayCentral",
-      "summary": "Zur Weihnachtszeit sorgt Rockstar Games in GTA Online regelmäßig für festliche Stimmung. Eine besonders lohnenswerte Begegnung aus vergangenen Weihnac..."
-    },
-    {
-      "title": "Windows 11: Ein Relikt aus der CD/DVD-Ära legt aktuelle PCs lahm",
-      "link": "https://www.computerbase.de/news/apps/windows-11-alte-cd-dvd-brennertreiber-legen-aktuelle-pcs-lahm.100671/",
-      "pubDate": "04.12.2026 um 13:55 Uhr",
-      "timestamp": 1796388900.0,
-      "source": "ComputerBase",
-      "summary": "Selbst die vor 16 Jahren veröffentlichte Bildbearbeitungssoftware Adobe Photoshop Elements 9 kann einem aktuellen Windows 11 zum Verhängnis werden. Mi..."
-    },
-    {
-      "title": "Divinity: Larian warnt jetzt schon Minmaxer, ihr müsst mehr als eure Charaktere optimieren",
-      "link": "https://mein-mmo.de/divinity-larian-spricht-von-dynmischer-welt-und-multiplayer/",
-      "pubDate": "04.12.2026 um 12:50 Uhr",
-      "timestamp": 1796388635.0,
-      "source": "Mein-MMO",
-      "summary": "Larian spricht erstmals über die Multiplayer-Erfahrung in Divinity und wie diese mit einer solch dynamischen Welt aussehen soll. Der Beitrag Divinity:..."
-    },
-    {
-      "title": "Wenn der neue CEO mit Twitch weiter die Richtung von Discord fährt, dann gute Nacht",
-      "link": "https://mein-mmo.de/twitch-ceo-discord-entwicklung/",
-      "pubDate": "04.12.2026 um 12:34 Uhr",
-      "timestamp": 1796387667.0,
-      "source": "Mein-MMO",
-      "summary": "Twitch bekommt einen waschechten Gamer als neuen Chef, mit Erfahrungen in der Tech-Branche und... spannenden Ansichten.  Der Beitrag Wenn der neue CEO..."
-    },
-    {
-      "title": "Path of Exile 2 präsentiert kleines Feature für 1.0, das Fans jetzt schon begeistert",
-      "link": "https://mein-mmo.de/path-of-exile-2-pausen-feature-begeisterung/",
-      "pubDate": "04.12.2026 um 12:23 Uhr",
-      "timestamp": 1796387025.0,
-      "source": "Mein-MMO",
-      "summary": "Path of Exile 2 hat ein neues kleines Feature angekündigt. Obwohl es unscheinbar wirkt, kommt es bei Spielern jetzt schon großartig an. Der Beitrag Pa..."
-    },
-    {
-      "title": "Rebel Strike & Battlefront 3: Zwei inoffizielle Star-Wars-Por­tierungen für PC erschie­nen",
-      "link": "https://www.computerbase.de/news/gaming/rebel-strike-und-battlefront-3-zwei-inoffizielle-star-wars-portierungen-fuer-pc-erschienen.100669/",
-      "pubDate": "04.12.2026 um 13:15 Uhr",
-      "timestamp": 1796386500.0,
-      "source": "ComputerBase",
-      "summary": "Für Star Wars Rogue Squadron III: Rebel Strike vom Nintendo GameCube und das von Free Radical bereits vor der Veröffentlichung eingestellte Star Wars:..."
-    },
-    {
-      "title": "Pokémon GO: Wer ist das neue legendäre Pokémon Typ: Null?",
-      "link": "https://mein-mmo.de/pokemon-go-typ-null/",
-      "pubDate": "04.12.2026 um 11:55 Uhr",
-      "timestamp": 1796385319.0,
-      "source": "Mein-MMO",
-      "summary": "Pokémon GO bringt zur Alola-Tour das legendäre Pokémon Typ: Null. Ein Monster, das einer Vorstellung bedarf. Der Beitrag Pokémon GO: Wer ist das neue ..."
-    },
-    {
-      "title": "GTA 6 Online: Obwohl ihr über ein Jahrzehnt in GTA Online verbracht habt, seid ihr bereit, für den Nachfolger alles aufzugeben",
-      "link": "https://mein-mmo.de/gta-6-online-umfrageauswertung-leute-wollen-neuanfang/",
-      "pubDate": "04.12.2026 um 11:40 Uhr",
-      "timestamp": 1796384400.0,
-      "source": "Mein-MMO",
-      "summary": "Zum Start von GTA 6 Online sind sich eine Vielzahl von euch einig, wie dieser aussehen soll. Das sind die Ergebnisse der MeinMMO-Umfrage. Der Beitrag ..."
     }
   ],
   "int": [
     {
-      "title": "How a \"keen ear\" helped save Thief: The Dark Project Remastered from a potential copyright showdown with Silent Hill",
-      "link": "https://www.rockpapershotgun.com/how-a-keen-ear-helped-save-thief-the-dark-project-remastered-from-a-potential-copyright-showdown-with-silent-hill",
-      "pubDate": "04.12.2026 um 14:21 Uhr",
-      "timestamp": 1796394100.0,
-      "source": "Rock Paper Shotgun News",
-      "summary": "When I described the light gem as the \"heart\" of Thief: The Dark Project in our Tarnished Mirror campaign write-up, I was peddling half-truths. Anothe..."
-    },
-    {
-      "title": "Clair Obscur: Expedition 33 is referenced in new Rayman remake",
-      "link": "https://www.gamesradar.com/games/rayman/clair-obscur-expedition-33-is-referenced-in-new-rayman-remake-showing-no-bad-blood-to-the-devs-who-left-ubisoft-to-make-the-hit-rpg/",
-      "pubDate": "04.12.2026 um 14:08 Uhr",
-      "timestamp": 1796393295.0,
+      "title": "Square Enix hears your demands for more classic JRPGs: \"I see the many expectations\"",
+      "link": "https://www.gamesradar.com/games/jrpg/square-enix-hears-your-demands-for-more-classic-jrpgs-i-see-the-many-expectations-that-people-have-been-voicing/",
+      "pubDate": "04.12.2026 um 22:14 Uhr",
+      "timestamp": 1796422465.0,
       "source": "Latest from GamesRadar+",
-      "summary": "For those who lum after"
+      "summary": "\"Octopath Traveler 3 reveal will literally make me cry,\" says one fan"
     },
     {
-      "title": "BioWare Writer Reflects On Mass Effect And Dragon Age’s Series-Spanning Choices And Consequences: ‘It’s A Deal With The Devil’",
-      "link": "https://kotaku.com/bioware-writer-reflects-on-mass-effect-and-dragon-ages-series-spanning-choices-and-consequences-its-a-deal-with-the-devil-2001003389",
-      "pubDate": "04.12.2026 um 14:03 Uhr",
-      "timestamp": 1796393035.0,
-      "source": "Kotaku",
-      "summary": "Trick Weekes talks about the hurdles BioWare crossed and compromises it made in importing choices between games for over a decade"
-    },
-    {
-      "title": "'World’s First Soulslike FPS' Misses the Mark in Nearly Every Way",
-      "link": "https://www.polygon.com/guns-of-eschaton-impressions/",
-      "pubDate": "04.12.2026 um 14:00 Uhr",
-      "timestamp": 1796392818.0,
-      "source": "Polygon.com",
-      "summary": "Guns of Eschaton combines Soulslike genre conventions with FPS mechanics in the wild west to disappointing results."
-    },
-    {
-      "title": "Conan's new Hades-style roguelike surprises me with its weighty combat and genuinely novel dice-roll upgrades",
-      "link": "https://www.gamesradar.com/games/roguelike/conan-the-black-pyramid-new-hades-style-roguelike-surprises-me-with-its-weighty-combat-and-genuinely-novel-dice-roll-upgrades/",
-      "pubDate": "04.12.2026 um 14:00 Uhr",
-      "timestamp": 1796392800.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "With Solomon Kane, Dark Agnes, Kull, and more – Conan: The Black Pyramid is a roguelike love letter to pulp adventure"
-    },
-    {
-      "title": "They're casting movies with AI... | Point It Out!",
-      "link": "https://www.polygon.com/video/they-re-casting-movies-with-ai-point-it-out/",
-      "pubDate": "04.12.2026 um 13:51 Uhr",
-      "timestamp": 1796392282.0,
-      "source": "Polygon.com",
-      "summary": "This week on Point It Out! Patches is walking Simone through the history of bringing actors back from the dead for film ... and now, for games. It's b..."
-    },
-    {
-      "title": "Guilty Gear Strive takes a leaf out of Street Fighter 6's book, reintroduces its own version of Capcom's controversial 'Modern Controls'",
-      "link": "https://www.eurogamer.net/guilty-gear-strive-modern-controls-nexus-simplified",
-      "pubDate": "04.12.2026 um 13:07 Uhr",
-      "timestamp": 1796389660.0,
-      "source": "Eurogamer.net News",
-      "summary": "Arc System Works has announced 'Nexus Controls' for Guilty Gear Strive, the brilliant fighting game that launched in 2021 and has been consistently an..."
-    },
-    {
-      "title": "How to find a nile monitor in GTA 6",
-      "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-nile-monitor/",
-      "pubDate": "04.12.2026 um 13:07 Uhr",
-      "timestamp": 1796389626.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "Here's where you need to look to find Nile monitors for Bret in Grand Theft Auto 6"
-    },
-    {
-      "title": "Bitcoin Value Crashes Following Joint AI Cryptography Warning By Anthropic, Google, And Microsoft",
-      "link": "https://kotaku.com/bitcoin-value-crashes-following-joint-ai-cryptography-warning-by-anthropic-google-and-microsoft-2001004181",
-      "pubDate": "04.12.2026 um 13:00 Uhr",
-      "timestamp": 1796389257.0,
-      "source": "Kotaku",
-      "summary": "Cryptocurrency markets are in tatters following the NSA's warning that stronger 'cryptographic protections' are now required as a result of AI advance..."
-    },
-    {
-      "title": "15 Years Later, the Star of 'Legend of Korra' Looks Back: \"All These Avatars Leave an Imperfect Past\"",
-      "link": "https://www.polygon.com/janet-varney-interview-avatar-korra-seven-havens/",
-      "pubDate": "04.12.2026 um 13:00 Uhr",
-      "timestamp": 1796389218.0,
-      "source": "Polygon.com",
-      "summary": "Janet Varney talks Korrassami, the truth behind all the online Korra hate, and her experience watching 'Avatar: Seven Havens'"
-    },
-    {
-      "title": "Thunderbolts is the movie that best sets up Avengers: Doomsday because it shows how fractured the MCU is",
-      "link": "https://www.gamesradar.com/entertainment/marvel-movies/thunderbolts-is-the-movie-that-best-sets-up-avengers-doomsday-because-it-shows-how-fractured-the-mcu-is/",
-      "pubDate": "04.12.2026 um 13:00 Uhr",
-      "timestamp": 1796389200.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "On the road to Avengers: Doomsday, we revisit Thunderbolts*, or should we say, The New Avengers"
-    },
-    {
-      "title": "No Man's Sky boss assures eager fans planet sim Light No Fire is still on the way, but the studio isn't showing \"anything new just yet\"",
-      "link": "https://www.eurogamer.net/no-mans-sky-light-no-fire-hello-games-sean-murray-its-coming",
-      "pubDate": "04.12.2026 um 12:58 Uhr",
-      "timestamp": 1796389090.0,
-      "source": "Eurogamer.net News",
-      "summary": "It's been close to three years since No Man's Sky follow-up Light No Fire made its intriguing Game Awards debut, and we've seen nothing more of the pr..."
-    },
-    {
-      "title": "Lucasfilm Begins Casting for New Star Wars Movie, and It's Brilliant",
-      "link": "https://www.polygon.com/star-wars-episode-x-casting-begun-skywalker-saga/",
-      "pubDate": "04.12.2026 um 12:53 Uhr",
-      "timestamp": 1796388817.0,
-      "source": "Polygon.com",
-      "summary": "Jon Watts and Simon Kinberg's new Star Wars Skywalker trilogy is already looking for its leads."
-    },
-    {
-      "title": "Microsoft confirms some PCs aren't starting after the latest Windows update and gives a whole string of commands to get them working",
-      "link": "https://www.pcgamer.com/software/windows/microsoft-confirms-some-pcs-arent-starting-after-the-latest-windows-update-and-gives-a-whole-string-of-commands-to-get-them-working/",
-      "pubDate": "04.12.2026 um 12:53 Uhr",
-      "timestamp": 1796388798.0,
+      "title": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
+      "link": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
+      "pubDate": "04.12.2026 um 22:13 Uhr",
+      "timestamp": 1796422406.0,
       "source": "PCGamer latest",
-      "summary": "Microsoft says it is working on a resolution for this problem that will be coming in the near future."
+      "summary": "A government filing says PlayerUnknown Productions had been looking for new financial backers since early 2025, but had come up empty."
     },
     {
-      "title": "When does Fortnite Infinite start, and Portal codes confirmed",
-      "link": "https://www.gamesradar.com/games/fortnite/fortnite-infinite/",
-      "pubDate": "04.12.2026 um 12:52 Uhr",
-      "timestamp": 1796388721.0,
+      "title": "The Rise of Cozy Driving",
+      "link": "https://www.polygon.com/cozy-driving-games-over-the-hill/",
+      "pubDate": "04.12.2026 um 22:06 Uhr",
+      "timestamp": 1796422019.0,
+      "source": "Polygon.com",
+      "summary": "Games like Over the Hill and Slow Roads change the context of driving games from racing to something more chill"
+    },
+    {
+      "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 4-6)",
+      "link": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-4-6/",
+      "pubDate": "04.12.2026 um 22:01 Uhr",
+      "timestamp": 1796421678.0,
+      "source": "Polygon.com",
+      "summary": "In this week's streaming column, there are two major blockbusters available to rent, a Netflix awards contender, and more."
+    },
+    {
+      "title": "Fortnite Officially Announces New Boosted Treasure Hours Ahead of Season Finale",
+      "link": "https://www.polygon.com/fortnite-new-treasure-hours-boosted-pirate-shop-token-dec-4/",
+      "pubDate": "04.12.2026 um 21:59 Uhr",
+      "timestamp": 1796421563.0,
+      "source": "Polygon.com",
+      "summary": "Fortnite gets new boosted Treasure Hours on Friday, Dec. 4 ahead of Treasure Hunters and Captain X Out of Time event."
+    },
+    {
+      "title": "Nintendo planned to support state-sponsored gambling with online-enabled NES games",
+      "link": "https://www.gamesradar.com/games/nintendo-planned-to-support-state-sponsored-gambling-with-online-enabled-nes-games-that-let-you-do-lottery-drawings-at-usd1-a-pop/",
+      "pubDate": "04.12.2026 um 21:51 Uhr",
+      "timestamp": 1796421109.0,
       "source": "Latest from GamesRadar+",
-      "summary": "Fortnite Chapter 8 launches on December 5, is called Infinite, and here's what we know about it so far"
+      "summary": "\"Local politicians quickly opposed the idea, arguing that this system would teach kids to gamble\""
     },
     {
-      "title": "After being handed Halo amid Xbox's mass cuts, Activision acquire a relatively new studio to work on the shooter series' next entry",
-      "link": "https://www.rockpapershotgun.com/after-being-handed-halo-amid-xboxs-mass-cuts-activision-acquire-a-relatively-new-studio-to-work-on-the-shooter-series-next-entry",
-      "pubDate": "04.12.2026 um 12:42 Uhr",
-      "timestamp": 1796388140.0,
-      "source": "Rock Paper Shotgun News",
-      "summary": "Activision have brought a new studio aboard to develop new Halo entries, after being handed the shooter series by corporate overlords Xbox amid mass c..."
+      "title": "First Trailer for Spider-Man: Beyond the Spider-Verse Showing in Certain Spider-Man: Brand New Day Screenings",
+      "link": "https://www.ign.com/articles/first-trailer-for-spider-man-beyond-the-spider-verse-showing-in-certain-spider-man-brand-new-day-screenings",
+      "pubDate": "04.12.2026 um 21:29 Uhr",
+      "timestamp": 1796419796.0,
+      "source": "IGN All",
+      "summary": "The first official trailer for Spider-Man: Beyond the Spider-Verse is set to show in select theaters and IMAX screenings of Spider-Man: Brand New Day’..."
     },
     {
-      "title": "WoW: Forever unveils surprise new pirate raid – a 10-man that Blizzard's not ready to fully reveal",
-      "link": "https://www.gamesradar.com/games/world-of-warcraft/world-of-warcraft-forever-unveils-surprise-new-pirate-raid-a-10-man-encounter-blizzards-keeping-quiet-about-for-now/",
-      "pubDate": "04.12.2026 um 12:40 Uhr",
-      "timestamp": 1796388056.0,
+      "title": "Final treasure hours schedule in the Fortnite Chapter 7 mini season",
+      "link": "https://www.polygon.com/fornite-treasure-hours-chapter-7-mini-season-c7ms/",
+      "pubDate": "04.12.2026 um 21:28 Uhr",
+      "timestamp": 1796419714.0,
+      "source": "Polygon.com",
+      "summary": "Here's what time you can expect the last batch of Fortnite treasure hours, as well as what bonuses are coming with them."
+    },
+    {
+      "title": "More game devs are using gen AI compared to last year, but most think it has a \"negative\" impact",
+      "link": "https://www.gamesradar.com/games/more-game-devs-are-using-gen-ai-compared-to-last-year-but-survey-finds-most-still-think-it-has-a-negative-impact-on-the-industry/",
+      "pubDate": "04.12.2026 um 21:22 Uhr",
+      "timestamp": 1796419362.0,
       "source": "Latest from GamesRadar+",
-      "summary": "The MMO's fans are already cookin' up theories"
+      "summary": "GDC report finds 40% of game devs are using AI in some way"
     },
     {
-      "title": "The leaks are true: JoJo's Bizarre Adventure is taking another six-month break",
-      "link": "https://www.gamesradar.com/entertainment/anime-shows/the-leaks-are-true-jojos-bizarre-adventure-is-taking-another-six-month-break/",
-      "pubDate": "04.12.2026 um 12:25 Uhr",
-      "timestamp": 1796387145.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "Steel Ball Run will return next year"
+      "title": "Carly Rae Jepsen Plays GTA 6 in New Video Featuring One of the Game's Best Missions",
+      "link": "https://www.ign.com/articles/carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-the-games-best-missions",
+      "pubDate": "04.12.2026 um 21:15 Uhr",
+      "timestamp": 1796418928.0,
+      "source": "IGN All",
+      "summary": "Pop star Carly Rae Jepsen might be one of the biggest fans of GTA 6, and to prove it, she shared a video of her playing through one of Chapter 1's bes..."
+    },
+    {
+      "title": "20 Years Later, The Departed’s Iconic Opening Line Hits Just as Hard — and It’s Streaming for Free",
+      "link": "https://www.polygon.com/best-quote-gangster-movie-the-departed-streaming-netflix-december-2026/",
+      "pubDate": "04.12.2026 um 21:06 Uhr",
+      "timestamp": 1796418379.0,
+      "source": "Polygon.com",
+      "summary": "Martin Scorsese’s The Departed is streaming free on Pluto TV, offering a fresh chance to revisit Jack Nicholson’s unforgettable opening line."
+    },
+    {
+      "title": "8 New TV Shows to Watch This Weekend on Netflix, Prime Video, and Starz (December 4-6)",
+      "link": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-december-4-6/",
+      "pubDate": "04.12.2026 um 21:00 Uhr",
+      "timestamp": 1796418019.0,
+      "source": "Polygon.com",
+      "summary": "In this week's TV streaming column we have a Netflix adaptation of one of the world's biggest love stories, a Florida comedy, and more."
+    },
+    {
+      "title": "Audacity stock mission location and best time to sell in GTA 6",
+      "link": "https://www.polygon.com/gta-6-audacity-papa-stock-location-how-to-start/",
+      "pubDate": "04.12.2026 um 20:55 Uhr",
+      "timestamp": 1796417741.0,
+      "source": "Polygon.com",
+      "summary": "Here's how to start the Papa Audacity quest line in GTA 6 and when you should sell your DacityCoins."
+    },
+    {
+      "title": "Pokémon Gets Runway Ready With 30th Anniversary GCDS Luxury Fashion Collab",
+      "link": "https://www.ign.com/articles/pokemon-gets-runway-ready-with-30th-anniversary-gcds-luxury-fashion-collab",
+      "pubDate": "04.12.2026 um 20:36 Uhr",
+      "timestamp": 1796416593.0,
+      "source": "IGN All",
+      "summary": "Italian luxury streetwear brand GCDS is bringing the heat this winter with a special capsule collection in celebration of Pokémon’s 30th anniversary."
+    },
+    {
+      "title": "3 Upcoming Sci-Fi RPGs Better Than Waiting for a New Mass Effect Comeback",
+      "link": "https://www.polygon.com/upcoming-new-games-like-mass-effect/",
+      "pubDate": "04.12.2026 um 20:36 Uhr",
+      "timestamp": 1796416585.0,
+      "source": "Polygon.com",
+      "summary": "Mass Effect might be missing in action forever, but there are plenty of excellent Mass Effect replacements on the horizon."
+    },
+    {
+      "title": "Arkham Horror: The Card Game Is Coming to PC and Mac in 2027",
+      "link": "https://www.ign.com/articles/arkham-horror-the-card-game-is-coming-to-pc-and-mac-in-2027",
+      "pubDate": "04.12.2026 um 20:30 Uhr",
+      "timestamp": 1796416200.0,
+      "source": "IGN All",
+      "summary": ""
+    },
+    {
+      "title": "Fortnite Confirms Extended Treasure Hours After Fans Campaign for the Pirate Token at Season's End",
+      "link": "https://www.ign.com/articles/fortnite-confirms-extended-treasure-hours-after-fans-campaign-for-the-pirate-token-at-seasons-end",
+      "pubDate": "04.12.2026 um 20:17 Uhr",
+      "timestamp": 1796415424.0,
+      "source": "IGN All",
+      "summary": "Epic Games has officially confirmed Extended Treasure Hours after Fortnite players begged for higher drop rates for the elusive Pirate Token."
+    },
+    {
+      "title": "Hasbro Recreates the Iconic Sky Hawk Vehicle for G.I. Joe: Classified Series",
+      "link": "https://www.ign.com/articles/hasbro-recreates-the-iconic-sky-hawk-vehicle-for-gi-joe-classified-series",
+      "pubDate": "04.12.2026 um 20:15 Uhr",
+      "timestamp": 1796415300.0,
+      "source": "IGN All",
+      "summary": "One of the most iconic toys of 1984 is making a comeback, as Hasbro adds the Sky Hawk vehicle to the long-running G.I. Joe: Classified Series line."
     }
   ],
   "sim": [
+    {
+      "title": "Gran Turismo 7 Spec IV Part 2: Sneak Preview of (Almost) All the New Content",
+      "link": "https://www.gtplanet.net/gran-turismo-7-spec-iv-part-2-sneak-preview-of-almost-all-the-new-content-20261204/",
+      "pubDate": "04.12.2026 um 16:15 Uhr",
+      "timestamp": 1796400900.0,
+      "source": "GTPlanet",
+      "summary": "The next major update for Gran Turismo 7 is coming to consoles next week, on Thursday December 10, but GTPlanet has had an unscheduled early look at m..."
+    },
+    {
+      "title": "Ferrari Purosangue set to make Assetto Corsa EVO debut",
+      "link": "https://traxion.gg/ferrari-purosangue-set-to-make-assetto-corsa-evo-debut/",
+      "pubDate": "04.12.2026 um 16:12 Uhr",
+      "timestamp": 1796400738.0,
+      "source": "Traxion.GG",
+      "summary": "Ferrari's controversial Purosangue SUV is coming to Assetto Corsa EVO's V0.10 update alongside free-roam mode. The post Ferrari Purosangue set to make..."
+    },
     {
       "title": "Gran Turismo Hasn’t Given Up on Pikes Peak, Yamauchi Says",
       "link": "https://www.gtplanet.net/gran-turismo-hasnt-given-up-on-pikes-peak-yamauchi-says-20261204/",
@@ -389,14 +405,6 @@
       "summary": "The Mercedes-AMG A45 S 4MATIC+ will be released alongside free-roaming mode when Assetto Corsa EVO's V0.10 update drops next week. The post Mercedes-A..."
     },
     {
-      "title": "How to complete the Series 8 Week 1 ‘Shimanoyama Region’ Treasure Hunt in Forza Horizon 6",
-      "link": "https://traxion.gg/how-to-complete-the-series-8-week-1-shimanoyama-region-treasure-hunt-in-forza-horizon-6/",
-      "pubDate": "03.12.2026 um 14:42 Uhr",
-      "timestamp": 1796308946.0,
-      "source": "Traxion.GG",
-      "summary": "Here's how to complete the ‘Shimanoyama Region’ Treasure Hunt in Forza Horizon 6, featured within the Series 8 Week 1 Festival Playlist The post How t..."
-    },
-    {
       "title": "iRacing Weekly Tune-in | eSports & Community Events | December 3rd to December 7th, 2026",
       "link": "https://www.iracing.com/iracing-weekly-tune-in-esports-community-events-december-3rd-to-december-7th-2026/",
       "pubDate": "02.12.2026 um 22:00 Uhr",
@@ -427,14 +435,6 @@
       "timestamp": 1796140809.0,
       "source": "iRacing.com",
       "summary": "There&#8217;s a different Aiden on top of the World of Outlaws iRacing Pro Series Sprint Car Championship following Monday&#8217;s event at Williams G..."
-    },
-    {
-      "title": "This Week in iRacing | December 1st to December 7th, 2026",
-      "link": "https://www.iracing.com/this-week-in-iracing-december-1st-to-december-7th-2026/",
-      "pubDate": "30.11.2026 um 22:00 Uhr",
-      "timestamp": 1796076047.0,
-      "source": "iRacing.com",
-      "summary": "Welcome back to This Week in iRacing, your guide to the daily, even hourly racing that members can get into, based on where their license level is at...."
     }
   ]
 }
