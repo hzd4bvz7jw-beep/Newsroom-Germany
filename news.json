@@ -1,158 +1,262 @@
 {
   "de": [
     {
-      "title": "Nova Lake: Intels 52-Kern-Flaggschiff soll 4990X BFC heißen",
-      "link": "https://www.computerbase.de/news/prozessoren/nova-lake-intels-52-kern-flaggschiff-soll-4990x-bfc-heissen.100682/",
-      "pubDate": "04.12.2026 um 21:02 Uhr",
-      "timestamp": 1796414520.0,
-      "source": "ComputerBase",
-      "summary": "Gestaffelt wird Intel Nova Lake nächstes Jahr an den Start gehen. Das Startaufgebot ist nahezu schon bekannt, doch zu den später folgenden Flaggschiff..."
-    },
-    {
-      "title": "Blind Descent: Sci-Fi-Survivalspiel schickt Spieler in den Mars",
-      "link": "https://www.computerbase.de/news/gaming/blind-descent-sci-fi-survivalspiel-schickt-spieler-in-den-mars.100681/",
-      "pubDate": "04.12.2026 um 19:13 Uhr",
-      "timestamp": 1796407980.0,
-      "source": "ComputerBase",
-      "summary": "Blind Descent ist auf Steam, auf GOG und im Epic Games Store in den Early Access gestartet. Das Sci-Fi-Survival-Spiel des türkischen Entwicklers Pokuc..."
-    },
-    {
-      "title": "Mehr Speicherplatz: KI beschleunigt Suche nach neuem Material für HDDs",
-      "link": "https://www.computerbase.de/news/storage/mehr-speicherplatz-ki-beschleunigt-suche-nach-neuem-material-fuer-hdds.100679/",
-      "pubDate": "04.12.2026 um 18:30 Uhr",
-      "timestamp": 1796405400.0,
-      "source": "ComputerBase",
-      "summary": "Japanische Forscher des National Institute for Materials Science (NIMS) haben mit Hilfe von KI eine Materialkombination herausgefunden, mit der sich d..."
-    },
-    {
-      "title": "Marvel’s Iron Man wird noch auf Disc erscheinen, bevor Sony die Produktion einstellt",
-      "link": "https://www.eurogamer.de/marvels-iron-man-sony-disc-veroeffentlichung",
-      "pubDate": "04.12.2026 um 17:12 Uhr",
-      "timestamp": 1796404320.0,
+      "title": "Spider-Man: Beyond the Spider-Verse hat endlich einen ersten Teaser und der Trailer folgt bald",
+      "link": "https://www.eurogamer.de/spider-man-beyond-the-spider-verse-hat-endlich-einen-ersten-teaser-und-der-trailer-folgt-bald",
+      "pubDate": "05.12.2026 um 13:54 Uhr",
+      "timestamp": 1796478870.0,
       "source": "Eurogamer.de News",
-      "summary": "Gestern konnten wir nach Jahren des Wartens einen ersten Blick auf Marvel&rsquo;s Iron Man werfen. Im Ank&uuml;ndigungs-Trailer versprach EA uns eine ..."
+      "summary": "Spider-Man: Into the Spider-Verse hat sich in Rekordzeit zu einem meiner Lieblingsfilme entwickelt. Mit einer unfassbar emotionalen Story sowie atembe..."
     },
     {
-      "title": "Rimworld: Abkehr von Unity multipliziert FPS und kürzt Ladezeiten",
-      "link": "https://www.computerbase.de/news/gaming/rimworld-abkehr-von-unity-multipliziert-fps-und-kuerzt-ladezeiten.100678/",
-      "pubDate": "04.12.2026 um 17:53 Uhr",
-      "timestamp": 1796403180.0,
-      "source": "ComputerBase",
-      "summary": "Mit Update 1.7 hat Ludeon Studios sein Kolonie-Aufbauspiel RimWorld auf eine eigene Engine umgestellt. Die Waylith Engine ersetzt Unity und soll laut ..."
-    },
-    {
-      "title": "Der neue Chef von Twitch ist ein Gamer und WoW-Gildenleiter, aber eine Sache macht mir trotzdem Sorgen",
-      "link": "https://mein-mmo.de/twitch-ceo-discord-entwicklung/",
-      "pubDate": "04.12.2026 um 15:30 Uhr",
-      "timestamp": 1796398200.0,
+      "title": "Spieler von WoW Forever rechnet vor: Wer jetzt schon 60 und bereit für den Raid ist, tut nur so als hätte er ein Leben",
+      "link": "https://mein-mmo.de/wow-forever-60-pre-bis-spielzeit/",
+      "pubDate": "05.12.2026 um 13:00 Uhr",
+      "timestamp": 1796475600.0,
       "source": "Mein-MMO",
-      "summary": "Twitch bekommt einen waschechten Gamer als neuen Chef, mit Erfahrungen in der Tech-Branche und... spannenden Ansichten.  Der Beitrag Der neue Chef von..."
+      "summary": "WoW: Forever kostet viel Zeit. Manch einer behauptet jedoch, es sei gar kein Problem, neben Job und Familie schon 60 und Raid-bereit zu sein. Der Beit..."
     },
     {
-      "title": "Light No Fire: Hello Games-Chef Sean Murray stellt Release in Aussicht, hält Details aber zurück",
-      "link": "https://www.eurogamer.de/light-no-fire-sean-murray-entwicklung-fortschritt",
-      "pubDate": "04.12.2026 um 15:29 Uhr",
-      "timestamp": 1796398160.0,
+      "title": "The Game Awards: Geoff Keighley kündigt mysteriöse Technologie namens „Soul“ an",
+      "link": "https://www.eurogamer.de/the-game-awards-geoff-keighley-kundigt-mysteriose-technologie-namens-soul-an",
+      "pubDate": "05.12.2026 um 12:56 Uhr",
+      "timestamp": 1796475370.0,
       "source": "Eurogamer.de News",
-      "summary": "Es ist nun fast drei Jahre her, seit Light No Fire, der Nachfolger von No Man&rsquo;s Sky, sein faszinierendes Deb&uuml;t bei den Game Awards feierte,..."
+      "summary": "Geoff Keighley hat eine besondere &Uuml;berraschung f&uuml;r die Game Awards am 10. Dezember angek&uuml;ndigt. Demnach erwarten uns nicht nur Preisver..."
     },
     {
-      "title": "The Witcher IV: CD Projekt deutet neue Details bei den Game Awards an",
-      "link": "https://www.computerbase.de/news/gaming/the-game-awards-veranstaltung-lockt-mit-neuigkeiten-zu-the-witcher-iv.100675/",
-      "pubDate": "04.12.2026 um 15:57 Uhr",
-      "timestamp": 1796396220.0,
-      "source": "ComputerBase",
-      "summary": "Vor zwei Jahren gab es zu den Game Awards 2024 einen ersten Trailer zu The Witcher IV, dieses Jahr könnte es den zweiten geben: Moderator Geoff Keighl..."
-    },
-    {
-      "title": "Guilty Gear Strive führt Capcoms umstrittene Steuerung ein",
-      "link": "https://www.eurogamer.de/guilty-gear-strive-nexus-controls-steuerung",
-      "pubDate": "04.12.2026 um 14:48 Uhr",
-      "timestamp": 1796395730.0,
+      "title": "Star Wars: The Old Republic: Update 8.0 bringt neue Story-Erweiterung am 15. Dezember",
+      "link": "https://www.eurogamer.de/star-wars-the-old-republic-update-story-erweiterung-15-dezember",
+      "pubDate": "05.12.2026 um 12:30 Uhr",
+      "timestamp": 1796473830.0,
       "source": "Eurogamer.de News",
-      "summary": "Arc System Works hat die sogenannten &bdquo;Nexus Controls&ldquo; f&uuml;r Guilty Gear Strive angek&uuml;ndigt. Das brillante Fighting Game erschien b..."
+      "summary": "Auch nach dem traurigen Ende von BioWare lebt Star Wars: The Old Republic weiter. Am 15. Dezember erscheint das n&auml;chste gro&szlig;e Update zum MM..."
     },
     {
-      "title": "Path of Exile 2 präsentiert kleines, aber feines Feature, das die Community jetzt schon als Gamechanger sieht",
-      "link": "https://mein-mmo.de/path-of-exile-2-pausen-feature-begeisterung/",
-      "pubDate": "04.12.2026 um 14:45 Uhr",
-      "timestamp": 1796395545.0,
+      "title": "Twitch-Streamer Tyler1 kann viel mehr als LoL und Geschrei, das Multitalent würde euch wohl auch in Schach und WoW entthronen",
+      "link": "https://mein-mmo.de/twitch-streamer-tyler1-kann-viel-mehr-als-lol-und-geschrei/",
+      "pubDate": "05.12.2026 um 12:00 Uhr",
+      "timestamp": 1796472000.0,
       "source": "Mein-MMO",
-      "summary": "Path of Exile 2 hat ein neues kleines Feature angekündigt. Obwohl es unscheinbar wirkt, kommt es bei Spielern jetzt schon großartig an. Der Beitrag Pa..."
+      "summary": "Tyler1 ist ein großer Twitch-Streamer, der vielen durch Ausraster und LoL bekannt ist. Aber er ist ein echtes Gaming-Wunderkind. Der Beitrag Twitch-St..."
     },
     {
-      "title": "Monopoly GO: Alle gratis Würfel im Dezember 2026 – Die neuen Codes von heute",
-      "link": "https://mein-mmo.de/monopoly-go-kostenlose-wuerfel-bekommen/",
-      "pubDate": "04.12.2026 um 14:44 Uhr",
-      "timestamp": 1796395470.0,
-      "source": "Mein-MMO",
-      "summary": "In Monopoly GO! kostenlose Würfel bekommen, ist nicht schwer. In unserem Guide zeigen wir euch, wie ihr ganz einfach an Würfel kommt. Der Beitrag Mono..."
-    },
-    {
-      "title": "Avengers Doomsday: Zuschauer müssen laut Russo-Brüdern nur zwei Marvel-Produktionen kennen",
-      "link": "https://www.eurogamer.de/avengers-doomsday-russo-bruedern-loki-und-endgame-reichen",
-      "pubDate": "04.12.2026 um 14:37 Uhr",
-      "timestamp": 1796395040.0,
-      "source": "Eurogamer.de News",
-      "summary": "Mit Avengers: Doomsday startet am 17. Dezember das n&auml;chste gro&szlig;e Marvel-Spektakel. Mit einem derart vollbesetzten Cast ist eigentlich ebens..."
-    },
-    {
-      "title": "Ein Jahr nach dem Crucial-Aus: Micron stellt DDR5-9200 vor, Gamer dürfen nur zuschauen",
-      "link": "https://www.computerbase.de/news/arbeitsspeicher/ein-jahr-nach-dem-crucial-aus-micron-stellt-ddr5-9200-vor-aber-gamer-duerfen-nur-zuschauen.100674/",
-      "pubDate": "04.12.2026 um 15:37 Uhr",
-      "timestamp": 1796395020.0,
+      "title": "WireGuard v2: KI-Fortschritte läuten das Ende der bisherigen Kryptografie ein",
+      "link": "https://www.computerbase.de/news/apps/wireguard-v2-vpn-entwickler-will-der-ki-zuvorkommen.100686/",
+      "pubDate": "05.12.2026 um 12:57 Uhr",
+      "timestamp": 1796471820.0,
       "source": "ComputerBase",
-      "summary": "Fast auf den Tag genau ein Jahr nach dem angekündigten Aus für Crucial stellt Micron neue DDR5-Speichermodule für Desktop-PCs und Notebooks vor. Mit 6..."
+      "summary": "Die Fortschritte künstlicher Intelligenz in der Kryptoanalyse beschäftigen auch WireGuard-Entwickler Jason A. Donenfeld. Er untersucht bereits, wie si..."
     },
     {
-      "title": "Final Fantasy XIV: Brief des Produzenten 94 – Zusammenfassung, Inhalte, Neuerungen und mehr auf Deutsch im Live-Ticker",
-      "link": "https://mein-mmo.de/ff14-live-letter-94-ticker/",
-      "pubDate": "04.12.2026 um 14:30 Uhr",
-      "timestamp": 1796394645.0,
+      "title": "Marvel’s Wolverine: Dezember-Update bringt Boss-Rush-Modus, Permadeath und mehr",
+      "link": "https://www.eurogamer.de/marvels-wolverine-dezember-update-boss-rush-und-permadeath",
+      "pubDate": "05.12.2026 um 11:18 Uhr",
+      "timestamp": 1796469520.0,
+      "source": "Eurogamer.de News",
+      "summary": "Die verhaltene und oft umstrittene Reaktion auf Marvels Wolverine hat den Entwickler Insomniac Games nicht abgeschreckt. Ein neues Update hat nun eini..."
+    },
+    {
+      "title": "Die 5 besten Schmuggler aus Star Wars, die nicht Han Solo heißen",
+      "link": "https://mein-mmo.de/die-5-besten-schmuggler-aus-star-wars-die-nicht-han-solo-heissen/",
+      "pubDate": "05.12.2026 um 11:00 Uhr",
+      "timestamp": 1796468400.0,
       "source": "Mein-MMO",
-      "summary": "Am 4. Dezember 2026 läuft der 94. Live-Letter von FF14. MeinMMO ist für euch live dabei und versorgt euch mit den wichtigsten Neuerungen und Ankündigu..."
+      "summary": "Schmuggler gehören zu den unterschätztesten Figuren in Star Wars. Doch Charaktere wie Han Solo beweisen, wie einflussreich sie sein können.  Der Beitr..."
     },
     {
-      "title": "Die neue Season von Diablo 4 kickt direkt nach dem Start 3 Uniques raus",
-      "link": "https://mein-mmo.de/diablo-4-season-16-uniques-gesperrt/",
-      "pubDate": "04.12.2026 um 14:30 Uhr",
-      "timestamp": 1796394600.0,
+      "title": "Attack on Titan 3 erscheint am 10. Dezember für alle Plattformen",
+      "link": "https://www.eurogamer.de/attack-on-titan-3-release-10-dezember-2026",
+      "pubDate": "05.12.2026 um 10:38 Uhr",
+      "timestamp": 1796467110.0,
+      "source": "Eurogamer.de News",
+      "summary": "In wenigen Tagen ist es bereits so weit und Attack on Titan 3 erscheint f&uuml;r PC, PS5, Xbox Series X/S und Switch 2. Der neueste Titel von Koei Tec..."
+    },
+    {
+      "title": "Wenn ihr im deutschen Survival-Hit Enshrouded alles sehen wollt, müsst ihr bald zusätzlich zahlen und ich finde das richtig gut",
+      "link": "https://mein-mmo.de/enshrouded-paid-dlcs-meinung/",
+      "pubDate": "05.12.2026 um 10:00 Uhr",
+      "timestamp": 1796464800.0,
       "source": "Mein-MMO",
-      "summary": "Die 16. Season von Diablo 4 startet mit der Sperrung von 3 Items. Eins davon konnte euch einen krassen Leveling-Boost geben. Der Beitrag Die neue Seas..."
+      "summary": "Enshrouded möchte Geld von euch haben für die kommende Erweiterung. Ich sage: Gute Entscheidung! Die wissen, was sie tun. Der Beitrag Wenn ihr im deut..."
     },
     {
-      "title": "Über 300.000 Menschen wollen sie verbieten: Ein Netflix-Hit bekommt jetzt trotzdem eine 2. Staffel",
-      "link": "https://mein-mmo.de/netflix-verlaengert-hit-serie-trotz-petition/",
-      "pubDate": "04.12.2026 um 14:30 Uhr",
-      "timestamp": 1796394600.0,
+      "title": "GTA 6: Fans sehen in Zombie-Minispiel-Karte verblüffende Liberty-City-Ähnlichkeit",
+      "link": "https://www.eurogamer.de/gta-6-zombie-minispiel-karte-aehnlichkeit-liberty-city",
+      "pubDate": "05.12.2026 um 09:45 Uhr",
+      "timestamp": 1796463900.0,
+      "source": "Eurogamer.de News",
+      "summary": "GTA-6-Spielern ist es gelungen, in eine Karte einzudringen, die das spielbare Zombie-Minispiel dieses Krimi-Spektakels enth&auml;lt, und was sie dort ..."
+    },
+    {
+      "title": "Lego-Playstation: Mod-Kit BrickStation erreicht Kickstarter-Ziel",
+      "link": "https://www.eurogamer.de/lego-playstation-mod-kit-brickstation-kickstarter-ziel",
+      "pubDate": "05.12.2026 um 09:12 Uhr",
+      "timestamp": 1796461970.0,
+      "source": "Eurogamer.de News",
+      "summary": "Der gr&ouml;&szlig;te Nachteil des Anfang dieses Jahres erschienenen Lego-PlayStation-Bausatzes ist, dass er zwar wie das Original aussieht, aber kein..."
+    },
+    {
+      "title": "Netflix GlowNet: KI macht aus 8-Bit-Videos 4K-HDR-Material mit 16 Bit",
+      "link": "https://www.computerbase.de/news/audio-video-foto/netflix-glownet-ki-macht-aus-8-bit-videos-4k-hdr-material-mit-16-bit.100685/",
+      "pubDate": "05.12.2026 um 10:00 Uhr",
+      "timestamp": 1796461200.0,
+      "source": "ComputerBase",
+      "summary": "Alte Filmaufnahmen, Videos von einfachen Kameras und selbst die Ergebnisse generativer KI sollen sich künftig leichter in moderne Filmproduktionen int..."
+    },
+    {
+      "title": "Ein neuer Netflix-Anime ist das Düsterste, was ich dieses Jahr gesehen habe",
+      "link": "https://mein-mmo.de/netflix-anime-fool-night/",
+      "pubDate": "05.12.2026 um 09:00 Uhr",
+      "timestamp": 1796461200.0,
       "source": "Mein-MMO",
-      "summary": "Eine skandalöse Netflix-Serie wird jetzt verlängert, doch das freut nicht alle. Eine Petition will es verhindern. Der Beitrag Über 300.000 Menschen wo..."
+      "summary": "WoW-Dämon Cortyn hat einen Anime entdeckt, der nichts für schwache Gemüter ist. Netflix hat sich ein richtig finsteres Meisterwerk gesichert. Der Beit..."
     },
     {
-      "title": "Die 30 besten Survival-Games 2026 für PS5, Steam und Xbox",
-      "link": "https://mein-mmo.de/beste-survival-games/",
-      "pubDate": "04.12.2026 um 14:30 Uhr",
-      "timestamp": 1796394600.0,
+      "title": "Damit ihr in Palworld Update 1.1 perfekt gerüstet mit den Turmbossen losziehen könnt, haben wir hier unsere 7 Tipps für euch",
+      "link": "https://mein-mmo.de/palworld-1-1-vorbereitungen/",
+      "pubDate": "05.12.2026 um 08:00 Uhr",
+      "timestamp": 1796457600.0,
       "source": "Mein-MMO",
-      "summary": "Seid ihr hart genug, um euer Überleben zu sichern? Der Beitrag Die 30 besten Survival-Games 2026 für PS5, Steam und Xbox erschien zuerst auf Mein-MMO."
+      "summary": "MeinMMO-Autorin Sophia Weiß bereitet sich auf Palworld 1.1 vor. Das sind ihre sieben Tipps, damit ihr auch pünktlich bereit seid. Der Beitrag Damit ih..."
     },
     {
-      "title": "GTA 6: Jagd freischalten, alle 15 Target Decks von Bret Vogel und seltene Tiere finden",
-      "link": "https://www.playcentral.de/gta-6-jagd-bret-vogel/",
-      "pubDate": "04.12.2026 um 14:19 Uhr",
-      "timestamp": 1796393974.0,
-      "source": "PlayCentral",
-      "summary": "Spielt nach Coffee Break in Kapitel 2 als Jason und wartet auf die Nachricht von Bret Vogel. Reist allein zur Hütte in Lummox County, um Veteran Hunte..."
+      "title": "Im Test vor 15 Jahren: Die Crucial M4 hatte ein MHD von nur 216 Tagen",
+      "link": "https://www.computerbase.de/news/storage/im-test-vor-15-jahren-die-crucial-m4-hatte-ein-mhd-von-nur-216-tagen.100593/",
+      "pubDate": "05.12.2026 um 08:00 Uhr",
+      "timestamp": 1796454000.0,
+      "source": "ComputerBase",
+      "summary": "Mit der Firmware 0009 steigerte Crucial die Leistung seiner SSD M4 (im Test vor 15 Jahren) nachträglich um bis zu 20 Prozent. Anfang 2012 wurde allerd..."
+    },
+    {
+      "title": "Geheime Änderung in Diablo 4 sorgt dafür, dass ihr in Season 16 wieder richtig flott leveln könnt",
+      "link": "https://mein-mmo.de/diablo-4-geheime-aenderungen-season-16-wieder-richtig-flott-leveln/",
+      "pubDate": "05.12.2026 um 07:00 Uhr",
+      "timestamp": 1796454000.0,
+      "source": "Mein-MMO",
+      "summary": "Season 16 brachte neue Inhalte und Änderungen zu Diablo 4 - manche wurden nicht angekündigt. Eine davon eignet sich richtig gut zum Leveln. Der Beitra..."
+    },
+    {
+      "title": "Kurz vor den ersten Raids in WoW Forever ändert Blizzard noch einmal die Power vieler Klassen – Patch Notes für die Hotfixes vom 5. Dezember",
+      "link": "https://mein-mmo.de/wow-forever-hotfixes-5-dezember-2026-patch-notes/",
+      "pubDate": "05.12.2026 um 06:59 Uhr",
+      "timestamp": 1796453976.0,
+      "source": "Mein-MMO",
+      "summary": "In der Nacht vom 04. auf den 05. Dezember hat Blizzard für WoW: Forever neue Hotfixes implementiert. MeinMMO hat die Patch Notes für euch. Der Beitrag..."
     }
   ],
   "int": [
     {
-      "title": "Marvel's Digital App is Officially Shutting Down in 2026",
-      "link": "https://www.polygon.com/marvel-unlimited-shutting-down-end-date-november-2026/",
-      "pubDate": "05.12.2026 um 02:58 Uhr",
-      "timestamp": 1796439498.0,
+      "title": "Nightdive Studios wanted to integrate Thief's best mod into its superb remaster, but was stopped by Silent Hill sound effects: 'It was immediately not very feasible for us'",
+      "link": "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us/",
+      "pubDate": "05.12.2026 um 13:53 Uhr",
+      "timestamp": 1796478784.0,
+      "source": "PCGamer latest",
+      "summary": "\"The next question was, well, could we approach them about creating something new?\""
+    },
+    {
+      "title": "Warsaw is set to name a street after Geralt of Rivia in honor of Poland's The Witcher series",
+      "link": "https://www.gamesradar.com/games/the-witcher/warsaw-is-set-to-name-a-street-after-geralt-of-rivia-in-honor-of-polands-the-witcher-series/",
+      "pubDate": "05.12.2026 um 13:48 Uhr",
+      "timestamp": 1796478502.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "Toss a coin."
+    },
+    {
+      "title": "Divinity builds on Baldur's Gate 3's customizability with an expanded character creator",
+      "link": "https://www.gamesradar.com/games/baldur-s-gate/divinity-builds-on-baldurs-gate-3s-customizability-with-an-expanded-character-creator-if-you-want-to-customize-your-lizards-genitals-be-my-guest/",
+      "pubDate": "05.12.2026 um 13:27 Uhr",
+      "timestamp": 1796477263.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "\"We just let the player do it\""
+    },
+    {
+      "title": "The 5 Best GTA 6 Story Missions, Ranked",
+      "link": "https://www.polygon.com/gta-6-best-missions-ranked/",
+      "pubDate": "05.12.2026 um 13:00 Uhr",
+      "timestamp": 1796475619.0,
       "source": "Polygon.com",
-      "summary": "Marvel's digital comics app Marvel Unlimited will shut down after 19 years as Webtoon takes over and launches the Marvel Comics app."
+      "summary": "Grand Theft Auto 6 features 100 thrilling story missions. These are the best of the best."
+    },
+    {
+      "title": "GTA 6 devs were \"nervous\" about a Chapter 1 \"slice-of-life\" mission",
+      "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-devs-were-nervous-about-a-chapter-1-slice-of-life-mission-but-rockstar-boss-says-those-non-violent-moments-are-his-favorite/",
+      "pubDate": "05.12.2026 um 12:49 Uhr",
+      "timestamp": 1796474958.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "\"You've got to figure out something entertaining to do\""
+    },
+    {
+      "title": "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'",
+      "link": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
+      "pubDate": "05.12.2026 um 12:39 Uhr",
+      "timestamp": 1796474385.0,
+      "source": "PCGamer latest",
+      "summary": "\"My personal taste in writing is very close to how AI sounds.\""
+    },
+    {
+      "title": "Joey Pants Reveals Why He Originally Turned Down 'Violent Night 2'",
+      "link": "https://www.polygon.com/violent-night-2-joey-pants-interview/",
+      "pubDate": "05.12.2026 um 12:01 Uhr",
+      "timestamp": 1796472078.0,
+      "source": "Polygon.com",
+      "summary": "An interview with actor Joe Pantoliano about his role in Violent Night 2, including why he initially turned the movie down."
+    },
+    {
+      "title": "One of the Best Cartoons Ever Made Is Now Streaming for Free on Pluto TV",
+      "link": "https://www.polygon.com/samurai-jack-where-to-stream-pluto-tv-free/",
+      "pubDate": "05.12.2026 um 11:06 Uhr",
+      "timestamp": 1796468778.0,
+      "source": "Polygon.com",
+      "summary": "All five seasons of Samurai Jack are on Pluto TV, including the finale fans waited 13 years to see."
+    },
+    {
+      "title": "Forget Silksong DLC, 2026's Best Metroidvania Is a Must-Play on Steam",
+      "link": "https://www.polygon.com/monomoon-pc-recommendation/",
+      "pubDate": "05.12.2026 um 11:00 Uhr",
+      "timestamp": 1796468417.0,
+      "source": "Polygon.com",
+      "summary": "The puzzling Monomoon combines Animal Well and Tunic into the year's best Metroidvania."
+    },
+    {
+      "title": "Forget Blade Runner 2099, Ridley Scott’s Canceled Sci-Fi Series Is Westworld Meets Blade Runner",
+      "link": "https://www.polygon.com/ridley-scott-raised-by-wolves-hbo-peak-scifi/",
+      "pubDate": "05.12.2026 um 10:05 Uhr",
+      "timestamp": 1796465117.0,
+      "source": "Polygon.com",
+      "summary": "With Blade Runner 2099 out, revisit Raised by Wolves, the canceled HBO Max sci-fi series about two androids raising human children on an alien planet."
+    },
+    {
+      "title": "A Definitive List of Every 'Doctor Who' Christmas Episode, Ranked From Worst to Best",
+      "link": "https://www.polygon.com/the-best-doctor-who-christmas-specials-ranked/",
+      "pubDate": "05.12.2026 um 10:00 Uhr",
+      "timestamp": 1796464817.0,
+      "source": "Polygon.com",
+      "summary": "'Doctor Who' has had Christmas specials since 2005, but which one of them stands out as the best? Let our definitive ranking tell you."
+    },
+    {
+      "title": "Kill Team: Armageddon review - \"An essential purchase\"",
+      "link": "https://www.gamesradar.com/tabletop-gaming/kill-team-armageddon-review/",
+      "pubDate": "05.12.2026 um 10:00 Uhr",
+      "timestamp": 1796464800.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "Our expert goes hands-on with the new Kill Team: Armageddon box set. Here's why they think it deserves a spot in your collection"
+    },
+    {
+      "title": "26 Years Later, Peppermint Patty's Final 'Peanuts' Strip Is Still Her Most Memorable Quote",
+      "link": "https://www.polygon.com/peanuts-best-peppermint-patty-quote/",
+      "pubDate": "05.12.2026 um 09:04 Uhr",
+      "timestamp": 1796461457.0,
+      "source": "Polygon.com",
+      "summary": "Even the best games in the world have to end sooner or later"
+    },
+    {
+      "title": "33 Years Later, the Best 'Calvin and Hobbes' Quote About Love Is Still an All-Time Classic",
+      "link": "https://www.polygon.com/calvin-hobbes-love/",
+      "pubDate": "05.12.2026 um 09:00 Uhr",
+      "timestamp": 1796461217.0,
+      "source": "Polygon.com",
+      "summary": "The stuff of poetry, or a simple chemical reaction to keep your parents from throttling you?"
     },
     {
       "title": "The game that saw Palworld's riff on Pokemon and said 'hold my beer' reveals another creature clone",
@@ -161,22 +265,6 @@
       "timestamp": 1796433253.0,
       "source": "Latest from GamesRadar+",
       "summary": "\"Meet our sweet cat! You can give it some pets\""
-    },
-    {
-      "title": "51 Years Ago, 'Peanuts' Put Snoopy in Its Weirdest Love Triangle",
-      "link": "https://www.polygon.com/peanuts-linus-snoopy-truffles/",
-      "pubDate": "05.12.2026 um 01:00 Uhr",
-      "timestamp": 1796432417.0,
-      "source": "Polygon.com",
-      "summary": "It's hard to catch a line drive when you have tears in your eyes"
-    },
-    {
-      "title": "Two of D&D’s Missing Species Return in a New Forgotten Realms Book",
-      "link": "https://www.polygon.com/dnd-dungeons-dragons-forgotten-realms-guide-to-the-dalelands-half-elf-orc/",
-      "pubDate": "05.12.2026 um 01:00 Uhr",
-      "timestamp": 1796432417.0,
-      "source": "Polygon.com",
-      "summary": "Guide to the Dalelands is a new Forgotten Realms supplement from Ed Greenwood, and it includes rules for half-elves and half-orcs."
     },
     {
       "title": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
@@ -201,97 +289,81 @@
       "timestamp": 1796429194.0,
       "source": "IGN All",
       "summary": "Emmy-award winning actor Stephen Root, now best known as the voice of Brian Heder in GTA 6, says he recorded a jaw-dropping 15,000 lines of ADR for Ro..."
-    },
-    {
-      "title": "Outliving BioWare, Star Wars: The Old Republic is getting another massive content update",
-      "link": "https://www.gamesradar.com/games/mmo/outliving-bioware-star-wars-the-old-republic-is-getting-another-massive-content-update-with-a-whole-new-planet-15-years-after-the-mmo-launched/",
-      "pubDate": "04.12.2026 um 23:51 Uhr",
-      "timestamp": 1796428270.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "BioWare is survived by its MMO"
-    },
-    {
-      "title": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
-      "link": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
-      "pubDate": "04.12.2026 um 23:38 Uhr",
-      "timestamp": 1796427498.0,
-      "source": "PCGamer latest",
-      "summary": "Stephen Gillett is taking over Twitch in January, and some users have concerns about where the company is headed."
-    },
-    {
-      "title": "Spider-Man: Beyond the Spider-Verse Officially Reveals New Teaser and Story Details",
-      "link": "https://www.polygon.com/spider-man-beyond-the-spider-verse-teaser-poster-official-synopsis/",
-      "pubDate": "04.12.2026 um 23:18 Uhr",
-      "timestamp": 1796426307.0,
-      "source": "Polygon.com",
-      "summary": "Sony reveals a new teaser, poster, and plot details on Spider-Man: Beyond the Spider-Verse, which brings back Miles Morales as Spidey and the Prowler."
-    },
-    {
-      "title": "World Of Warcraft: Forever Is Teasing A Brand New, Pirate-Themed Raid",
-      "link": "https://kotaku.com/world-of-warcraft-forever-is-teasing-a-brand-new-pirate-themed-raid-2001004259",
-      "pubDate": "04.12.2026 um 23:02 Uhr",
-      "timestamp": 1796425336.0,
-      "source": "Kotaku",
-      "summary": "Bring on the booty"
-    },
-    {
-      "title": "Crusader Kings 3 Game Director Used AI To Write Silk And Silver DLC Content And It Turned Out Badly",
-      "link": "https://kotaku.com/crusader-kings-3-game-director-used-ai-to-write-silk-and-silver-dlc-content-and-it-turned-out-badly-2001004250",
-      "pubDate": "04.12.2026 um 23:00 Uhr",
-      "timestamp": 1796425221.0,
-      "source": "Kotaku",
-      "summary": "'A portion of the events have writing that is significantly below our quality standards'"
-    },
-    {
-      "title": "Spider-Man: Beyond the Spider-Verse Teaser Suggests Brand New Day Post-Credits Scene Was Pointing to Miles Morales All Along",
-      "link": "https://www.ign.com/articles/spider-man-beyond-the-spider-verse-teaser-suggests-brand-new-day-post-credits-scene-was-pointing-to-miles-morales-all-along",
-      "pubDate": "04.12.2026 um 22:48 Uhr",
-      "timestamp": 1796424498.0,
-      "source": "IGN All",
-      "summary": "A new teaser trailer for Spider-Man: Beyond the Spider-Verse suggests that Spider-Man: Brand New Day's Spidey Tracker post-credits scene was pointing ..."
-    },
-    {
-      "title": "Above the Below Review",
-      "link": "https://www.ign.com/articles/above-the-below-review",
-      "pubDate": "04.12.2026 um 22:47 Uhr",
-      "timestamp": 1796424445.0,
-      "source": "IGN All",
-      "summary": "Review: Idris Elba's Above the Below is a kind of odd, kind of boring, but not necessarily bad survival adventure story."
-    },
-    {
-      "title": "Diablo 4 players are tracking the season 16 changes Blizzard didn't mention",
-      "link": "https://www.gamesradar.com/games/diablo/diablo-4-players-are-tracking-the-season-16-changes-blizzard-didnt-mention-like-mythics-dropping-way-more-consistently/",
-      "pubDate": "04.12.2026 um 22:31 Uhr",
-      "timestamp": 1796423475.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "Watch out for the Butcher the next time you're running the Pit"
-    },
-    {
-      "title": "How to get the resource crusher in Subnautica 2",
-      "link": "https://www.polygon.com/subnautica-2-resource-crusher-blueprint-how-to-get/",
-      "pubDate": "04.12.2026 um 22:28 Uhr",
-      "timestamp": 1796423314.0,
-      "source": "Polygon.com",
-      "summary": "Tracking down Subnautica 2's crusher blueprint is a tricky task. Here's where to find the crusher in Subnautica 2"
-    },
-    {
-      "title": "Square Enix hears your demands for more classic JRPGs: \"I see the many expectations\"",
-      "link": "https://www.gamesradar.com/games/jrpg/square-enix-hears-your-demands-for-more-classic-jrpgs-i-see-the-many-expectations-that-people-have-been-voicing/",
-      "pubDate": "04.12.2026 um 22:14 Uhr",
-      "timestamp": 1796422465.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "\"Octopath Traveler 3 reveal will literally make me cry,\" says one fan"
-    },
-    {
-      "title": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
-      "link": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
-      "pubDate": "04.12.2026 um 22:13 Uhr",
-      "timestamp": 1796422406.0,
-      "source": "PCGamer latest",
-      "summary": "A government filing says PlayerUnknown Productions had been looking for new financial backers since early 2025, but had come up empty."
     }
   ],
   "sim": [
+    {
+      "title": "Rennsport set to give 911 GT4 R its sim racing debut",
+      "link": "https://traxion.gg/rennsport-set-to-give-911-gt4-r-its-sim-racing-debut/",
+      "pubDate": "05.12.2026 um 13:34 Uhr",
+      "timestamp": 1796477680.0,
+      "source": "Traxion.GG",
+      "summary": "Rennsport has apparently teased the brand-new Porsche 911 GT4 R for inclusion in its upcoming GT4 Expansion Pack DLC. The post Rennsport set to give 9..."
+    },
+    {
+      "title": "Yangwang Teases a Vision Gran Turismo Concept",
+      "link": "https://www.gtplanet.net/yangwang-teases-a-vision-gran-turismo-concept-20261205/",
+      "pubDate": "05.12.2026 um 12:05 Uhr",
+      "timestamp": 1796472337.0,
+      "source": "GTPlanet",
+      "summary": "Chinese brand Yangwang, part of the BYD Auto group, has become the latest manufacturer to get on board the Vision Gran Turismo project, teasing its ow..."
+    },
+    {
+      "title": "Gran Turismo Creator Wants Next Game to “Put Forward a New Concept”",
+      "link": "https://www.gtplanet.net/gran-turismo-creator-wants-next-game-to-put-forward-a-new-concept-20261205/",
+      "pubDate": "05.12.2026 um 10:43 Uhr",
+      "timestamp": 1796467428.0,
+      "source": "GTPlanet",
+      "summary": "Kazunori Yamauchi says he wants the next numbered Gran Turismo to \"put forward a new concept,\" and that work toward the \"next new challenge\" is alread..."
+    },
+    {
+      "title": "This modified Corolla Van will be recreated in Gran Turismo",
+      "link": "https://traxion.gg/gran-turismo-awards-2026-won-by-corolla-van-will-be-recreated-in-game/",
+      "pubDate": "05.12.2026 um 10:14 Uhr",
+      "timestamp": 1796465666.0,
+      "source": "Traxion.GG",
+      "summary": "The modified Japanese van has won the prestigious Gran Turismo Award. It may appear in the Gran Turismo 7 game and will definitely appear in a GT titl..."
+    },
+    {
+      "title": "A Drift-Built Toyota Corolla Van is Coming to Gran Turismo",
+      "link": "https://www.gtplanet.net/a-drift-built-toyota-corolla-van-is-coming-to-gran-turismo-20261205/",
+      "pubDate": "05.12.2026 um 09:57 Uhr",
+      "timestamp": 1796464659.0,
+      "source": "GTPlanet",
+      "summary": "A drift-built 1985 Toyota Corolla Van from Japan's Low Brain team has won the first Gran Turismo Awards held in Japan, earning it a place in a future ..."
+    },
+    {
+      "title": "HRC ‘Honda’ NSX Gr.4 completes Gran Turismo 7 Spec IV update roster",
+      "link": "https://traxion.gg/hrc-honda-nsx-gr-4-completes-gran-turismo-7-spec-iv-update/",
+      "pubDate": "05.12.2026 um 09:43 Uhr",
+      "timestamp": 1796463785.0,
+      "source": "Traxion.GG",
+      "summary": "The ‘seventh’ car is a Honda NSX, but with a different brand name. ‘HRC’ becomes a Gran Turismo World Seire partner for 2027. The post HRC ‘Honda’ NSX..."
+    },
+    {
+      "title": "Yangwang is working on a Vision Gran Turismo concept",
+      "link": "https://traxion.gg/yangwang-is-working-on-a-vision-gran-turismo-concept/",
+      "pubDate": "05.12.2026 um 09:26 Uhr",
+      "timestamp": 1796462799.0,
+      "source": "Traxion.GG",
+      "summary": "Another brand joins the illustrious VGT ranks. The post Yangwang is working on a Vision Gran Turismo concept appeared first on Traxion.GG."
+    },
+    {
+      "title": "Honda’s HRC division becomes 2027 Gran Turismo World Series partner",
+      "link": "https://traxion.gg/hondas-hrc-division-becomes-gran-turismo-world-series-partner-for-2027/",
+      "pubDate": "05.12.2026 um 09:01 Uhr",
+      "timestamp": 1796461296.0,
+      "source": "Traxion.GG",
+      "summary": "‘HRC’ becomes a Gran Turismo World Series partner for 2027, announced at the World Finals in Tokyo alongside the new Prelude Gr.3 car. The post Honda’..."
+    },
+    {
+      "title": "GT World Series 2026 Finals Live Stream: Manufacturers Cup",
+      "link": "https://www.gtplanet.net/gt-world-series-2026-finals-live-stream-manufacturers-cup-20261205/",
+      "pubDate": "05.12.2026 um 07:35 Uhr",
+      "timestamp": 1796456129.0,
+      "source": "GTPlanet",
+      "summary": "The Gran Turismo World Series Manufacturers Cup title is decided in Tokyo on December 5..."
+    },
     {
       "title": "Gran Turismo 7 Autumn Ring Gameplay: All Five Layouts in Direct Capture",
       "link": "https://www.gtplanet.net/gran-turismo-7-autumn-ring-gameplay-all-five-layouts-in-direct-capture-20261204/",
@@ -347,78 +419,6 @@
       "timestamp": 1796381684.0,
       "source": "Traxion.GG",
       "summary": "Six of the seven cars expected in Gran Turismo 7's Spec IV Part 2 update have now been unveiled, including a Gr.3 Honda Prelude. The post Six new Gran..."
-    },
-    {
-      "title": "Gran Turismo 7’s revamped Autumn Ring has five layouts, including an 8.7km version",
-      "link": "https://traxion.gg/gt7s-revamped-autumn-ring-has-five-layouts-including-an-8-7km-version/",
-      "pubDate": "04.12.2026 um 10:28 Uhr",
-      "timestamp": 1796380082.0,
-      "source": "Traxion.GG",
-      "summary": "Gran Turismo 7's reimagined Autumn Ring track is set to feature five layouts, including an extended 8.7 km-long 'Grand Prix' version. The post Gran Tu..."
-    },
-    {
-      "title": "Gran Turismo 7 is Now the Series’ Best-Seller, Yamauchi Believes",
-      "link": "https://www.gtplanet.net/gran-turismo-7-is-now-the-series-best-seller-yamauchi-believes-20261204/",
-      "pubDate": "04.12.2026 um 09:10 Uhr",
-      "timestamp": 1796375415.0,
-      "source": "GTPlanet",
-      "summary": "Kazunori Yamauchi tells GTPlanet he believes Gran Turismo 7 has overtaken Gran Turismo 3: A-Spec as the best-selling game in the series, and says its ..."
-    },
-    {
-      "title": "Gran Turismo “not given up” recreating Pikes Peak International Hill Climb",
-      "link": "https://traxion.gg/gran-turismo-not-given-up-recreating-pikes-peak-international-hill-climb/",
-      "pubDate": "04.12.2026 um 08:46 Uhr",
-      "timestamp": 1796373962.0,
-      "source": "Traxion.GG",
-      "summary": "There’s hope yet for Pikes Peak in Gran Turismo 7. The post Gran Turismo “not given up” recreating Pikes Peak International Hill Climb appeared first ..."
-    },
-    {
-      "title": "GT7’s Autumn Ring Revealed in First Video, Classic Layout Intact",
-      "link": "https://www.gtplanet.net/gt7s-autumn-ring-revealed-in-first-video-classic-layout-intact-20261204/",
-      "pubDate": "04.12.2026 um 07:53 Uhr",
-      "timestamp": 1796370809.0,
-      "source": "GTPlanet",
-      "summary": "A video from Gran Turismo World Series competitor Tomoaki Yamanaka gives us our first look at GT7's new Autumn Ring, with the original layout mostly i..."
-    },
-    {
-      "title": "Fanatec and Gran Turismo extend partnership, Intelligent Telemetry on the way",
-      "link": "https://traxion.gg/fanatec-and-gran-turismo-extend-partnership-intelligent-telemetry-on-the-way/",
-      "pubDate": "04.12.2026 um 07:00 Uhr",
-      "timestamp": 1796367600.0,
-      "source": "Traxion.GG",
-      "summary": "Fanatec wheels will remain the only devices used during Gran Turismo World Series events, with additional Gran Turismo 7 telemetry features in develop..."
-    },
-    {
-      "title": "Italian coffee maker used as Gran Turismo World Series trophies",
-      "link": "https://traxion.gg/italian-coffee-maker-used-as-gran-turismo-world-series-trophies/",
-      "pubDate": "04.12.2026 um 05:00 Uhr",
-      "timestamp": 1796360437.0,
-      "source": "Traxion.GG",
-      "summary": "The podium for the Gran Turismo World Series Nations Cup qualifying race, held at the World Finals in Tokyo, will receive a special trophy. A Bialetti..."
-    },
-    {
-      "title": "Gran Turismo 7 Weekly Challenges: Seven Swans a Swimming",
-      "link": "https://www.gtplanet.net/gran-turismo-7-weekly-challenges-seven-swans-a-swimming-20261203/",
-      "pubDate": "03.12.2026 um 20:30 Uhr",
-      "timestamp": 1796329800.0,
-      "source": "GTPlanet",
-      "summary": "The latest new set of Gran Turismo 7 Weekly Challenges goes live this Friday, December 4, updated right as your console clock ticks past midnight in y..."
-    },
-    {
-      "title": "Gran Turismo 7 Online Time Trial: Eight Ladies Lancing",
-      "link": "https://www.gtplanet.net/gran-turismo-7-online-time-trial-eight-ladies-lancing-20261203/",
-      "pubDate": "03.12.2026 um 17:00 Uhr",
-      "timestamp": 1796317200.0,
-      "source": "GTPlanet",
-      "summary": "A brand new Gran Turismo 7 Online Time Trial is now available, bringing a classic bit of Japanese car culture in to mark the weekend of the World Seri..."
-    },
-    {
-      "title": "Mercedes-AMG hot hatch showcased for Assetto Corsa EVO’s free roam update",
-      "link": "https://traxion.gg/mercedes-amg-hot-hatch-showcased-for-assetto-corsa-evos-free-roam-update/",
-      "pubDate": "03.12.2026 um 16:25 Uhr",
-      "timestamp": 1796315115.0,
-      "source": "Traxion.GG",
-      "summary": "The Mercedes-AMG A45 S 4MATIC+ will be released alongside free-roaming mode when Assetto Corsa EVO's V0.10 update drops next week. The post Mercedes-A..."
     },
     {
       "title": "iRacing Weekly Tune-in | eSports & Community Events | December 3rd to December 7th, 2026",
