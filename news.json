@@ -1,151 +1,247 @@
 {
   "de": [
     {
-      "title": "Nvidia in Erklärungsnot: Chefetage räumt erhebliche Mängel bei Finanzkontrollen ein",
-      "link": "https://www.computerbase.de/news/wirtschaft/fruehere-bewertungen-nicht-mehr-zulaessig-maengel-bei-finanzkontrollen-verzoegern-nvidias-quartalsbericht.100688/",
-      "pubDate": "05.12.2026 um 19:00 Uhr",
-      "timestamp": 1796493600.0,
+      "title": "Kryptografie-Beben: Die Schwäche steckt laut Anthropic und OpenAI in der Mathematik",
+      "link": "https://www.computerbase.de/news/apps/kryptografie-beben-die-schwaeche-steckt-laut-anthropic-und-openai-in-der-mathematik.100693/",
+      "pubDate": "06.12.2026 um 13:30 Uhr",
+      "timestamp": 1796560200.0,
       "source": "ComputerBase",
-      "summary": "Nvidia hat die Frist zum Einreichen des Formulars 10-Q an die US-Börsenaufsicht gerissen. Bei der Untersuchung von Beziehungen von CEO Huang und eines..."
+      "summary": "Anthropic und OpenAI haben in einer gemeinsamen Stellungnahme bestätigt, unabhängig voneinander Schwachstellen in kryptografischen Verfahren entdeckt ..."
     },
     {
-      "title": "Drei Jahre ein Rätsel: Overclocker entlarvt versteckte Übertaktungs­bremse der RTX 3050 mit KI",
-      "link": "https://www.computerbase.de/news/grafikkarten/drei-jahre-lang-gedrosselt-ki-entlarvt-versteckte-leistungsbremse-der-rtx-3050.100689/",
-      "pubDate": "05.12.2026 um 18:40 Uhr",
-      "timestamp": 1796492400.0,
-      "source": "ComputerBase",
-      "summary": "Beim Übertakten einer GeForce RTX 3050 stieß der Overclocker SkatterBencher im Jahr 2023 auf ein kurioses Phänomen: Mit steigender GPU-Spannung sank d..."
-    },
-    {
-      "title": "Metro 2039: 18 Minuten Gameplay zeigen die Shooter-Fortsetzung",
-      "link": "https://www.computerbase.de/news/gaming/metro-2039-18-minuten-gameplay-zeigen-die-shooter-fortsetzung.100684/",
-      "pubDate": "05.12.2026 um 18:20 Uhr",
-      "timestamp": 1796491200.0,
-      "source": "ComputerBase",
-      "summary": "Metro 2039 „gone Gold for Launch on February 4“ meldet der Publisher Deep Silver. Zu der kommenden Fortsetzung der beliebten Shooter-Serie wurde zudem..."
-    },
-    {
-      "title": "Larians größenwahnsinnige Versprechen für Divinity erinnern böse an gescheiterte MMO-Träume – doch genau dieses Studio könnte es packen",
-      "link": "https://mein-mmo.de/larians-grossenwahnsinnige-versprechen-fur-divinity/",
-      "pubDate": "05.12.2026 um 16:10 Uhr",
-      "timestamp": 1796487007.0,
+      "title": "Wer in Palworld 1.1 perfekt vorbereitet sein will, sollte diese 7 Tipps beachten",
+      "link": "https://mein-mmo.de/palworld-1-1-vorbereitungen/",
+      "pubDate": "06.12.2026 um 12:25 Uhr",
+      "timestamp": 1796559952.0,
       "source": "Mein-MMO",
-      "summary": "Die MeinMMO-Chefredakteurin Leya hat am meisten Sorge vor Größenwahn in Divinity - vertraut Larian aber dem Wahnsinn gerecht zu werden.  Der Beitrag L..."
+      "summary": "MeinMMO-Autorin Sophia Weiß bereitet sich auf Palworld 1.1 vor. Das sind ihre sieben Tipps, damit ihr auch pünktlich bereit seid. Der Beitrag Wer in P..."
     },
     {
-      "title": "Die 5 besten Schmuggler aus Star Wars, die nicht Han Solo heißen",
+      "title": "Resident Evil Veronica: Capcom zeigt das Remake nächste Woche bei den Game Awards",
+      "link": "https://www.eurogamer.de/resident-evil-veronica-game-awards",
+      "pubDate": "06.12.2026 um 12:04 Uhr",
+      "timestamp": 1796558640.0,
+      "source": "Eurogamer.de News",
+      "summary": "Capcom bringt Resident Evil Veronica in der kommenden Woche zu den Game Awards. Host Geoff Keighley k&uuml;ndigte den Auftritt des Spiels in einem neu..."
+    },
+    {
+      "title": "Die 5 coolsten Schmuggler aus Star Wars, die nicht Han Solo heißen",
       "link": "https://mein-mmo.de/die-5-besten-schmuggler-aus-star-wars-die-nicht-han-solo-heissen/",
-      "pubDate": "05.12.2026 um 16:00 Uhr",
-      "timestamp": 1796486400.0,
+      "pubDate": "06.12.2026 um 12:00 Uhr",
+      "timestamp": 1796558400.0,
       "source": "Mein-MMO",
       "summary": "Schmuggler gehören zu den unterschätztesten Figuren in Star Wars. Doch Charaktere wie Han Solo beweisen, wie einflussreich sie sein können.  Der Beitr..."
     },
     {
-      "title": "Kundendaten in Gefahr: Hoster webgo meldet Cyberangriff und rät zum Passwortwechsel",
-      "link": "https://www.computerbase.de/news/wirtschaft/cyberangriff-auf-hoster-webgo-angreifer-sollen-zugriff-auf-kundendaten-erhalten-haben.100687/",
-      "pubDate": "05.12.2026 um 16:30 Uhr",
-      "timestamp": 1796484600.0,
-      "source": "ComputerBase",
-      "summary": "Unbefugte haben sich bei einem Cyberangriff auf webgo womöglich Zugriff auf Kunden- und Vertragsverwaltung verschafft. Neben Kontaktdaten können auch ..."
-    },
-    {
-      "title": "Spider-Man: Beyond the Spider-Verse hat endlich einen ersten Teaser und der Trailer folgt bald",
-      "link": "https://www.eurogamer.de/spider-man-beyond-the-spider-verse-hat-endlich-einen-ersten-teaser-und-der-trailer-folgt-bald",
-      "pubDate": "05.12.2026 um 13:54 Uhr",
-      "timestamp": 1796478870.0,
-      "source": "Eurogamer.de News",
-      "summary": "Spider-Man: Into the Spider-Verse hat sich in Rekordzeit zu einem meiner Lieblingsfilme entwickelt. Mit einer unfassbar emotionalen Story sowie atembe..."
-    },
-    {
-      "title": "Spieler von WoW Forever rechnet vor: Wer jetzt schon 60 und bereit für den Raid ist, tut nur so als hätte er ein Leben",
-      "link": "https://mein-mmo.de/wow-forever-60-pre-bis-spielzeit/",
-      "pubDate": "05.12.2026 um 13:00 Uhr",
-      "timestamp": 1796475600.0,
+      "title": "Unser Platz 1 der MMORPGs mit den besten Quests hat eines der großartigsten Rollenspiele der letzten Jahre maßgeblich beeinflusst",
+      "link": "https://mein-mmo.de/kingdom-come-2-einfluss-quests-the-secret-world/",
+      "pubDate": "06.12.2026 um 12:00 Uhr",
+      "timestamp": 1796558400.0,
       "source": "Mein-MMO",
-      "summary": "WoW: Forever kostet viel Zeit. Manch einer behauptet jedoch, es sei gar kein Problem, neben Job und Familie schon 60 und Raid-bereit zu sein. Der Beit..."
+      "summary": "Kingdom Come Deliverance 2 ist eine großartige RPG-Erfahrung. Einer der Entwickler verrät jetzt, welches MMO seine Arbeit beeinflusst hat. Der Beitrag..."
     },
     {
-      "title": "The Game Awards: Geoff Keighley kündigt mysteriöse Technologie namens „Soul“ an",
-      "link": "https://www.eurogamer.de/the-game-awards-geoff-keighley-kundigt-mysteriose-technologie-namens-soul-an",
-      "pubDate": "05.12.2026 um 12:56 Uhr",
-      "timestamp": 1796475370.0,
+      "title": "PlayerUnknown Productions: Studio von PUBG-Schöpfer Brendan Greene meldet Insolvenz an",
+      "link": "https://www.eurogamer.de/playerunknown-productions-brendan-greene-insolvenz",
+      "pubDate": "06.12.2026 um 11:30 Uhr",
+      "timestamp": 1796556600.0,
       "source": "Eurogamer.de News",
-      "summary": "Geoff Keighley hat eine besondere &Uuml;berraschung f&uuml;r die Game Awards am 10. Dezember angek&uuml;ndigt. Demnach erwarten uns nicht nur Preisver..."
+      "summary": "Der Traum, das Internet neu zu erfinden, ist offenbar ausgetr&auml;umt: PlayerUnknown Productions, das Studio von PUBG-Sch&ouml;pfer Brendan Greene, h..."
     },
     {
-      "title": "Star Wars: The Old Republic: Update 8.0 bringt neue Story-Erweiterung am 15. Dezember",
-      "link": "https://www.eurogamer.de/star-wars-the-old-republic-update-story-erweiterung-15-dezember",
-      "pubDate": "05.12.2026 um 12:30 Uhr",
-      "timestamp": 1796473830.0,
-      "source": "Eurogamer.de News",
-      "summary": "Auch nach dem traurigen Ende von BioWare lebt Star Wars: The Old Republic weiter. Am 15. Dezember erscheint das n&auml;chste gro&szlig;e Update zum MM..."
-    },
-    {
-      "title": "Twitch-Streamer Tyler1 kann viel mehr als LoL und Geschrei, das Multitalent würde euch wohl auch in Schach und WoW entthronen",
-      "link": "https://mein-mmo.de/twitch-streamer-tyler1-kann-viel-mehr-als-lol-und-geschrei/",
-      "pubDate": "05.12.2026 um 12:00 Uhr",
-      "timestamp": 1796472000.0,
+      "title": "Ein Spiel auf Steam beweist gerade, warum es sich lohnt eine eigene Engine zu entwickeln",
+      "link": "https://mein-mmo.de/spiel-steam-rimworld-eigene-engine-gelohnt-performance/",
+      "pubDate": "06.12.2026 um 11:28 Uhr",
+      "timestamp": 1796556523.0,
       "source": "Mein-MMO",
-      "summary": "Tyler1 ist ein großer Twitch-Streamer, der vielen durch Ausraster und LoL bekannt ist. Aber er ist ein echtes Gaming-Wunderkind. Der Beitrag Twitch-St..."
+      "summary": "Das Spiel Rimworld ist von Unity auf seine eigene Engine gewechselt. Laut Entwickler hat sich das mehr als gelohnt. Der Beitrag Ein Spiel auf Steam be..."
     },
     {
-      "title": "WireGuard v2: KI-Fortschritte läuten das Ende der bisherigen Kryptografie ein",
-      "link": "https://www.computerbase.de/news/apps/wireguard-v2-vpn-entwickler-will-der-ki-zuvorkommen.100686/",
-      "pubDate": "05.12.2026 um 12:57 Uhr",
-      "timestamp": 1796471820.0,
+      "title": "Judas: Geoff Keighleys mysteriöser \"Soul\"-Teaser deutet wohl auf Ken Levines Spiel hin",
+      "link": "https://www.eurogamer.de/judas-game-awards-soul-teaser",
+      "pubDate": "06.12.2026 um 11:03 Uhr",
+      "timestamp": 1796554980.0,
+      "source": "Eurogamer.de News",
+      "summary": "Zum Ende der Woche sorgte Game-Awards-Moderator Geoff Keighley mit einer mysteri&ouml;sen Ank&uuml;ndigung f&uuml;r Aufmerksamkeit. Mehr"
+    },
+    {
+      "title": "PC, Konsolen und Mobil: Auf welchen Plattformen spielt ihr Spiele?",
+      "link": "https://www.computerbase.de/news/gaming/pc-konsolen-und-mobil-auf-welchen-plattformen-spielt-ihr-spiele.100581/",
+      "pubDate": "06.12.2026 um 12:00 Uhr",
+      "timestamp": 1796554800.0,
       "source": "ComputerBase",
-      "summary": "Die Fortschritte künstlicher Intelligenz in der Kryptoanalyse beschäftigen auch WireGuard-Entwickler Jason A. Donenfeld. Er untersucht bereits, wie si..."
+      "summary": "Die wichtigste Gaming-Plattform ist für die meisten Leser auf ComputerBase wenig überraschend der PC. Aber auf welchen Systemen spielt die Community n..."
     },
     {
-      "title": "Marvel’s Wolverine: Dezember-Update bringt Boss-Rush-Modus, Permadeath und mehr",
-      "link": "https://www.eurogamer.de/marvels-wolverine-dezember-update-boss-rush-und-permadeath",
-      "pubDate": "05.12.2026 um 11:18 Uhr",
-      "timestamp": 1796469520.0,
-      "source": "Eurogamer.de News",
-      "summary": "Die verhaltene und oft umstrittene Reaktion auf Marvels Wolverine hat den Entwickler Insomniac Games nicht abgeschreckt. Ein neues Update hat nun eini..."
-    },
-    {
-      "title": "Attack on Titan 3 erscheint am 10. Dezember für alle Plattformen",
-      "link": "https://www.eurogamer.de/attack-on-titan-3-release-10-dezember-2026",
-      "pubDate": "05.12.2026 um 10:38 Uhr",
-      "timestamp": 1796467110.0,
-      "source": "Eurogamer.de News",
-      "summary": "In wenigen Tagen ist es bereits so weit und Attack on Titan 3 erscheint f&uuml;r PC, PS5, Xbox Series X/S und Switch 2. Der neueste Titel von Koei Tec..."
-    },
-    {
-      "title": "Wenn ihr im deutschen Survival-Hit Enshrouded alles sehen wollt, müsst ihr bald zusätzlich zahlen und ich finde das richtig gut",
-      "link": "https://mein-mmo.de/enshrouded-paid-dlcs-meinung/",
-      "pubDate": "05.12.2026 um 10:00 Uhr",
-      "timestamp": 1796464800.0,
+      "title": "5 schlecht gealterte Animes, die heute so niemals mehr erscheinen dürften",
+      "link": "https://mein-mmo.de/5-anime-schlecht-gealtert/",
+      "pubDate": "06.12.2026 um 11:00 Uhr",
+      "timestamp": 1796554800.0,
       "source": "Mein-MMO",
-      "summary": "Enshrouded möchte Geld von euch haben für die kommende Erweiterung. Ich sage: Gute Entscheidung! Die wissen, was sie tun. Der Beitrag Wenn ihr im deut..."
+      "summary": "Einige Animes waren schon zum damaligen Release schwer zu ertragen, aber heute würden sie heftige Kontroversen auslösen. Der Beitrag 5 schlecht gealte..."
     },
     {
-      "title": "GTA 6: Fans sehen in Zombie-Minispiel-Karte verblüffende Liberty-City-Ähnlichkeit",
-      "link": "https://www.eurogamer.de/gta-6-zombie-minispiel-karte-aehnlichkeit-liberty-city",
-      "pubDate": "05.12.2026 um 09:45 Uhr",
-      "timestamp": 1796463900.0,
+      "title": "Mortal Kombat: Ed Boon erteilt Gerüchten um weiteren Reboot eine klare Absage",
+      "link": "https://www.eurogamer.de/mortal-kombat-kein-neuer-reboot",
+      "pubDate": "06.12.2026 um 10:02 Uhr",
+      "timestamp": 1796551320.0,
       "source": "Eurogamer.de News",
-      "summary": "GTA-6-Spielern ist es gelungen, in eine Karte einzudringen, die das spielbare Zombie-Minispiel dieses Krimi-Spektakels enth&auml;lt, und was sie dort ..."
+      "summary": "Steht der Mortal-Kombat-Reihe ein weiterer Reboot bevor? Irgendwann vielleicht, doch beim n&auml;chsten Teil nicht, wie Serien-Mitsch&ouml;pfer Ed Boo..."
     },
     {
-      "title": "Lego-Playstation: Mod-Kit BrickStation erreicht Kickstarter-Ziel",
-      "link": "https://www.eurogamer.de/lego-playstation-mod-kit-brickstation-kickstarter-ziel",
-      "pubDate": "05.12.2026 um 09:12 Uhr",
-      "timestamp": 1796461970.0,
+      "title": "Die Welt von GTA 6 ist eine Illusion, ist damit aber perfekt für den zukünftigen Online-Modus geeignet",
+      "link": "https://mein-mmo.de/welt-gta-6-illusion-perfekt-zukuenftigen-online-modus/",
+      "pubDate": "06.12.2026 um 10:00 Uhr",
+      "timestamp": 1796551200.0,
+      "source": "Mein-MMO",
+      "summary": "GTA 6 setzt auf eine glaubwürdig wirkende Spielwelt, die aber reine Kulisse ist. Für den Online-Modus ist das ein großer Vorteil.  Der Beitrag Die Wel..."
+    },
+    {
+      "title": "Gamer spielt mehr als 1.700 Stunden sein Lieblingsspiel auf Steam, schreibt trotzdem eine negative Review",
+      "link": "https://mein-mmo.de/gamer-negative-review-1-700-stunden-lieblingsspiel-steam/",
+      "pubDate": "06.12.2026 um 09:58 Uhr",
+      "timestamp": 1796551102.0,
+      "source": "Mein-MMO",
+      "summary": "Nach hunderten Stunden Spielzeit einen Titel schlecht bewerten? Genau das hat jetzt ein Gamer auf Steam gemacht.  Der Beitrag Gamer spielt mehr als 1...."
+    },
+    {
+      "title": "Ihr werdet Lost Ark bald nicht mehr wiedererkennen, wenn ihr euch das nächste Mal in das MMORPG einloggen solltet",
+      "link": "https://mein-mmo.de/lost-ark-grosses-update-einsteigerfreundlich/",
+      "pubDate": "06.12.2026 um 09:21 Uhr",
+      "timestamp": 1796548878.0,
+      "source": "Mein-MMO",
+      "summary": "Lost Ark schmeißt mit seinem kommenden Update viel Ballast ab. Sollte ihr euch nach Monaten wieder einloggen, werdet ihr überrascht. Der Beitrag Ihr w..."
+    },
+    {
+      "title": "Crusader Kings 3: Game Director räumt KI-Patzer in Silk and Silver ein und streicht Events",
+      "link": "https://www.eurogamer.de/crusader-kings-3-ki-events",
+      "pubDate": "06.12.2026 um 09:01 Uhr",
+      "timestamp": 1796547660.0,
       "source": "Eurogamer.de News",
-      "summary": "Der gr&ouml;&szlig;te Nachteil des Anfang dieses Jahres erschienenen Lego-PlayStation-Bausatzes ist, dass er zwar wie das Original aussieht, aber kein..."
+      "summary": "Das Update \"Silk and Silver\" f&uuml;r Crusader Kings 3 ging k&uuml;rzlich mit einigen Events live, bei denen KI beim Schreiben zum Einsatz kam. Das so..."
     },
     {
-      "title": "Netflix GlowNet: KI macht aus 8-Bit-Videos 4K-HDR-Material mit 16 Bit",
-      "link": "https://www.computerbase.de/news/audio-video-foto/netflix-glownet-ki-macht-aus-8-bit-videos-4k-hdr-material-mit-16-bit.100685/",
-      "pubDate": "05.12.2026 um 10:00 Uhr",
-      "timestamp": 1796461200.0,
+      "title": "Warhammer 40.000: Dawn of War 4: Hotfix 1.0.5 feilt an der Balance – Entwickler bannen Cheater",
+      "link": "https://www.eurogamer.de/dawn-of-war-4-hotfix-patch",
+      "pubDate": "06.12.2026 um 07:52 Uhr",
+      "timestamp": 1796543540.0,
+      "source": "Eurogamer.de News",
+      "summary": "Kurz nach dem Launch ist der erste Hotfix f&uuml;r das Echtzeitstrategiespiel Warhammer 40.000: Dawn of War 4 zum Download verf&uuml;gbar. Mehr"
+    },
+    {
+      "title": "Wochenrück- und Ausblick: Eine winzige SSD bekommt riesige Aufmerksamkeit",
+      "link": "https://www.computerbase.de/news/in-eigener-sache/wochenrueckblick-und-ausblick-2026-w49.100676/",
+      "pubDate": "06.12.2026 um 08:00 Uhr",
+      "timestamp": 1796540400.0,
       "source": "ComputerBase",
-      "summary": "Alte Filmaufnahmen, Videos von einfachen Kameras und selbst die Ergebnisse generativer KI sollen sich künftig leichter in moderne Filmproduktionen int..."
+      "summary": "Wir haben diese Woche die wohl kleinste SSD der Welt getestet. Die Biwin Mini SSD CL100 erinnert vom Format her an eine Speicherkarte, doch bietet sie..."
+    },
+    {
+      "title": "G.Skill gehackt: Offizielle Software-Downloads verteilen Schadsoftware",
+      "link": "https://www.computerbase.de/news/apps/trojaner-statt-rgb-g-skills-eigene-website-wird-zur-malware-falle.100690/",
+      "pubDate": "06.12.2026 um 07:00 Uhr",
+      "timestamp": 1796536800.0,
+      "source": "ComputerBase",
+      "summary": "Wer auf Nummer sicher gehen will, lädt Software direkt beim Hersteller herunter. Kunden von G.Skill wurde nun genau das zum Verhängnis. Angreifer habe..."
     }
   ],
   "int": [
+    {
+      "title": "Resident Evil: Code Veronica remake officially teased for next week's The Game Awards 2026 show",
+      "link": "https://www.gamesradar.com/games/resident-evil/resident-evil-code-veronica-remake-officially-teased-for-the-game-awards-show-ahead-of-the-horror-games-2027-release/",
+      "pubDate": "06.12.2026 um 12:27 Uhr",
+      "timestamp": 1796560030.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "\"You're cordially invited to Rockfort Island.\""
+    },
+    {
+      "title": "Bethesda flew a terminally ill fan out to play The Elder Scrolls 6: Sentinel for the first time",
+      "link": "https://www.gamesradar.com/games/the-elder-scrolls/bethesda-flew-a-terminally-ill-fan-out-to-play-the-elder-scrolls-6-sentinel-unbelievable-people-that-deeply-care-about-the-game-theyre-making/",
+      "pubDate": "06.12.2026 um 12:02 Uhr",
+      "timestamp": 1796558528.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "\"It was an amazing experience\""
+    },
+    {
+      "title": "Forgotten Realms Creator’s New D&D Book Is a Return to Form",
+      "link": "https://www.polygon.com/dnd-forgotten-realms-guide-to-the-dalelands-ed-greenwood-review-interview/",
+      "pubDate": "06.12.2026 um 12:00 Uhr",
+      "timestamp": 1796558418.0,
+      "source": "Polygon.com",
+      "summary": "Ed Greenwood returns to the Forgotten Realms with Guide to the Dalelands, a regional sourcebook that is a glorious return to form for D&amp;D."
+    },
+    {
+      "title": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
+      "link": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/",
+      "pubDate": "06.12.2026 um 11:39 Uhr",
+      "timestamp": 1796557149.0,
+      "source": "PCGamer latest",
+      "summary": "\"You can actually call yourself on the phone. It’s very weird.\""
+    },
+    {
+      "title": "6 Perfect Star Trek Episodes That Prove Patrick Stewart Was Born to Play Picard",
+      "link": "https://www.polygon.com/star-trek-best-patrick-stewart-picard-episodes/",
+      "pubDate": "06.12.2026 um 11:06 Uhr",
+      "timestamp": 1796555177.0,
+      "source": "Polygon.com",
+      "summary": "“Live now. Make now always the most precious time.”"
+    },
+    {
+      "title": "9 Best Books From the 21st Century That Hooked Me From the Opening Chapter",
+      "link": "https://www.polygon.com/best-books-21st-century-hooked-me-opening-chapter/",
+      "pubDate": "06.12.2026 um 11:00 Uhr",
+      "timestamp": 1796554817.0,
+      "source": "Polygon.com",
+      "summary": "From chilling mysteries to sprawling fantasy epics, these 21st-century novels hooked in their wild opening chapters."
+    },
+    {
+      "title": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays",
+      "link": "https://www.polygon.com/calvin-and-hobbes-best-christmas-comics/",
+      "pubDate": "06.12.2026 um 10:00 Uhr",
+      "timestamp": 1796551217.0,
+      "source": "Polygon.com",
+      "summary": "Here is a collection of all 11 Calvin and Hobbes comics which ran on Christmas Day"
+    },
+    {
+      "title": "Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History",
+      "link": "https://www.polygon.com/calvin-and-hobbes-best-rosalyn-quote-babysitter/",
+      "pubDate": "06.12.2026 um 09:00 Uhr",
+      "timestamp": 1796547618.0,
+      "source": "Polygon.com",
+      "summary": "In Bill Watterson's comic strip Calvin and Hobbes, Calvin's arch-enemy was Rosalyn the babysitter. Here is her best quote ever."
+    },
+    {
+      "title": "When Will 'Godzilla Minus Zero' Come to Streaming, Blu-ray, and DVD?",
+      "link": "https://www.polygon.com/godzilla-minus-zero-movie-streaming-release-date-vod-netflix/",
+      "pubDate": "06.12.2026 um 09:00 Uhr",
+      "timestamp": 1796547618.0,
+      "source": "Polygon.com",
+      "summary": "Here’s when the king of the monsters will arrive in your living room"
+    },
+    {
+      "title": "Ed Boon Shuts Down Mortal Kombat Reboot Rumors",
+      "link": "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
+      "pubDate": "06.12.2026 um 06:06 Uhr",
+      "timestamp": 1796537185.0,
+      "source": "IGN All",
+      "summary": "Mortal Kombat co-creator Ed Boon has shut down rumors that the next installment in the brutal fighting game franchise will be yet another reboot."
+    },
+    {
+      "title": "Liam Neeson’s Tense Airplane Thriller Is Now Free to Watch on YouTube",
+      "link": "https://www.polygon.com/non-stop-free-youtube/",
+      "pubDate": "06.12.2026 um 05:00 Uhr",
+      "timestamp": 1796533218.0,
+      "source": "Polygon.com",
+      "summary": "Liam Neeson races to stop a killer aboard a transatlantic flight in Non-Stop, a tense action thriller co-starring Julianne Moore, now free on YouTube"
+    },
+    {
+      "title": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet",
+      "link": "https://www.polygon.com/overwatch-hudson-preview/",
+      "pubDate": "06.12.2026 um 04:30 Uhr",
+      "timestamp": 1796531417.0,
+      "source": "Polygon.com",
+      "summary": "Overwatch's Hudson is dripping with style, and his kit is a direct result of the noir-infused detective persona Blizzard envisioned for him"
+    },
     {
       "title": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
       "link": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/",
@@ -153,46 +249,6 @@
       "timestamp": 1796524740.0,
       "source": "PCGamer latest",
       "summary": "Which will make the people who hate Pierre happy."
-    },
-    {
-      "title": "All new sprites in Fortnite Infinite Season 1",
-      "link": "https://www.polygon.com/fortnite-infinite-season-1-sprites-list-abilities-variants/",
-      "pubDate": "06.12.2026 um 02:11 Uhr",
-      "timestamp": 1796523081.0,
-      "source": "Polygon.com",
-      "summary": "Sprites are back again in Fortnite Infinite Season 1. Here's a list of all the sprites, variants, and their abilities."
-    },
-    {
-      "title": "85 Years Later, Ingrid Bergman’s Gothic Thriller Masterpiece Is Waiting to Be Discovered on Streaming",
-      "link": "https://www.polygon.com/jekyll-and-hyde-gothic-horror-streaming-hbo-max/",
-      "pubDate": "06.12.2026 um 02:00 Uhr",
-      "timestamp": 1796522417.0,
-      "source": "Polygon.com",
-      "summary": "A flawed, yet intriguing look at a timeless tale about good and evil."
-    },
-    {
-      "title": "7 Essential Marvel and DC Comics From Rocket Raccoon Co-Creator Bill Mantlo",
-      "link": "https://www.polygon.com/bill-mantlo-marvel-dc-comics-classics/",
-      "pubDate": "06.12.2026 um 02:00 Uhr",
-      "timestamp": 1796522417.0,
-      "source": "Polygon.com",
-      "summary": "Let's celebrate one of American comics' most underrated writers"
-    },
-    {
-      "title": "All battle pass skins in Fortnite Infinite Season 1",
-      "link": "https://www.polygon.com/fortnite-infinite-season-1-battle-pass-skins-list-outfits/",
-      "pubDate": "06.12.2026 um 01:42 Uhr",
-      "timestamp": 1796521357.0,
-      "source": "Polygon.com",
-      "summary": "Here's a list and gallery of all the Fortnite Infinite Season 1 battle pass skins and styles, as well as how you unlock them."
-    },
-    {
-      "title": "All new map and weapon loot pool changes in Fortnite Infinite Season 1",
-      "link": "https://www.polygon.com/fortnite-infinite-season-1-map-weapons-loot-pool-poi/",
-      "pubDate": "06.12.2026 um 01:04 Uhr",
-      "timestamp": 1796519097.0,
-      "source": "Polygon.com",
-      "summary": "Here's a rundown of everything new in Fortnite Infinite Season 1, from POIs to the weapon loot pool."
     },
     {
       "title": "Road House 2 Release Date Set for March 2027 With Shirtless Jake Gyllenhaal Poster Ahead of First Trailer",
@@ -209,30 +265,6 @@
       "timestamp": 1796516091.0,
       "source": "PCGamer latest",
       "summary": "That's 138 times he did not know something and 122 he did not recall."
-    },
-    {
-      "title": "Fortnite Infinite Officially Launches and Rewrites the Rules for a 'Victory Royale'",
-      "link": "https://www.polygon.com/fortnite-infinite-gameplay-changes-victory-royale/",
-      "pubDate": "05.12.2026 um 23:06 Uhr",
-      "timestamp": 1796512006.0,
-      "source": "Polygon.com",
-      "summary": "Fortnite Infinite will be significantly shaking things up for players, including major gameplay elements like the Victory Royale."
-    },
-    {
-      "title": "GTA 6’s Soundtrack Falls Short in One Major Way",
-      "link": "https://www.polygon.com/gta-6-soundtrack-falls-short-one-major-way/",
-      "pubDate": "05.12.2026 um 23:01 Uhr",
-      "timestamp": 1796511678.0,
-      "source": "Polygon.com",
-      "summary": "GTA 6 has hundreds of licensed songs, but there is a distinct lack of modern heavy bands and artists."
-    },
-    {
-      "title": "The Boys Prequel Vought Rising Officially Sets Early 2027 Release Date",
-      "link": "https://www.polygon.com/the-boys-spinoff-vought-rising-officially-sets-early-2027-release-date-on-prime-video/",
-      "pubDate": "05.12.2026 um 22:42 Uhr",
-      "timestamp": 1796510532.0,
-      "source": "Polygon.com",
-      "summary": "Vought Rising is set to premiere on Prime Video next March"
     },
     {
       "title": "Vought Rising Reveals Early 2027 Release Date With Trailer Teasing America's Early Supe Struggles",
@@ -257,41 +289,57 @@
       "timestamp": 1796508718.0,
       "source": "Kotaku",
       "summary": "The traditionally secretive developer issued a rare statement directed to the, like, one or two people sore that he started a family"
-    },
-    {
-      "title": "Fortnite Breaks World Record After More Than 19 Million Players Tune in to Drake's Out of Time Concert",
-      "link": "https://www.ign.com/articles/fortnite-breaks-world-record-after-more-than-18-million-players-tune-in-to-drakes-out-of-time-concert",
-      "pubDate": "05.12.2026 um 22:09 Uhr",
-      "timestamp": 1796508580.0,
-      "source": "IGN All",
-      "summary": "Fortnite has broken a world record after an unbelievable 19 million players joined Drake's Out of Time concert."
-    },
-    {
-      "title": "Thief: The Tarnished Mirror co-director says continuing the series is 'a privilege words can't describe'",
-      "link": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-co-director-says-continuing-the-series-is-a-privilege-words-cant-describe/",
-      "pubDate": "05.12.2026 um 21:02 Uhr",
-      "timestamp": 1796504534.0,
-      "source": "PCGamer latest",
-      "summary": "\"Never had I expected to, one day, contribute to adding new things to my favorite game of all time in an official capacity.\""
-    },
-    {
-      "title": "Thief Remastered made surgical QoL changes to its most controversial levels, but the devs thought 'layout changes would have crossed the line'",
-      "link": "https://www.pcgamer.com/games/sim/thief-remastered-made-surgical-qol-changes-to-its-most-controversial-levels-but-the-devs-thought-layout-changes-would-have-crossed-the-line/",
-      "pubDate": "05.12.2026 um 20:46 Uhr",
-      "timestamp": 1796503588.0,
-      "source": "PCGamer latest",
-      "summary": "The lightest of touches."
-    },
-    {
-      "title": "YouTube Reportedly Planning To Demonetize AI-Generated Music",
-      "link": "https://kotaku.com/youtube-reportedly-planning-to-demonetize-ai-generated-music-2001005247",
-      "pubDate": "05.12.2026 um 20:18 Uhr",
-      "timestamp": 1796501885.0,
-      "source": "Kotaku",
-      "summary": "A week after Tidal's hardline ban, the video platform aims to introduce new tools to flag and discourage AI-made music, despite Google's investments e..."
     }
   ],
   "sim": [
+    {
+      "title": "Gran Turismo World Series 2027 Opens at the Nürburgring in June",
+      "link": "https://www.gtplanet.net/gran-turismo-world-series-2027-opens-at-the-nurburgring-in-june-20261206/",
+      "pubDate": "06.12.2026 um 09:00 Uhr",
+      "timestamp": 1796547648.0,
+      "source": "GTPlanet",
+      "summary": "The 2027 Gran Turismo World Series will open at the Nürburgring on June 19 and 20 as part of the circuit's 100th anniversary fan event, bringing the s..."
+    },
+    {
+      "title": "Gran Turismo World Series returns to Nürburgring in 2027",
+      "link": "https://traxion.gg/gran-turismo-world-series-returns-to-nurburgring-in-2027/",
+      "pubDate": "06.12.2026 um 07:52 Uhr",
+      "timestamp": 1796543525.0,
+      "source": "Traxion.GG",
+      "summary": "The historic circuit will include Gran Turismo in its centenary celebrations. The post Gran Turismo World Series returns to Nürburgring in 2027 appear..."
+    },
+    {
+      "title": "BMW M Joins Gran Turismo World Series With New Pole Position Award",
+      "link": "https://www.gtplanet.net/bmw-m-joins-gran-turismo-world-series-with-new-pole-position-award-20261206/",
+      "pubDate": "06.12.2026 um 07:34 Uhr",
+      "timestamp": 1796542465.0,
+      "source": "GTPlanet",
+      "summary": "A day after winning the Manufacturers Cup, BMW M has joined the Gran Turismo World Series as an official partner and announced the BMW M Award for the..."
+    },
+    {
+      "title": "GT World Series 2026 Finals Live Stream: Nations Cup",
+      "link": "https://www.gtplanet.net/gt-world-series-2026-finals-live-stream-nations-cup-20261206/",
+      "pubDate": "06.12.2026 um 07:12 Uhr",
+      "timestamp": 1796541179.0,
+      "source": "GTPlanet",
+      "summary": "The Gran Turismo World Series Nations Cup title is decided in Tokyo on December 6..."
+    },
+    {
+      "title": "BMW becomes Gran Turismo World Series partner for 2027",
+      "link": "https://traxion.gg/bmw-offers-m-award-for-gran-turismo-world-series-2027/",
+      "pubDate": "06.12.2026 um 07:11 Uhr",
+      "timestamp": 1796541101.0,
+      "source": "Traxion.GG",
+      "summary": "The quickest qualifier next season will pick up the BMW M Award. The post BMW becomes Gran Turismo World Series partner for 2027 appeared first on Tra..."
+    },
+    {
+      "title": "Horacio Pagani Spotted at the Gran Turismo World Finals in Tokyo",
+      "link": "https://www.gtplanet.net/horacio-pagani-spotted-at-the-gran-turismo-world-finals-in-tokyo-20261206/",
+      "pubDate": "06.12.2026 um 06:06 Uhr",
+      "timestamp": 1796537214.0,
+      "source": "GTPlanet",
+      "summary": "The founder of Pagani Automobili was a VIP guest at the Gran Turismo World Finals in Tokyo, watching the Manufacturers Cup from the crowd..."
+    },
     {
       "title": "BMW Stuns Favorites in Gran Turismo’s 2026 Manufacturers Cup",
       "link": "https://www.gtplanet.net/bmw-stuns-favorites-in-gran-turismos-2026-manufacturers-cup-20261205/",
@@ -371,54 +419,6 @@
       "timestamp": 1796461296.0,
       "source": "Traxion.GG",
       "summary": "‘HRC’ becomes a Gran Turismo World Series partner for 2027, announced at the World Finals in Tokyo alongside the new Prelude Gr.3 car. The post Honda’..."
-    },
-    {
-      "title": "GT World Series 2026 Finals Live Stream: Manufacturers Cup",
-      "link": "https://www.gtplanet.net/gt-world-series-2026-finals-live-stream-manufacturers-cup-20261205/",
-      "pubDate": "05.12.2026 um 07:35 Uhr",
-      "timestamp": 1796456129.0,
-      "source": "GTPlanet",
-      "summary": "The Gran Turismo World Series Manufacturers Cup title is decided in Tokyo on December 5..."
-    },
-    {
-      "title": "Gran Turismo 7 Autumn Ring Gameplay: All Five Layouts in Direct Capture",
-      "link": "https://www.gtplanet.net/gran-turismo-7-autumn-ring-gameplay-all-five-layouts-in-direct-capture-20261204/",
-      "pubDate": "05.12.2026 um 03:38 Uhr",
-      "timestamp": 1796441918.0,
-      "source": "GTPlanet",
-      "summary": "Direct-capture video shows a lap of every Autumn Ring layout coming to Gran Turismo 7 in Spec IV Part 2, including the new West, East, and Grand Prix ..."
-    },
-    {
-      "title": "Honda Racing to Become Official Partner of the Gran Turismo World Series in 2027",
-      "link": "https://www.gtplanet.net/honda-racing-to-become-official-partner-of-the-gran-turismo-world-series-in-2027-20261204/",
-      "pubDate": "05.12.2026 um 02:00 Uhr",
-      "timestamp": 1796436005.0,
-      "source": "GTPlanet",
-      "summary": "Honda has announced that it&#8217;ll be an official partner brand with the Gran Turismo World Series, beginning in the 2027 season where it will compe..."
-    },
-    {
-      "title": "Gran Turismo 7 Spec IV Part 2: Sneak Preview of (Almost) All the New Content",
-      "link": "https://www.gtplanet.net/gran-turismo-7-spec-iv-part-2-sneak-preview-of-almost-all-the-new-content-20261204/",
-      "pubDate": "04.12.2026 um 16:15 Uhr",
-      "timestamp": 1796400900.0,
-      "source": "GTPlanet",
-      "summary": "The next major update for Gran Turismo 7 is coming to consoles next week, on Thursday December 10, but GTPlanet has had an unscheduled early look at m..."
-    },
-    {
-      "title": "Ferrari Purosangue set to make Assetto Corsa EVO debut",
-      "link": "https://traxion.gg/ferrari-purosangue-set-to-make-assetto-corsa-evo-debut/",
-      "pubDate": "04.12.2026 um 16:12 Uhr",
-      "timestamp": 1796400738.0,
-      "source": "Traxion.GG",
-      "summary": "Ferrari's controversial Purosangue SUV is coming to Assetto Corsa EVO's V0.10 update alongside free-roam mode. The post Ferrari Purosangue set to make..."
-    },
-    {
-      "title": "Watkins Glen is coming to Rennsport",
-      "link": "https://traxion.gg/watkins-glen-is-coming-to-rennsport/",
-      "pubDate": "04.12.2026 um 11:35 Uhr",
-      "timestamp": 1796384127.0,
-      "source": "Traxion.GG",
-      "summary": "Watkins Glen is set to appear in Rennsport's upcoming GT4 Expansion Pack DLC. The post Watkins Glen is coming to Rennsport appeared first on Traxion.G..."
     },
     {
       "title": "iRacing Weekly Tune-in | eSports & Community Events | December 3rd to December 7th, 2026",
