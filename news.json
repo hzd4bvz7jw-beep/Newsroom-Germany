@@ -1,297 +1,329 @@
 {
   "de": [
     {
-      "title": "BlizzCon: Blizzard setzt 2027 aus und kehrt 2028 zurück",
-      "link": "https://www.computerbase.de/news/gaming/blizzcon-blizzard-setzt-2027-aus-und-kehrt-2028-zurueck.100715/",
-      "pubDate": "07.12.2026 um 23:00 Uhr",
-      "timestamp": 1796680800.0,
+      "title": "CB-Funk-Podcast #196: Das Nikolaus-Rätsel 2026 läuft & Noctuas erste AiO!",
+      "link": "https://www.computerbase.de/news/in-eigener-sache/cb-funk-podcast-196-das-nikolaus-raetsel-2026-laeuft-und-noctuas-erste-aio.100726/",
+      "pubDate": "08.12.2026 um 17:15 Uhr",
+      "timestamp": 1796746500.0,
       "source": "ComputerBase",
-      "summary": "Blizzard setzt seine Hausmesse 2027 aus, womit die nächste BlizzCon erst wieder am 18. und 19. November 2028 in Anaheim stattfindet. Für die erste Jah..."
+      "summary": "Kommt er, oder kommt er nicht? Er ist gekommen! Der Nikolaus. Und er hat Jan auch in diesem Hardware-Horror-Jahr einen Sack voller teurer Hardware vor..."
     },
     {
-      "title": "EA Javelin: Electronic Arts nimmt SteamOS ins Visier",
-      "link": "https://www.computerbase.de/news/gaming/ea-javelin-electronic-arts-nimmt-steamos-ins-visier.100709/",
-      "pubDate": "07.12.2026 um 21:25 Uhr",
-      "timestamp": 1796675100.0,
-      "source": "ComputerBase",
-      "summary": "Nach der Freigabe von Fortnite für den Linux-Desktop gibt es auch für Spieler von Battlefield 6 und Apex Legends Grund zur Hoffnung. Electronic Arts p..."
+      "title": "Ein genialer Actionfilm auf HBO Max ist ein Muss für Fans von John Wick, sollte jeder Genre-Fan kennen",
+      "link": "https://mein-mmo.de/ein-knallharter-actionfilm-auf-hbo-max-ist-der-grossvater-von-john-wick/",
+      "pubDate": "08.12.2026 um 15:15 Uhr",
+      "timestamp": 1796742900.0,
+      "source": "Mein-MMO",
+      "summary": "Ein Actionfilm der 80er hat John Wick geprägt und ist dank seiner Inszenierung bis heute ein Highlight. Aktuell ist er auf HBO Max zu sehen. Der Beitr..."
     },
     {
-      "title": "Raptor Lake Next: Nur der Core 5 2400(F) ist ein richtiges Upgrade",
-      "link": "https://www.computerbase.de/news/prozessoren/raptor-lake-next-nur-der-core-5-2400-f-ist-ein-richtiges-upgrade.100704/",
-      "pubDate": "07.12.2026 um 21:10 Uhr",
-      "timestamp": 1796674200.0,
+      "title": "Sicherheitslücke: Valve deaktiviert Koop-Matchmaking in Portal 2",
+      "link": "https://www.computerbase.de/news/gaming/sicherheitsluecke-valve-deaktiviert-koop-matchmaking-in-portal-2.100724/",
+      "pubDate": "08.12.2026 um 16:00 Uhr",
+      "timestamp": 1796742000.0,
       "source": "ComputerBase",
-      "summary": "Voraussichtlich Anfang 2027 wird Intel neue CPU-Produkte auf Basis der Raptor-Lake-Architektur herausbringen. Jetzt sind die mutmaßlichen Spezifikatio..."
+      "summary": "Valve hat das Koop-Matchmaking von Portal 2 mit einem Update deaktiviert. In den vergangenen Tagen ist eine Sicherheits­lücke bekannt geworden, die la..."
     },
     {
-      "title": "GTA 6 hat das Leben von Lucias Schauspielerin innerhalb weniger Wochen komplett verändert",
-      "link": "https://www.playcentral.de/gta-6-lucia-schauspielerin-manni-perez-instagram/",
-      "pubDate": "07.12.2026 um 19:22 Uhr",
-      "timestamp": 1796671343.0,
+      "title": "Rogue Trader zeigt mit dem letzten DLC, wie absolut irre die Welt von Warhammer 40.000 ist, lässt mich an jeder Entscheidung zweifeln",
+      "link": "https://mein-mmo.de/warhammer-40000-rogue-trader-processional-of-the-damned-angespielt/",
+      "pubDate": "08.12.2026 um 15:00 Uhr",
+      "timestamp": 1796742000.0,
+      "source": "Mein-MMO",
+      "summary": "Mit „Prozession der Verdammten“ ist Warhammer 40.000: Rogue Trader endlich vollständig und so verstörend wie nie zuvor. Der Beitrag Rogue Trader zeigt..."
+    },
+    {
+      "title": "Die Generaton Z überholt gerade die Millenials beruflich und das hat einen triftigen Grund",
+      "link": "https://mein-mmo.de/faul-gen-z-besser-millenials-grund/",
+      "pubDate": "08.12.2026 um 14:55 Uhr",
+      "timestamp": 1796741700.0,
+      "source": "Mein-MMO",
+      "summary": "Die Generation Z wird als arbeitsscheu bezeichnet. In einem neuen Bericht schneidet die Generation Z deutlich besser ab als die Millenials. Der Beitra..."
+    },
+    {
+      "title": "KOTOR Remake: Screenshots zum Star-Wars-Spiel aufgetaucht, während Game-Awards-Auftritt spekuliert wird",
+      "link": "https://www.eurogamer.de/star-wars-kotor-remake-screenshots-leak",
+      "pubDate": "08.12.2026 um 14:34 Uhr",
+      "timestamp": 1796740460.0,
+      "source": "Eurogamer.de News",
+      "summary": "Im Netz sind angebliche Screenshots aus dem Remake von Star Wars: Knights of the Old Republic aufgetaucht. Der Leak kommt kurz vor der gemunkelten ern..."
+    },
+    {
+      "title": "Battlefield 6 Season 5: Großes Update bringt karten­über­grei­fen­de Ge­fech­te",
+      "link": "https://www.computerbase.de/news/gaming/battlefield-6-season-5-grosses-update-bringt-kartenuebergreifende-gefechte.100718/",
+      "pubDate": "08.12.2026 um 15:30 Uhr",
+      "timestamp": 1796740200.0,
+      "source": "ComputerBase",
+      "summary": "Mit „Frozen Aces“ startet heute die fünfte Saison von Battlefield 6. In „Operation: High Roller“ kämpfen Pax Armata und NATO an einer Front auf Vegas ..."
+    },
+    {
+      "title": "Bungie-Manager gibt zu, was das Team noch dringender reparieren muss als Marathon oder Destiny: „Um das eigene Zuhause kümmern“",
+      "link": "https://mein-mmo.de/bungie-manager-ueber-zukunft-und-identitaet-von-marathon-und-destiny/",
+      "pubDate": "08.12.2026 um 14:00 Uhr",
+      "timestamp": 1796738400.0,
+      "source": "Mein-MMO",
+      "summary": "Bungies General Manager verrät, wie viel Destiny-DNA in Marathon zu finden ist, und wie sie wieder Vertrauen zu Spielern schaffen wollen. Der Beitrag ..."
+    },
+    {
+      "title": "JP Performance: Jean Pierre Kraemer erklärt den radikalen Umbau seiner Firma, lässt aber einen entscheidenden Punkt offen",
+      "link": "https://www.playcentral.de/jp-performance-kraemer-zukunft-fehler-unternehmen/",
+      "pubDate": "08.12.2026 um 13:44 Uhr",
+      "timestamp": 1796737491.0,
       "source": "PlayCentral",
-      "summary": "Fast ein Jahrzehnt lang arbeitete Manni L. Perez nach eigenen Angaben daran, Lucia Caminos in GTA 6 zum Leben zu erwecken. Nun erlebt die US-amerikani..."
+      "summary": "Jean Pierre Kraemer hat sich mit einem ausführlichen Video zur Zukunft von JP Performance an seine Community gewandt. Darin spricht der Dortmunder Aut..."
     },
     {
-      "title": "The Game Awards 2026: Geoff Keighley stimmt uns mit einem emotionalen Trailer auf die große Gaming-Nacht ein",
-      "link": "https://www.playcentral.de/the-game-awards-2026-hype-trailer/",
-      "pubDate": "07.12.2026 um 19:21 Uhr",
-      "timestamp": 1796671285.0,
+      "title": "GTA 6 erhält neues Update und Rockstar behebt weitere nervige Fehler in der Story und Spielwelt",
+      "link": "https://www.playcentral.de/gta-6-update-01-003-001-patch-notes-8-dezember/",
+      "pubDate": "08.12.2026 um 13:37 Uhr",
+      "timestamp": 1796737073.0,
       "source": "PlayCentral",
-      "summary": "Nur noch wenige Tage trennen uns von einer der wichtigsten Veranstaltungen des Gaming-Jahres. In der Nacht vom 10. auf den 11. Dezember finden die Gam..."
+      "summary": "Rockstar Games hat am 8. Dezember ein weiteres Update für GTA 6 veröffentlicht. Nachdem die Entwickler bereits Ende November zahlreiche Fehler in ihre..."
     },
     {
-      "title": "Apple- oder Google-Konto mög­lich: Microsoft vereinfacht die Re­gistrierung für neue Xbox-Nutzer",
-      "link": "https://www.computerbase.de/news/gaming/apple-oder-google-konto-moeglich-microsoft-vereinfacht-die-registrierung-fuer-neue-xbox-nutzer.100708/",
-      "pubDate": "07.12.2026 um 20:15 Uhr",
-      "timestamp": 1796670900.0,
-      "source": "ComputerBase",
-      "summary": "Wer ein neues Xbox-Konto anlegt, kann dafür ab dieser Woche sein Apple- oder Google-Konto verwenden. Microsoft schaltet die Registrierung auf Konsolen..."
+      "title": "Back 4 Blood 2: Hinweise auf geschlossene Beta tauchen auf",
+      "link": "https://www.eurogamer.de/back-4-blood-2-closed-beta-steam-leak",
+      "pubDate": "08.12.2026 um 13:30 Uhr",
+      "timestamp": 1796736610.0,
+      "source": "Eurogamer.de News",
+      "summary": "Offenbar ist eine Fortsetzung zu Back 4 Blood geleakt &ndash; ganz schlicht unter dem Titel Back 4 Blood 2. Auf Steam tauchte n&auml;mlich ein Eintrag..."
     },
     {
-      "title": "LoL: Ex-Coach von T1 erklärt, warum Faker bei den Worlds so oft rasiert",
-      "link": "https://mein-mmo.de/t1-ex-coach-fakers-staerke/",
-      "pubDate": "07.12.2026 um 19:13 Uhr",
-      "timestamp": 1796670832.0,
+      "title": "WoW: Versagt ihr in Talebound? Mit diesen Tipps klappt es doch noch",
+      "link": "https://mein-mmo.de/wow-talebound-guide-tipps-und-tricks/",
+      "pubDate": "08.12.2026 um 13:30 Uhr",
+      "timestamp": 1796736600.0,
       "source": "Mein-MMO",
-      "summary": "Der Ex-Coach von T1 hat sich in einem Livestream zu Fakers Stärke auf LoL-Events geäußert, doch er sieht auch ein Problem. Der Beitrag LoL: Ex-Coach v..."
+      "summary": "Ihr wollt im Ruf der Legenden von World of Warcraft nicht ständig scheitern? Unsere Tipps machen aus euch einen Profi, der auch heroisch leicht meiste..."
     },
     {
-      "title": "Alle schauen auf Thor und Captain America, aber 2 mächtige Figuren sollte man in Avengers: Doomsday nicht unterschätzen",
-      "link": "https://mein-mmo.de/marvel-doomsday-2-maechtige-helden-nicht-unterschaetzen/",
-      "pubDate": "07.12.2026 um 19:11 Uhr",
-      "timestamp": 1796670663.0,
+      "title": "Path of Exile 2 wird seinem Ruf gerecht, macht den absurd großen Skilltree zu Release um über 500 Skills größer",
+      "link": "https://mein-mmo.de/path-of-exile-2-patch-notes-1-0/",
+      "pubDate": "08.12.2026 um 13:00 Uhr",
+      "timestamp": 1796734800.0,
       "source": "Mein-MMO",
-      "summary": "In Avengers: Doomsday reden alle über Thor und Captain America, aber 2 mächtige Helden solltet ihr nicht unterschätzen. Der Beitrag Alle schauen auf T..."
+      "summary": "Die Patch Notes von Version 1.0 für Path of Exile 2 sind da und sorgen für große Diskussionen in der Community. Der Beitrag Path of Exile 2 wird seine..."
     },
     {
-      "title": "Ich hab nach einem Jahr Final Fantasy XIV wieder mit echten Menschen gespielt und es war geil",
-      "link": "https://mein-mmo.de/ffxiv-endlich-wieder-mit-menschen/",
-      "pubDate": "07.12.2026 um 19:00 Uhr",
-      "timestamp": 1796670000.0,
+      "title": "Path of Exile 2 startet in Version 1.0 – Mit welcher Klasse stürzt ihr euch ins Abenteuer?",
+      "link": "https://mein-mmo.de/path-of-exile-2-umfrage-klasse-start/",
+      "pubDate": "08.12.2026 um 12:50 Uhr",
+      "timestamp": 1796734237.0,
       "source": "Mein-MMO",
-      "summary": "Final Fantasy XIV macht es einfach, das MMORPG im Single-Player zu zocken. Aber genau wegen der Menschen hab ich jetzt wieder Bock drauf. Der Beitrag ..."
+      "summary": "MeinMMO möchte in einer Umfrage von euch wissen, mit welcher Klasse ihr den Start von Version 1.0 von Path of Exile 2 feiert. Der Beitrag Path of Exil..."
     },
     {
-      "title": "Gen-AI in EAs Iron Man? Verwirrende Angaben auf Steam lassen das vermuten",
-      "link": "https://www.eurogamer.de/marvels-iron-man-generative-ki-steam-hinweis",
-      "pubDate": "07.12.2026 um 18:35 Uhr",
-      "timestamp": 1796668530.0,
+      "title": "GTA 6: Neues Update behebt Fehler - Hier sind die Patch-Notizen für PS5 und Xbox Series",
+      "link": "https://www.eurogamer.de/gta-6-update-patch-notizen-ps5-xbox",
+      "pubDate": "08.12.2026 um 12:48 Uhr",
+      "timestamp": 1796734100.0,
       "source": "Eurogamer.de News",
-      "summary": "EA scheint sich selbst nicht ganz sicher zu sein, ob bei der Entwicklung von Marvel's Iron Man generative KI zum Einsatz kam. Darauf deutet zumindest ..."
+      "summary": "Der Hype um GTA 6 flacht langsam ab. Der Fakt, dass der Titel erschienen ist, ist mittlerweile normaler Alltag und keine Offenbarung mehr. Es ist gena..."
     },
     {
-      "title": "Keine BlizzCon im Jahr 2027 - Deshalb hat Blizzard das Event abgesagt",
-      "link": "https://www.eurogamer.de/blizzcon-2027-abgesagt-rueckkehr-2028",
-      "pubDate": "07.12.2026 um 18:22 Uhr",
-      "timestamp": 1796667720.0,
-      "source": "Eurogamer.de News",
-      "summary": "2027 findet keine BlizzCon statt, wie Blizzard jetzt bekannt gegeben hat. Die hauseigene Fan-Messe setzt ein Jahr aus und kehrt erst am Wochenende vom..."
+      "title": "Fable: Neue Details zur Spieldauer und Einblicke in eine lebendige Fantasywelt",
+      "link": "https://www.playcentral.de/fable-details-spieldauer-gameplay-welt/",
+      "pubDate": "08.12.2026 um 12:38 Uhr",
+      "timestamp": 1796733497.0,
+      "source": "PlayCentral",
+      "summary": "Mit Fable steht eines der ambitioniertesten Rollenspiele des kommenden Jahres in den Startlöchern. Neue Informationen zur Spieldauer, Einblicke in die..."
     },
     {
-      "title": "Nach Fortnite-Kritik an KI-Grafiken: Epic-Chef Tim Sweeney bleibt bei seinem Kurs",
-      "link": "https://www.eurogamer.de/fortnite-ki-kritik-tim-sweeney-kurs",
-      "pubDate": "07.12.2026 um 18:00 Uhr",
-      "timestamp": 1796666440.0,
-      "source": "Eurogamer.de News",
-      "summary": "Fortnite ist gerade in die neue Saison gestartet und eigentlich ist das ein Grund zur Freude. W&auml;re da nicht die Kritik rund um das Thema KI. Bei ..."
+      "title": "Noch vor den Game Awards zeigt Gronkh 50 kommende Spiele, die viele von euch noch nicht kennen",
+      "link": "https://www.playcentral.de/gronkh-deutsche-indie-showcase-winter-2026/",
+      "pubDate": "08.12.2026 um 12:22 Uhr",
+      "timestamp": 1796732542.0,
+      "source": "PlayCentral",
+      "summary": "In der Nacht vom 10. auf den 11. Dezember richten sich die Augen der Gaming-Welt auf die Game Awards 2026. Doch bereits einige Stunden vor der großen ..."
     },
     {
-      "title": "GTA 6: Darum sind die NPCs so wütend – Rockstar nennt unsere Gesellschaft als Vorbild",
-      "link": "https://www.eurogamer.de/gta-6-aggressive-npcs-rockstar",
-      "pubDate": "07.12.2026 um 17:57 Uhr",
-      "timestamp": 1796666220.0,
-      "source": "Eurogamer.de News",
-      "summary": "Wer seine Runden in Grand Theft Auto VI gedreht hat, sollte festgestellt haben, dass einige Bewohner von Leonida dort eine Tendenz zu schnell aufkomme..."
-    },
-    {
-      "title": "ZeroHook: Gratis-Tool verspricht bis zu 6 GB weniger RAM-Verbrauch",
-      "link": "https://www.computerbase.de/news/gaming/zerohook-gratis-tool-verspricht-bis-zu-6-gb-weniger-ram-verbrauch.100696/",
-      "pubDate": "07.12.2026 um 18:30 Uhr",
-      "timestamp": 1796664600.0,
-      "source": "ComputerBase",
-      "summary": "Wer angesichts der derzeitigen Speicherpreise vor einer Aufrüstung seines Gaming-PCs zurückschreckt, könnte mit ZeroHook eine kostenlose Alternative f..."
-    },
-    {
-      "title": "Divinity: Swen Vincke verspricht vollen Einsatz des Larian-Teams bei der Entwicklung",
-      "link": "https://www.eurogamer.de/divinity-swen-vincke-voller-einsatz-bei-larian",
-      "pubDate": "07.12.2026 um 17:14 Uhr",
-      "timestamp": 1796663640.0,
-      "source": "Eurogamer.de News",
-      "summary": "Vor fast einem Jahr wurde mit Divinity das n&auml;chste Spiel von Larian Studios angek&uuml;ndigt. Nach dem &uuml;berw&auml;ltigenden Erfolg von Baldu..."
-    },
-    {
-      "title": "Kommentar: Geh mir aus den Augen, „Solo-Entwickler“ Claude!",
-      "link": "https://www.computerbase.de/news/gaming/ai-spieleentwicklung-vibe-coding-kommentar.100680/",
-      "pubDate": "07.12.2026 um 18:00 Uhr",
-      "timestamp": 1796662800.0,
-      "source": "ComputerBase",
-      "summary": "Vibe Coding ist der Shit. Und absoluter Shit. Die Flut an Spielen zwingt Steams Indie-Plattform in die Knie, die Flut an Spielen führt zu endlosem Slo..."
-    },
-    {
-      "title": "Resident Evil Veronica soll laut Insider wegen Requiem-Feedback erst Ende 2027 erscheinen",
-      "link": "https://www.eurogamer.de/resident-evil-code-veronica-release-2027",
-      "pubDate": "07.12.2026 um 16:37 Uhr",
-      "timestamp": 1796661460.0,
-      "source": "Eurogamer.de News",
-      "summary": "Im Juni auf dem Summer Game Fest k&uuml;ndigte Capcom das Remake zu Resident Evil Veronica an. Bislang ist bekannt, dass das japanische Unternehmen di..."
-    },
-    {
-      "title": "The Game Awards: Hype-Trailer heizt die Vorfreude weiter an",
-      "link": "https://www.computerbase.de/news/gaming/the-game-awards-hype-trailer-heizt-die-vorfreude-weiter-an.100705/",
-      "pubDate": "07.12.2026 um 17:20 Uhr",
-      "timestamp": 1796660400.0,
-      "source": "ComputerBase",
-      "summary": "Am Freitag startet die große Gaming-Show The Game Awards 2026. Mit dem kürzlich veröffentlichten „Hype Trailer“ werden die Nominierten in Szene gesetz..."
+      "title": "Resident Evil 2 hätte ganz anders aussehen können und fast acht Jahre später tauchen gestrichene Inhalte wieder auf",
+      "link": "https://www.playcentral.de/resident-evil-2-remake-gestrichene-inhalte-kamera/",
+      "pubDate": "08.12.2026 um 12:21 Uhr",
+      "timestamp": 1796732504.0,
+      "source": "PlayCentral",
+      "summary": "Als Capcom im Januar 2019 das Remake von Resident Evil 2 veröffentlichte, verabschiedete sich das Unternehmen von den festen Kameraperspektiven des Or..."
     }
   ],
   "int": [
     {
-      "title": "The 10 Best Gifts for Gamers Who Already Have Enough Games",
-      "link": "https://www.ign.com/articles/best-gifts-for-gamers-2026",
-      "pubDate": "08.12.2026 um 01:40 Uhr",
-      "timestamp": 1796694000.0,
-      "source": "IGN All",
-      "summary": ""
+      "title": "Warframe And Overwatch Hilariously End Up In A Battle Of Rival Detectives",
+      "link": "https://kotaku.com/warframe-tau-brysko-overwatch-hudson-detective-release-date-2001006196",
+      "pubDate": "08.12.2026 um 16:14 Uhr",
+      "timestamp": 1796746451.0,
+      "source": "Kotaku",
+      "summary": "Brysko and Hudson are solving crimes a literal day apart"
     },
     {
-      "title": "Better Than Black Friday: The Audible Holiday Sale Now Gives You 4 Months of Paid Membership for $0.99/mo",
-      "link": "https://www.ign.com/articles/audible-holiday-sale-2026",
-      "pubDate": "08.12.2026 um 01:35 Uhr",
-      "timestamp": 1796693700.0,
-      "source": "IGN All",
-      "summary": "Also get $20 in bonus Audible credit good for your next audiobook purchase."
-    },
-    {
-      "title": "Kai Cenat Is Streaming Fifteen Marvel Movies on Twitch to Get Audiences Hype for Avengers: Doomsday",
-      "link": "https://www.ign.com/articles/kai-cenat-is-streaming-fifteen-marvel-movies-on-twitch-to-get-audiences-hype-for-avengers-doomsday",
-      "pubDate": "08.12.2026 um 00:46 Uhr",
-      "timestamp": 1796690776.0,
-      "source": "IGN All",
-      "summary": "Kai Cenat, one of the most popular streamers in the world, is holding a Marvel movie marathon ahead of Avengers: Doomsday’s theatrical release on Dece..."
-    },
-    {
-      "title": "Start Your Christmas Shopping Early and Save Big During the Sonos Recertified Sale",
-      "link": "https://www.ign.com/articles/sonos-holiday-recertified-sale",
-      "pubDate": "08.12.2026 um 00:45 Uhr",
-      "timestamp": 1796690700.0,
-      "source": "IGN All",
-      "summary": "Certified refurbished in retail packaging and the same 1 year warranty as buying new."
-    },
-    {
-      "title": "Rockstar wanted GTA 6 to feel \"timeless, tonally,\" which is why it passed on \"'6-7' memes\"",
-      "link": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-wanted-gta-6-to-feel-timeless-tonally-which-is-why-it-passed-on-6-7-memes-in-favor-of-classics-from-the-60s-and-70s/",
-      "pubDate": "08.12.2026 um 00:41 Uhr",
-      "timestamp": 1796690469.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "\"The trickiest stuff to play with is the most modern stuff that may age poorly, but Michael Mann? Always.\""
-    },
-    {
-      "title": "Someone hid an anti-AI message in Rayman Legends Retold: 'You will never reach the same level of love, soul, and passion in your game'",
-      "link": "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
-      "pubDate": "08.12.2026 um 00:39 Uhr",
-      "timestamp": 1796690347.0,
+      "title": "Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'",
+      "link": "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/",
+      "pubDate": "08.12.2026 um 16:05 Uhr",
+      "timestamp": 1796745905.0,
       "source": "PCGamer latest",
-      "summary": "The hidden message is unlocked with a complex cheat code and delivered via the text-to-speech accessibility feature."
+      "summary": "Hopefully, we'll see some more wins this Thursday at The Game Awards."
     },
     {
-      "title": "GTA 6’s Capri Is a Perfect Parody of Snooty Boomer Enclaves",
-      "link": "https://www.polygon.com/gta-6-capri-rich-boomers/",
-      "pubDate": "08.12.2026 um 00:30 Uhr",
-      "timestamp": 1796689817.0,
+      "title": "'GTA 6' Fans Can Stream Mark Wahlberg’s Wildest Crime Thriller for Free",
+      "link": "https://www.polygon.com/gta-6-pain-and-gain-free-on-pluto-tv/",
+      "pubDate": "08.12.2026 um 16:00 Uhr",
+      "timestamp": 1796745620.0,
       "source": "Polygon.com",
-      "summary": "GTA 6’s fanciest small town, Capri, located on the west coast of Leonida, is indulgent, infuriating, and enviable at once."
+      "summary": "A trio of bodybuilders risk it all for the American Dream in this unbelievable true story that feels ripped right out of GTA."
     },
     {
-      "title": "RPG veteran Josh Sawyer says Elden Ring's open world gives it an edge \"compared to the Souls games\"",
-      "link": "https://www.gamesradar.com/games/open-world/rpg-veteran-josh-sawyer-says-elden-rings-open-world-gives-it-an-edge-compared-to-the-souls-games-fromsoftware-gave-players-the-come-back-later-card/",
-      "pubDate": "08.12.2026 um 00:12 Uhr",
-      "timestamp": 1796688775.0,
+      "title": "Where to get a GTA 6 Gallivanter Baller ST-D",
+      "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-gallivanter-baller-st-d/",
+      "pubDate": "08.12.2026 um 15:51 Uhr",
+      "timestamp": 1796745086.0,
       "source": "Latest from GamesRadar+",
-      "summary": "The Souls games feel \"more constrained\""
+      "summary": "If you want a GTA 6 Gallivanter Baller ST-D for Randy, here's where you need to look"
     },
     {
-      "title": "Marvel Shares Touching Tribute to Sir Patrick Stewart at London Fan Event Ahead of Avengers: Doomsday Release",
-      "link": "https://www.ign.com/articles/marvel-shares-touching-tribute-to-sir-patrick-stewart-at-london-fan-event-ahead-of-avengers-doomsday-release",
-      "pubDate": "08.12.2026 um 00:08 Uhr",
-      "timestamp": 1796688494.0,
-      "source": "IGN All",
-      "summary": "The Avengers: Doomsday fan event in London has already produced a slew of viral moments, one of those being a tear-jerking tribute that Marvel created..."
+      "title": "The War Thunder forums are soon to close, which I'm sure will definitely stop classified military documents being posted on the new Discord instead",
+      "link": "https://www.rockpapershotgun.com/the-war-thunder-forums-are-soon-to-close-which-im-sure-will-definitely-stop-classified-military-documents-being-posted-on-the-new-discord-instead",
+      "pubDate": "08.12.2026 um 15:49 Uhr",
+      "timestamp": 1796744990.0,
+      "source": "Rock Paper Shotgun News",
+      "summary": "All funny things must come to an end, and after years of being the source of many a military document leak, the official War Thunder forums will soon ..."
     },
     {
-      "title": "Save Big on 3D Printers During Creality's Holiday Sale",
-      "link": "https://www.ign.com/articles/save-big-on-3d-printers-during-crealitys-holiday-sale",
-      "pubDate": "08.12.2026 um 00:05 Uhr",
-      "timestamp": 1796688300.0,
-      "source": "IGN All",
-      "summary": "Fuel your creativity."
-    },
-    {
-      "title": "Netflix Co-CEO Says 'Most of the People Who Debate' About AI 'Can't Identify Where It Is' Following Cliff Booth Backlash",
-      "link": "https://www.ign.com/articles/netflix-ceo-says-most-of-the-people-who-debate-about-ai-cant-identify-where-it-is-following-cliff-booth-backlash",
-      "pubDate": "08.12.2026 um 00:02 Uhr",
-      "timestamp": 1796688125.0,
-      "source": "IGN All",
-      "summary": "Netflix Co-CEO Ted Sarandos has defended the decision to use AI in The Further Mis-Adventures of Cliff Booth, saying that \"most of the people who deba..."
-    },
-    {
-      "title": "You’re Losing Money In GTA 6 If You Don’t Do Yasmani and Tyrone’s Jobs",
-      "link": "https://kotaku.com/youre-losing-money-in-gta-6-if-you-dont-do-yasmani-and-tyrones-jobs-2001005637",
-      "pubDate": "08.12.2026 um 00:00 Uhr",
-      "timestamp": 1796688029.0,
+      "title": "Psychological Horror Steam Darling Am I Nima Is Too Afraid Of Itself",
+      "link": "https://kotaku.com/psychological-horror-steam-darling-am-i-nima-is-too-afraid-of-itself-2001006188",
+      "pubDate": "08.12.2026 um 15:46 Uhr",
+      "timestamp": 1796744812.0,
       "source": "Kotaku",
-      "summary": "You can make even more money from those good heists you're pulling off if you just put in a bit more work"
+      "summary": "The visual novel is occasionally clunky and often unwilling to sit with its own ambiguity"
     },
     {
-      "title": "Ubisoft Gets Called Out Inside New Rayman Game With Hidden Anti-AI Screed",
-      "link": "https://www.polygon.com/rayman-legends-retold-easter-egg-anti-ai-ubisoft/",
-      "pubDate": "07.12.2026 um 23:45 Uhr",
-      "timestamp": 1796687116.0,
+      "title": "Who are the Latverian witches in Avengers: Doomsday?",
+      "link": "https://www.gamesradar.com/entertainment/marvel-movies/who-are-the-latverian-witches-in-avengers-doomsday/",
+      "pubDate": "08.12.2026 um 15:38 Uhr",
+      "timestamp": 1796744288.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "Time to speculate wildly... but they might not be who we think"
+    },
+    {
+      "title": "How to get the Pfister Gentrifier Comet in GTA 6",
+      "link": "https://www.polygon.com/gta-6-pfister-gentrifier-comet-location-how-to-get-easter-egg-grand-theft-auto/",
+      "pubDate": "08.12.2026 um 15:35 Uhr",
+      "timestamp": 1796744117.0,
       "source": "Polygon.com",
-      "summary": "Rayman Legends Retold includes a hidden message from a game dev that lashes out at publisher Ubisoft over AI and remote work."
+      "summary": "This is a guide explaining how to get the Pfister Gentrifier Comet in GTA 6, including where to throw the easter egg from and find the car afterwards."
     },
     {
-      "title": "‘Spite Coding’ Girlfriend Makes Mission App To Get GTA 6-Obsessed Boyfriends To Do Chores IRL",
-      "link": "https://kotaku.com/spite-coding-girlfriend-makes-mission-app-to-get-gta-6-obsessed-boyfriends-to-do-chores-irl-2001005661",
-      "pubDate": "07.12.2026 um 23:40 Uhr",
-      "timestamp": 1796686815.0,
-      "source": "Kotaku",
-      "summary": "Here's a new cheat code to get the laundry put away"
+      "title": "Pokémon Go 'Champions Celebration' event guide",
+      "link": "https://www.polygon.com/pokemon-go-champions-celebration-event-pass-research/",
+      "pubDate": "08.12.2026 um 15:27 Uhr",
+      "timestamp": 1796743623.0,
+      "source": "Polygon.com",
+      "summary": "Pokémon Go's Pokémon Champions event features a Go Pass, higher Kecleon rates, and more. We list all the bonuses here."
     },
     {
-      "title": "How to get the Buckingham Windsor Drop in GTA 6",
-      "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-windsor-drop-location/",
-      "pubDate": "07.12.2026 um 23:37 Uhr",
-      "timestamp": 1796686630.0,
+      "title": "Dev makes GTA 6-inspired app to send her boyfriend on real missions – and you can use it too",
+      "link": "https://www.gamesradar.com/games/grand-theft-auto/dev-makes-gta-6-inspired-app-to-send-her-boyfriend-on-real-missions-like-getting-her-coffee-and-you-can-use-it-too/",
+      "pubDate": "08.12.2026 um 15:24 Uhr",
+      "timestamp": 1796743440.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "Your partner will appreciate this"
+    },
+    {
+      "title": "First Fallout Shelter: The Experiment trailer sees contestants navigate the Wasteland for $1 million",
+      "link": "https://www.gamesradar.com/entertainment/sci-fi-shows/fallout-shelter-the-experiment-trailer-is-hopefully-the-closest-we-get-to-real-life-fallout-as-contestants-navigate-the-wasteland-for-a-usd1-million-prize/",
+      "pubDate": "08.12.2026 um 15:18 Uhr",
+      "timestamp": 1796743133.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "The reality TV competition show was first announced last January"
+    },
+    {
+      "title": "Here's Replay's November winners, each receiving a £/$250 Amazon voucher",
+      "link": "https://www.gamesradar.com/games/third-person-shooter/heres-replays-november-winners-a-secret-train-killstreak-in-call-of-duty-and-some-gears-of-war-cartoon-fun/",
+      "pubDate": "08.12.2026 um 15:17 Uhr",
+      "timestamp": 1796743062.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "Replay gives you a great gaming clip every day, and these are the best of November"
+    },
+    {
+      "title": "Daft Punk Reportedly Turned Down GTA 6, but They Did Do Rayman",
+      "link": "https://www.polygon.com/daft-punk-rayman-legends-retold-gta-6-one-more-time/",
+      "pubDate": "08.12.2026 um 15:09 Uhr",
+      "timestamp": 1796742593.0,
+      "source": "Polygon.com",
+      "summary": "Rayman Legends Retold features a level built around 'One More Time,' alongside other classics like 'Macarena' and 'U Can't Touch This'"
+    },
+    {
+      "title": "Animal Crossing Is Officially Getting Some Competition From Nickelodeon and Spongebob",
+      "link": "https://www.polygon.com/nickelodeon-cozy-adventures-game-trailer-reveal/",
+      "pubDate": "08.12.2026 um 15:02 Uhr",
+      "timestamp": 1796742130.0,
+      "source": "Polygon.com",
+      "summary": "Nickelodeon Cozy Adventures is a new Animal Crossing competitor starring SpongeBob, Korra, and Garfield as villagers"
+    },
+    {
+      "title": "Fallout’s New TV Series Officially Gets First Trailer",
+      "link": "https://www.polygon.com/fallout-shelter-the-experiment-reality-show/",
+      "pubDate": "08.12.2026 um 15:00 Uhr",
+      "timestamp": 1796742018.0,
+      "source": "Polygon.com",
+      "summary": "Fallout Shelter: The Experiment is a new reality series releasing on Prime Video in January, which will test participants' apocalypse skills."
+    },
+    {
+      "title": "Secretlab expands its desk ecosystem with a Magnus Boom Arm for holding your microphone",
+      "link": "https://www.gamesradar.com/hardware/peripherals/secretlab-magnus-boom-arm-review/",
+      "pubDate": "08.12.2026 um 15:00 Uhr",
+      "timestamp": 1796742000.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "The Secretlab Magnus Boom Arm makes some clever innovations, but some fundamental design flaws hold it back as a versatile option for every creator."
+    },
+    {
+      "title": "Joe Russo says Chris Evans returning as Steve Rogers in Avengers: Doomsday was \"destiny\"",
+      "link": "https://www.gamesradar.com/entertainment/marvel-movies/joe-russo-says-chris-evans-returning-as-steve-rogers-in-avengers-doomsday-was-destiny-and-they-didnt-understand-any-other-path-through-without-him/",
+      "pubDate": "08.12.2026 um 15:00 Uhr",
+      "timestamp": 1796742000.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "Exclusive: Joe Russo explains why Avengers: Doomsday needed Chris Evans back as Steve Rogers"
+    },
+    {
+      "title": "Warframe's creative director is going to keep going sicko mode: 'Being decisive can sometimes be more important than making a perfect choice'",
+      "link": "https://www.pcgamer.com/games/third-person-shooter/warframes-creative-director-is-going-to-keep-going-sicko-mode-being-decisive-can-sometimes-be-more-important-than-making-a-perfect-choice/",
+      "pubDate": "08.12.2026 um 15:00 Uhr",
+      "timestamp": 1796742000.0,
       "source": "PCGamer latest",
-      "summary": "This stately ride is another luxury car on Randy's wishlist."
-    },
-    {
-      "title": "The Command Zone Podcast Fires One Of Its Hosts After Racist Tirade",
-      "link": "https://kotaku.com/the-command-zone-podcast-fires-one-of-its-hosts-after-racist-tirade-2001005634",
-      "pubDate": "07.12.2026 um 23:20 Uhr",
-      "timestamp": 1796685658.0,
-      "source": "Kotaku",
-      "summary": "Jimmy Wong has been let go"
-    },
-    {
-      "title": "GTA 6 Is a Big Success, But Some Fans Have a Wishlist of Quality of Life Improvements",
-      "link": "https://www.ign.com/articles/gta-6-is-a-big-success-but-some-fans-have-a-wishlist-of-quality-of-life-improvements",
-      "pubDate": "07.12.2026 um 23:18 Uhr",
-      "timestamp": 1796685526.0,
-      "source": "IGN All",
-      "summary": "Despite receiving no shortage of praise since launch, some GTA 6 fans have a wishlist for how the game could be improved via post-launch updates."
-    },
-    {
-      "title": "RPG veteran Josh Sawyer still has an axe to grind over \"intentionally bad\" mechanics in early D&D",
-      "link": "https://www.gamesradar.com/tabletop-gaming/rpg-veteran-josh-sawyer-still-has-an-axe-to-grind-over-early-d-and-d-i-dont-think-including-stuff-thats-intentionally-bad-is-good-for-the-player/",
-      "pubDate": "07.12.2026 um 22:55 Uhr",
-      "timestamp": 1796684100.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "\"I did find it disappointing the idea that in third edition that you would intentionally build in stuff that's crappy on purpose\""
+      "summary": "As Warframe kicks off its new era, it's staying unapologetically weird."
     }
   ],
   "sim": [
+    {
+      "title": "Teardown adds destructive rally racing mode in free update",
+      "link": "https://traxion.gg/teardown-adds-destructive-rally-racing-mode-in-free-update/",
+      "pubDate": "08.12.2026 um 13:00 Uhr",
+      "timestamp": 1796734800.0,
+      "source": "Traxion.GG",
+      "summary": "Up to 12 players can race and crash online in Teardown's new rally mode.  The post Teardown adds destructive rally racing mode in free update appeared..."
+    },
+    {
+      "title": "Rennsport complete track list, updated 2026",
+      "link": "https://traxion.gg/complete-rennsport-track-list/",
+      "pubDate": "08.12.2026 um 12:06 Uhr",
+      "timestamp": 1796731585.0,
+      "source": "Traxion.GG",
+      "summary": "Every track in the Rennsport sim racing platform. The post Rennsport complete track list, updated 2026 appeared first on Traxion.GG."
+    },
+    {
+      "title": "Rennsport complete car list 2026 (updated)",
+      "link": "https://traxion.gg/complete-rennsport-car-list/",
+      "pubDate": "08.12.2026 um 12:04 Uhr",
+      "timestamp": 1796731450.0,
+      "source": "Traxion.GG",
+      "summary": "Every car in the Rennsport sim racing platform for PC, PS5 and Xbox Series X&#124;S. The post Rennsport complete car list 2026 (updated) appeared firs..."
+    },
+    {
+      "title": "Rennsport’s new DLC expansion adds three GT4 cars and Watkins Glen",
+      "link": "https://traxion.gg/rennsport-expansion-adds-three-gt4-cars-and-watkins-glen/",
+      "pubDate": "08.12.2026 um 11:50 Uhr",
+      "timestamp": 1796730644.0,
+      "source": "Traxion.GG",
+      "summary": "Rennsport’s latest update also adds a free Porsche 911 Cup car, alongisde AI behaviour and visual improvements. The post Rennsport&#8217;s new DLC exp..."
+    },
     {
       "title": "This Week in iRacing | December 8th to December 14th, 2026",
       "link": "https://www.iracing.com/this-week-in-iracing-december-8th-to-december-14th-2026/",
@@ -299,6 +331,22 @@
       "timestamp": 1796680818.0,
       "source": "iRacing.com",
       "summary": "Welcome back to This Week in iRacing, your guide to the daily, even hourly racing that members can get into, based on where their license level is at...."
+    },
+    {
+      "title": "Le Mans Ultimate V1.5 patch notes: More online improvements promised",
+      "link": "https://traxion.gg/le-mans-ultimate-v1-5-patch-notes-more-online-improvements-promised/",
+      "pubDate": "07.12.2026 um 18:00 Uhr",
+      "timestamp": 1796666400.0,
+      "source": "Traxion.GG",
+      "summary": "Patch notes for Le Mans Ultimate's V1.5 update have been released, with online improvements and individual class starts headlining. The post Le Mans U..."
+    },
+    {
+      "title": "NASCAR Garage 56 Chevy announced for Le Mans Ultimate",
+      "link": "https://traxion.gg/nascar-garage-56-chevy-announced-for-le-mans-ultimate/",
+      "pubDate": "07.12.2026 um 18:00 Uhr",
+      "timestamp": 1796666400.0,
+      "source": "Traxion.GG",
+      "summary": "Le Mans Ultimate players are being treated to the Garage 56 Chevrolet Camaro ZL1 tomorrow, when it will be available for free. The post NASCAR Garage ..."
     },
     {
       "title": "iRacing 2026 Season 4 Week 13 Schedule Released",
@@ -315,6 +363,22 @@
       "timestamp": 1796659236.0,
       "source": "iRacing.com",
       "summary": "Only two races remain in the 2026 World of Outlaws iRacing Pro Series Sprint Car Championship season. Next up is a trip to the &#8220;World&#8217;s Gr..."
+    },
+    {
+      "title": "Lamborghini Temerario joins Assetto Corsa EVO’s free roam line-up",
+      "link": "https://traxion.gg/lamborghini-temerario-joins-assetto-corsa-evos-free-roam-line-up/",
+      "pubDate": "07.12.2026 um 15:30 Uhr",
+      "timestamp": 1796657435.0,
+      "source": "Traxion.GG",
+      "summary": "The Lamborghini Temerario is set to join Assetto Corsa EVO's V0.10 update alongside the game's free-roam mode. The post Lamborghini Temerario joins As..."
+    },
+    {
+      "title": "Revosim RS Lite direct drive wheel available for Xbox and PC",
+      "link": "https://traxion.gg/revosim-rs-lite-direct-drive-wheel-available-for-xbox-and-pc/",
+      "pubDate": "07.12.2026 um 15:08 Uhr",
+      "timestamp": 1796656083.0,
+      "source": "Traxion.GG",
+      "summary": "At €279.90, Nacon claims the RS Lite is one of the most affordable direct drive wheels for Xbox and PC.  The post Revosim RS Lite direct drive wheel a..."
     },
     {
       "title": "Gran Turismo 7 Daily Races: The Spirit of Christmas Past",
@@ -371,54 +435,6 @@
       "timestamp": 1796481776.0,
       "source": "GTPlanet",
       "summary": "BMW came to Tokyo ninth in the standings with one point and left as the 2026 Gran Turismo World Series Manufacturers Cup champion, after two sprint wi..."
-    },
-    {
-      "title": "Yangwang Teases a Vision Gran Turismo Concept",
-      "link": "https://www.gtplanet.net/yangwang-teases-a-vision-gran-turismo-concept-20261205/",
-      "pubDate": "05.12.2026 um 12:05 Uhr",
-      "timestamp": 1796472337.0,
-      "source": "GTPlanet",
-      "summary": "Chinese brand Yangwang, part of the BYD Auto group, has become the latest manufacturer to get on board the Vision Gran Turismo project, teasing its ow..."
-    },
-    {
-      "title": "iRacing Weekly Tune-in | eSports & Community Events | December 3rd to December 7th, 2026",
-      "link": "https://www.iracing.com/iracing-weekly-tune-in-esports-community-events-december-3rd-to-december-7th-2026/",
-      "pubDate": "02.12.2026 um 22:00 Uhr",
-      "timestamp": 1796248810.0,
-      "source": "iRacing.com",
-      "summary": "Welcome to the iRacing Weekly Tune-in, your guide to what is available to watch this week on the official iRacing broadcast channels, as well as some ..."
-    },
-    {
-      "title": "Aiden Forster takes victory, points lead at Williams Grove | 2026 World of Outlaws Pro Series Sprint Car Championship",
-      "link": "https://www.iracing.com/aiden-forster-takes-victory-points-lead-at-williams-grove-2026-world-of-outlaws-pro-series-sprint-car-championship/",
-      "pubDate": "01.12.2026 um 16:00 Uhr",
-      "timestamp": 1796140809.0,
-      "source": "iRacing.com",
-      "summary": "There&#8217;s a different Aiden on top of the World of Outlaws iRacing Pro Series Sprint Car Championship following Monday&#8217;s event at Williams G..."
-    },
-    {
-      "title": "This Week in iRacing | December 1st to December 7th, 2026",
-      "link": "https://www.iracing.com/this-week-in-iracing-december-1st-to-december-7th-2026/",
-      "pubDate": "30.11.2026 um 22:00 Uhr",
-      "timestamp": 1796076047.0,
-      "source": "iRacing.com",
-      "summary": "Welcome back to This Week in iRacing, your guide to the daily, even hourly racing that members can get into, based on where their license level is at...."
-    },
-    {
-      "title": "iRacing Development Update: Season 1, 2027",
-      "link": "https://www.iracing.com/iracing-development-update-november-2026/",
-      "pubDate": "30.11.2026 um 17:37 Uhr",
-      "timestamp": 1796060242.0,
-      "source": "iRacing.com",
-      "summary": "Hello iRacing, It’s hard to believe we’re already closing out 2026. What a year it has been for motorsports, sim racing, and iRacing. Between the real..."
-    },
-    {
-      "title": "2026 World of Outlaws Pro Series Sprint Car Championship | Preview | Race 3 at Williams Grove Speedway",
-      "link": "https://www.iracing.com/2026-world-of-outlaws-pro-series-sprint-car-championship-preview-race-3-at-williams-grove-speedway/",
-      "pubDate": "30.11.2026 um 16:00 Uhr",
-      "timestamp": 1796054407.0,
-      "source": "iRacing.com",
-      "summary": "The 2026 World of Outlaws Pro Series Sprint Car Championship season on iRacing continues on Monday night! Next up, 35 of the best dirt sim racers are ..."
     }
   ]
 }
