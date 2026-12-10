@@ -1,7 +1,135 @@
 {
   "de": [
     {
-      "title": "Twitch: Streamer haben sich für viel Geld an Kick verkauft, müssen sie jetzt zurückkriechen?",
+      "title": "Erstmals öffentlich: Google baut dem MIT einen Quanten­computer",
+      "link": "https://www.computerbase.de/news/pc-systeme/erstmals-oeffentlich-google-baut-dem-mit-einen-quantencomputer.100753/",
+      "pubDate": "10.12.2026 um 07:00 Uhr",
+      "timestamp": 1796882400.0,
+      "source": "ComputerBase",
+      "summary": "Das Massachusetts Institute of Technology (MIT) erhält als erste Einrichtung außerhalb von Google einen eigenen Quantencomputer von Google Quantum AI...."
+    },
+    {
+      "title": "Christopher Nolan über den Science-Fiction-Film, der sein Leben veränderte: „Jedes Mal, wenn ich einen Film mache, möchte ich dem Publikum dasselbe Erlebnis vermitteln“",
+      "link": "https://mein-mmo.de/christopher-nolan-ueber-den-science-fiction-film/",
+      "pubDate": "10.12.2026 um 06:00 Uhr",
+      "timestamp": 1796882400.0,
+      "source": "Mein-MMO",
+      "summary": "Ein Film hat Christopher Nolan seit dem 1. Anschauen stark beeinflusst. Der Regisseur möchte seinen Publikum ein ähnliches Erlebnis bieten. Der Beitra..."
+    },
+    {
+      "title": "Tschüss Valve: Garry’s-Mod-Entwickler wollen Source Engine loswerden",
+      "link": "https://www.computerbase.de/news/gaming/garry-s-mod-erbe-eigener-vulkan-renderer-verdreifacht-fast-die-fps.100751/",
+      "pubDate": "10.12.2026 um 06:00 Uhr",
+      "timestamp": 1796878800.0,
+      "source": "ComputerBase",
+      "summary": "Gut 20 Jahre nach der Veröffentlichung von Garry’s Mod auf Steam wollen dessen Entwickler künftig ohne Valves Engine-Code auskommen. Mit dem quelloffe..."
+    },
+    {
+      "title": "WoW Forever: Mega-Nerf – Neue Ruf-Fraktion gibt’s jetzt quasi geschenkt",
+      "link": "https://mein-mmo.de/wow-forever-mega-nerf-berufe/",
+      "pubDate": "10.12.2026 um 04:30 Uhr",
+      "timestamp": 1796877000.0,
+      "source": "Mein-MMO",
+      "summary": "Blizzard hat am Ruf einer neuen Fraktion in WoW Forever geschraubt. Vorher ein harter Grind, jetzt gibt’s den Ruf fast für lau. Der Beitrag WoW Foreve..."
+    },
+    {
+      "title": "Assetto Corsa Evo: Update 0.10 öffnet die Nürburgring-Open-World",
+      "link": "https://www.computerbase.de/news/gaming/assetto-corsa-evo-update-0-10-oeffnet-die-nuerburgring-open-world.100706/",
+      "pubDate": "09.12.2026 um 21:37 Uhr",
+      "timestamp": 1796848620.0,
+      "source": "ComputerBase",
+      "summary": "505 Games und Kunos Simulazioni haben das Update 0.10 für Assetto Corsa Evo veröffentlicht. Mit dem Update ist noch im Early-Access endlich die Open-W..."
+    },
+    {
+      "title": "Counter-Strike 2: KI schlägt Valves stärkste Bots mit menschlichen Reflexen",
+      "link": "https://www.computerbase.de/news/gaming/counter-strike-2-ki-schlaegt-valves-staerkste-bots-mit-menschlichen-reflexen.100744/",
+      "pubDate": "09.12.2026 um 21:06 Uhr",
+      "timestamp": 1796846760.0,
+      "source": "ComputerBase",
+      "summary": "Frisson Labs arbeitet an KI-Mitspielern, die sich in Videospielen möglichst menschlich verhalten sollen. Mit Syte-80M haben die Entwickler nun ein eig..."
+    },
+    {
+      "title": "Apple gegen EU: Konzern legt Berufung gegen Milliardenstrafe ein",
+      "link": "https://www.computerbase.de/news/netzpolitik/spotify-klage-apple-legt-berufung-gegen-eu-strafe-von-1-8-mrd-euro-ein.100750/",
+      "pubDate": "09.12.2026 um 19:33 Uhr",
+      "timestamp": 1796841180.0,
+      "source": "ComputerBase",
+      "summary": "Apple geht gegen die EU-Sanktion von fast zwei Milliarden Euro vor, die mit Einschränkungen für Musikstreaming-Anbieter im App Store begründet wurde. ..."
+    },
+    {
+      "title": "PS Plus Extra und Premium erhalten im Dezember neun neue Games",
+      "link": "https://www.eurogamer.de/ps-plus-extra-premium-dezember-neun-spiele",
+      "pubDate": "09.12.2026 um 17:51 Uhr",
+      "timestamp": 1796838660.0,
+      "source": "Eurogamer.de News",
+      "summary": "Wer ein PS-Plus-Abo besitzt, sollte jetzt die Lauscher aufsperren: F&uuml;r Extra und Premium wurden jetzt neun frische Spiele angek&uuml;ndigt, die a..."
+    },
+    {
+      "title": "Für Mario und Zelda: Nintendo Switch 2 nutzt neben DLSS eigenes NDSR-Upscaling",
+      "link": "https://www.computerbase.de/news/gaming/fuer-mario-und-zelda-nintendo-switch-2-nutzt-neben-dlss-eigenes-ndsr-upscaling.100748/",
+      "pubDate": "09.12.2026 um 18:50 Uhr",
+      "timestamp": 1796838600.0,
+      "source": "ComputerBase",
+      "summary": "Nvidia DLSS ist nicht die einzige Upscaling-Technik der Nintendo Switch 2. Nintendo hat mit NDSR ein eigenes Verfahren entwickelt, das den Leistungsve..."
+    },
+    {
+      "title": "WoW Forever: Heute öffnen die Raids, aber so wenig Spieler sind erst Stufe 60",
+      "link": "https://mein-mmo.de/wow-forever-raids-oeffnen-kaum-jemand-60/",
+      "pubDate": "09.12.2026 um 17:40 Uhr",
+      "timestamp": 1796838022.0,
+      "source": "Mein-MMO",
+      "summary": "Die Raids in WoW Forever sind gestartet. Doch nur ein Bruchteil der Spieler ist schon bereit dafür. War Blizzard hier zu vorschnell? Der Beitrag WoW F..."
+    },
+    {
+      "title": "Samsung P7 Wanderer: Dünne USB4-SSD klebt am Smartphone statt im Rucksack",
+      "link": "https://www.computerbase.de/news/storage/p7-wanderer-samsung-haftet-duenne-usb4-ssd-ans-creator-smartphone.100743/",
+      "pubDate": "09.12.2026 um 18:25 Uhr",
+      "timestamp": 1796837100.0,
+      "source": "ComputerBase",
+      "summary": "Samsung bringt eine weitere USB4-SSD auf den Markt. Mit der Portable SSD P7 Wanderer richtet sich der Hersteller an Kreativschaffende, die digitalen C..."
+    },
+    {
+      "title": "Open-Source-Router-OS: OpenWrt verkürzt Sicherheits-Support",
+      "link": "https://www.computerbase.de/news/internet/open-source-router-os-openwrt-verkuerzt-sicherheits-support.100747/",
+      "pubDate": "09.12.2026 um 18:05 Uhr",
+      "timestamp": 1796835900.0,
+      "source": "ComputerBase",
+      "summary": "Das OpenWrt-Projekt will ältere Hauptversionen seines Linux-basierten Router-Betriebssystems künftig nicht mehr über die Veröffentlichung einer neuen ..."
+    },
+    {
+      "title": "Hunter Schafer auf den Game Awards: OD-Darstellerin kommt auf die Bühne",
+      "link": "https://www.eurogamer.de/hunter-schafer-game-awards-od-knock",
+      "pubDate": "09.12.2026 um 16:44 Uhr",
+      "timestamp": 1796834640.0,
+      "source": "Eurogamer.de News",
+      "summary": "So wie es aussieht, wird Hunter Schafer, die Schauspielerin von Kojimas kommenden Horrortitel OD, einen Auftritt bei den Game Awards bekommen. Moderat..."
+    },
+    {
+      "title": "Der nächste Marvel-Film mit Venom ist vom besten Spider-Man aller Zeiten inspiriert, verzichtet aber auf Tom Hardy",
+      "link": "https://mein-mmo.de/neuer-venom-film-spider-man/",
+      "pubDate": "09.12.2026 um 16:15 Uhr",
+      "timestamp": 1796832900.0,
+      "source": "Mein-MMO",
+      "summary": "Sony und Marvel bringen Venom erneut ins Kino und orientieren sich an den besten Spider-Man-Streifen, die es je gab. Der Beitrag Der nächste Marvel-Fi..."
+    },
+    {
+      "title": "Veteranen sagen: Ihr wart in Path of Exile 2 bisher viel zu stark, die Nerfs sind „gesund“ für’s Spiel",
+      "link": "https://mein-mmo.de/path-of-exile-2-release-nerfs-notwendig/",
+      "pubDate": "09.12.2026 um 16:05 Uhr",
+      "timestamp": 1796832305.0,
+      "source": "Mein-MMO",
+      "summary": "Ihr wart in Path of Exile 2 bisher zu stark. Zumindest sagen das Veteranen und begrüßen die Nerfs zum 1.0-Release. Der Beitrag Veteranen sagen: Ihr wa..."
+    },
+    {
+      "title": "George R.R. Martin liebt eine Serie, die 95 % der Kritiker überzeugen konnte, aber nie eine 2. Staffel erhielt",
+      "link": "https://mein-mmo.de/george-r-r-martin-weint-einer-serie-hinterher-die-95-der-kritiker-ueberzeugen-konnte-aber-nie-eine-2-staffel-erhielt/",
+      "pubDate": "09.12.2026 um 16:00 Uhr",
+      "timestamp": 1796832000.0,
+      "source": "Mein-MMO",
+      "summary": "George R.R. Martin ist Freund einer Serie, die auf Prime Video lief und einen Großteil der Kritiker für sich gewann.  Der Beitrag George R.R. Martin l..."
+    },
+    {
+      "title": "Twitch: Streamer haben sich für viel Geld an Kick verkauft, müssen sie bald zurückkriechen?",
       "link": "https://mein-mmo.de/stake-faehrt-betrieb-in-usa-herunter/",
       "pubDate": "09.12.2026 um 15:54 Uhr",
       "timestamp": 1796831640.0,
@@ -9,291 +137,187 @@
       "summary": "Stake.US fährt den Betrieb herunter und beendet lukrative Streaming-Deals mit Influencern. Müssen die jetzt alle zurück zu Twitch? Der Beitrag Twitch:..."
     },
     {
-      "title": "GTA 6: What’s in the Bag? – So findet ihr den versteckten Hinweis in der Statue",
-      "link": "https://www.playcentral.de/gta-6-whats-in-the-bag-tasche-komplettloesung/",
-      "pubDate": "09.12.2026 um 15:27 Uhr",
-      "timestamp": 1796830076.0,
-      "source": "PlayCentral",
-      "summary": "What’s in the Bag? in GTA 6: Im Starlet Motel die Statue untersuchen, den versteckten Zettel lesen und Kapitel 2 beginnen."
-    },
-    {
-      "title": "Fallout Shelter: The Experiment: Neue Reality Show im Vault-Tec-Bunker",
-      "link": "https://www.computerbase.de/news/gaming/fallout-shelter-the-experiment-neue-reality-show-im-vault-tec-bunker.100742/",
-      "pubDate": "09.12.2026 um 16:25 Uhr",
-      "timestamp": 1796829900.0,
-      "source": "ComputerBase",
-      "summary": "Nach der überaus gefeierten Serienadaption der Rollenspielreihe Fallout geht Prime Video mit dem Format Fallout Shelter: The Experiment einen Schritt ..."
-    },
-    {
-      "title": "GTA 6: Trautes Heim – So bekommt ihr Andys Jacke und rettet das Foto",
-      "link": "https://www.playcentral.de/gta-6-trautes-heim-home-sweet-home-komplettloesung/",
-      "pubDate": "09.12.2026 um 15:19 Uhr",
-      "timestamp": 1796829592.0,
-      "source": "PlayCentral",
-      "summary": "Trautes Heim in GTA 6: Foto sichern, aus Jasons Haus fliehen und Andys verpassbare Jacke erhalten."
-    },
-    {
-      "title": "Arcane-Animationsstudio zaubert Kurzfilm zu Valorant, der im Januar erscheint",
-      "link": "https://www.eurogamer.de/valorant-kurzfilm-arcane-studio-fortiche",
-      "pubDate": "09.12.2026 um 15:15 Uhr",
-      "timestamp": 1796829350.0,
-      "source": "Eurogamer.de News",
-      "summary": "Valorant erh&auml;lt einen Kurzfilm. Coole Nachricht, aber es kommt noch viel, viel besser. Hinter den Animationen des kurzen Films steckt das Studio ..."
-    },
-    {
-      "title": "Cyberpunk 2077: Patch 2.51 bringt über 70 neue Mods und be­hebt Quest-Blockaden",
-      "link": "https://www.computerbase.de/news/gaming/cyberpunk-2077-patch-2-51-bringt-ueber-70-neue-mods-und-behebt-quest-blockaden.100741/",
-      "pubDate": "09.12.2026 um 15:55 Uhr",
-      "timestamp": 1796828100.0,
-      "source": "ComputerBase",
-      "summary": "Patch 2.51 für Cyberpunk 2077 bringt mehr als 70 neue Mods und behebt Fehler, die bislang den Fortschritt in mehreren Quests blockieren konnten. Das U..."
-    },
-    {
-      "title": "Marathon öffnet seine Pforten endlich für Noobs wie mich, gibt mir fast schon ein Destiny-Gefühl",
-      "link": "https://mein-mmo.de/ich-muss-marathon-nicht-mehr-wie-ein-feigling-spielen/",
-      "pubDate": "09.12.2026 um 14:27 Uhr",
-      "timestamp": 1796826461.0,
+      "title": "DC steckt Batman jetzt in ein neues Kostüm, das sonst für einen gefürchteten Assassinen reserviert ist",
+      "link": "https://mein-mmo.de/dc-macht-batman-zum-assassinen/",
+      "pubDate": "09.12.2026 um 15:45 Uhr",
+      "timestamp": 1796831100.0,
       "source": "Mein-MMO",
-      "summary": "MeinMMO-Redakteur Nikolas Hernes kehrte mit dem neuen Update zu Marathon zurück und fühlt sich als Casual endlich abgeholt. Der Beitrag Marathon öffne..."
-    },
-    {
-      "title": "Star Trek Voyager: Across the Unknown schickt die Crew mit dem finalen DLC ins Year of Hell",
-      "link": "https://www.eurogamer.de/star-trek-voyager-year-hell-dlc",
-      "pubDate": "09.12.2026 um 14:21 Uhr",
-      "timestamp": 1796826090.0,
-      "source": "Eurogamer.de News",
-      "summary": "Daedalic Entertainment und gameXcite schicken die U.S.S. Voyager ab heute ins Jahr der H&ouml;lle. Mit \"Year of Hell\" ist jetzt der vierte und letzte ..."
-    },
-    {
-      "title": "Fractal Design Torrent 2: Dezente Anpassungen mit größeren Lüftern",
-      "link": "https://www.computerbase.de/news/gehaeuse/fractal-design-torrent-2-gleiches-design-mit-rgb-und-groesseren-lueftern.100529/",
-      "pubDate": "09.12.2026 um 15:14 Uhr",
-      "timestamp": 1796825640.0,
-      "source": "ComputerBase",
-      "summary": "Fractal Design überarbeitet seine aus dem Jahr 2021 stammende Gehäuseserie und schickt mit dem Torrent 2 eine zeitgenössische Neuauflage an den Start...."
-    },
-    {
-      "title": "Warhammer 40.000: Rogue Trader schließt mit dem finalen DLC Processional of the Damned ab",
-      "link": "https://www.eurogamer.de/warhammer-40000-rogue-trader-finaler-dlc-1",
-      "pubDate": "09.12.2026 um 14:06 Uhr",
-      "timestamp": 1796825160.0,
-      "source": "Eurogamer.de News",
-      "summary": "Owlcat Games hat den finalen DLC f&uuml;r Warhammer 40.000: Rogue Trader ver&ouml;ffentlicht und zieht damit einen Schlussstrich unter die Abenteuer d..."
-    },
-    {
-      "title": "Ihr könnt auch 2028 PS5-Spiele mit Disc kaufen, wenn die Entwickler eine wichtige Regel beachten",
-      "link": "https://mein-mmo.de/entwickler-regel-spiele-disc-ps5-ende-2028/",
-      "pubDate": "09.12.2026 um 14:05 Uhr",
-      "timestamp": 1796825100.0,
-      "source": "Mein-MMO",
-      "summary": "Sony stellt die Disc-Produktion offiziell ab 2028 für die PS5 ein. Doch Spiele können weiterhin 2028 auf Disc erscheinen. Der Beitrag Ihr könnt auch 2..."
-    },
-    {
-      "title": "Saudi-Arabiens PIF steht Berichten zufolge kurz vor dem Abschluss vor der Zusammenführung von EA und Savvy",
-      "link": "https://www.eurogamer.de/ea-savvy-games-group-pif-fusion",
-      "pubDate": "09.12.2026 um 14:02 Uhr",
-      "timestamp": 1796824930.0,
-      "source": "Eurogamer.de News",
-      "summary": "Der saudi-arabische Staatsfonds Public Investment Fund (PIF) will seine Tochtergesellschaft Savvy Games Group und EA unter einem Dach vereinen. Eine o..."
-    },
-    {
-      "title": "100.000 Spieler trinken auf Steam mit einer Dämonin um die Wette, dabei fürchteten die Entwickler um ihr Spiel",
-      "link": "https://mein-mmo.de/pukey-goddess-shot-trick-auf-steam-100-000-spieler-beim-release/",
-      "pubDate": "09.12.2026 um 14:00 Uhr",
-      "timestamp": 1796824800.0,
-      "source": "Mein-MMO",
-      "summary": "Aus Angst vor KI verzichtet ein Entwickler auf die Demo auf Steam. Zum Release wollen über 100.000 Spieler mit seinem süßen Dämon trinken. Der Beitrag..."
-    },
-    {
-      "title": "Vor 13 Jahren machte ein Diablo-Veteran ein Action-MMO zu Marvel, das man legal wohl nie wieder spielen wird",
-      "link": "https://mein-mmo.de/leben-und-tod-von-marvel-heroes/",
-      "pubDate": "09.12.2026 um 13:58 Uhr",
-      "timestamp": 1796824727.0,
-      "source": "Mein-MMO",
-      "summary": "Einst versuchte sich ein Diablo-Veteran an einem Marvel-Action-MMO. Trotz eines Comebacks war nach 4 Jahren Schluss. Der Beitrag Vor 13 Jahren machte ..."
-    },
-    {
-      "title": "Palworld will ein legendäres Pal im nächsten großen Update mit einem epischen Skin ehren",
-      "link": "https://mein-mmo.de/palworld-dynamoff-meme-skin-enthuellt/",
-      "pubDate": "09.12.2026 um 13:57 Uhr",
-      "timestamp": 1796824659.0,
-      "source": "Mein-MMO",
-      "summary": "Ein Palworld-Spieler floh auf einem schwerfälligen Dynamoff vor einer Monsterwelle. Jetzt ehrt Palworld den Meme mit einem eigenen Skin.  Der Beitrag ..."
-    },
-    {
-      "title": "Urteil des OLG Karlsruhe: Foto-Upload in ein KI-Tool kann bereits rechts­widrig sein",
-      "link": "https://www.computerbase.de/news/wirtschaft/urteil-des-olg-karlsruhe-foto-upload-in-ein-ki-tool-kann-bereits-rechtswidrig-sein.100740/",
-      "pubDate": "09.12.2026 um 14:52 Uhr",
-      "timestamp": 1796824320.0,
-      "source": "ComputerBase",
-      "summary": "Wer ein Personenfoto zur Bearbeitung an einen externen KI-Dienst übermittelt, braucht dafür eine Rechtsgrundlage. Im Streit um eine Wahlkampfcollage d..."
-    },
-    {
-      "title": "GTA 6: Gegen ärztlichen Rat – So entkommt ihr aus dem Krankenhaus",
-      "link": "https://www.playcentral.de/gta-6-discharge-time-krankenhaus-komplettloesung/",
-      "pubDate": "09.12.2026 um 13:38 Uhr",
-      "timestamp": 1796823532.0,
-      "source": "PlayCentral",
-      "summary": "Discharge Time in GTA 6: Zimmer 203 finden, Jason verteidigen und die Flucht im Krankenwagen überstehen."
-    },
-    {
-      "title": "GTA 6 beeindruckt selbst den Lead Designer von Kingdom Come Deliverance 2, doch ein kleines Detail erleichtert Rockstar die Arbeit",
-      "link": "https://www.playcentral.de/gta-6-kingdom-come-2-entwickler-open-world/",
-      "pubDate": "09.12.2026 um 13:14 Uhr",
-      "timestamp": 1796822080.0,
-      "source": "PlayCentral",
-      "summary": "Mit der lebendigen Spielwelt von GTA 6 hat Rockstar Games offenbar nicht nur Millionen von Spielern, sondern auch andere Entwickler beeindruckt. Proko..."
+      "summary": "Batman tötet nicht, lautet eine alte Regel des Helden. In einer neuen Geschichte streift er sich jedoch das Kostüm eines Attentäters über. Der Beitrag..."
     }
   ],
   "int": [
     {
-      "title": "EA adds AI disclosure back to Marvel's Iron Man on Steam, doesn't explain takedown or how it's used",
-      "link": "https://www.gamesradar.com/games/action/ea-adds-ai-disclosure-back-to-marvels-iron-man-on-steam-doesnt-explain-takedown-or-how-the-tech-is-being-used/",
-      "pubDate": "09.12.2026 um 15:58 Uhr",
-      "timestamp": 1796831915.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "The publisher simply dubs it a \"standard AI disclosure\""
-    },
-    {
-      "title": "Coyote vs. Acme Officially Sets New Streaming Home on Paramount Plus",
-      "link": "https://www.polygon.com/coyote-vs-acme-streaming-release-date-paramount-plus/",
-      "pubDate": "09.12.2026 um 15:58 Uhr",
-      "timestamp": 1796831896.0,
-      "source": "Polygon.com",
-      "summary": "Coyote vs. ACME heads to streaming next week after a successful theatrical run. It's one of the year's highest-rated movies."
-    },
-    {
-      "title": "Chatfield Storage & Logistics safe code location in GTA 6",
-      "link": "https://www.polygon.com/gta-6-chatfield-storage-logistics-safe-code-location-grand-theft-auto/",
-      "pubDate": "09.12.2026 um 15:51 Uhr",
-      "timestamp": 1796831463.0,
-      "source": "Polygon.com",
-      "summary": "This is a guide explaining where to find the code for the safe at Chatfield Storage & Logistics in GTA 6, along with the key valuables you can find."
-    },
-    {
-      "title": "I've found the 18 best Xbox gifts on the shelves this holiday season, from top tech to special edition launches",
-      "link": "https://www.gamesradar.com/hardware/the-best-xbox-gifts-available-now/",
-      "pubDate": "09.12.2026 um 15:50 Uhr",
-      "timestamp": 1796831459.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "We've spent the year hands-on with top tech to make sure you find the best Xbox gifts in 2026."
-    },
-    {
-      "title": "Spirited Away’s No Face Is Having The Time Of His Life Shredding Down Some Freshly Powdered Slopes",
-      "link": "https://kotaku.com/spirited-aways-no-face-is-having-the-time-of-his-life-shredding-down-some-freshly-powdered-slopes-2001006641",
-      "pubDate": "09.12.2026 um 15:32 Uhr",
-      "timestamp": 1796830324.0,
-      "source": "Kotaku",
-      "summary": "Dashing through the snow"
-    },
-    {
-      "title": "Should you kill or spare Kyle in GTA 6?",
-      "link": "https://www.polygon.com/gta-6-kill-or-spare-kyle-mckittrick-hulk/",
-      "pubDate": "09.12.2026 um 15:21 Uhr",
-      "timestamp": 1796829713.0,
-      "source": "Polygon.com",
-      "summary": "Here's what happens to Kyle McKittrick if you spare his life in GTA 6"
-    },
-    {
-      "title": "The 27 best Nintendo Switch 2 gifts up for grabs this holiday season",
-      "link": "https://www.gamesradar.com/hardware/the-best-nintendo-switch-2-gifts-available-now/",
-      "pubDate": "09.12.2026 um 15:15 Uhr",
-      "timestamp": 1796829314.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "With another year of gadgets under our belts, we're rounding up the best Nintendo Switch 2 gifts available in 2026."
-    },
-    {
-      "title": "'It's almost more art than science at this point': After 10 years Overwatch is still bringing us new hero abilities thanks to Team 4's huge backlog of ideas",
-      "link": "https://www.pcgamer.com/games/fps/its-almost-more-art-than-science-at-this-point-after-10-years-overwatch-is-still-bringing-us-new-hero-abilities-thanks-to-team-4s-huge-backlog-of-ideas/",
-      "pubDate": "09.12.2026 um 15:08 Uhr",
-      "timestamp": 1796828921.0,
+      "title": "Looks like Injustice 3 has leaked right before The Game Awards",
+      "link": "https://www.pcgamer.com/games/fighting/looks-like-injustice-3-has-leaked-right-before-the-game-awards/",
+      "pubDate": "10.12.2026 um 05:00 Uhr",
+      "timestamp": 1796878846.0,
       "source": "PCGamer latest",
-      "summary": "\"Kenny, let us do a flamethrower.\""
+      "summary": "The new Batsuit looks quite decent."
     },
     {
-      "title": "Full GTA 6 Cellerica questline guide and all choices explained",
-      "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cellerica-andy/",
-      "pubDate": "09.12.2026 um 15:01 Uhr",
-      "timestamp": 1796828507.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "Here's how you complete all Andy and Cellerica-related missions in GTA 6"
-    },
-    {
-      "title": "World Of Warcraft: Forever – One Month Later",
-      "link": "https://kotaku.com/world-of-warcraft-forever-one-month-later-2001006272",
-      "pubDate": "09.12.2026 um 15:00 Uhr",
-      "timestamp": 1796828455.0,
-      "source": "Kotaku",
-      "summary": "Ahead of the first big raid launch, we take a look back at the first month of Blizzard's exciting WoW remix"
-    },
-    {
-      "title": "Magic's Biggest Pauper Event Keeps Breaking Records",
-      "link": "https://www.polygon.com/magic-mtg-pauper-paupergeddon-eternal-edition-weekend-decks-results/",
-      "pubDate": "09.12.2026 um 15:00 Uhr",
-      "timestamp": 1796828418.0,
+      "title": "Batman: The Dark Knight Returns, Sin City, and 5 Other Essential Frank Miller Comics",
+      "link": "https://www.polygon.com/frank-miller-best-comics/",
+      "pubDate": "10.12.2026 um 05:00 Uhr",
+      "timestamp": 1796878817.0,
       "source": "Polygon.com",
-      "summary": "The latest Paupergeddon tournament drew over 1,200 players, surpassing a concurrent Vintage championship and showcasing Pauper's growth in Magic."
+      "summary": "Ninjas, Amazons, samurai and a guy named Marv"
     },
     {
-      "title": "Joe Russo says Doomsday reopens the end of Endgame as \"we feel like we have a certain amount of ownership over it\"",
-      "link": "https://www.gamesradar.com/entertainment/marvel-movies/joe-russo-says-avengers-doomsday-reopens-the-end-of-endgame-because-we-feel-like-we-have-a-certain-amount-of-ownership-over-it/",
-      "pubDate": "09.12.2026 um 15:00 Uhr",
-      "timestamp": 1796828400.0,
+      "title": "When does Silksong: Sea of Sorrow release?",
+      "link": "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-release-date-launch-time/",
+      "pubDate": "10.12.2026 um 03:00 Uhr",
+      "timestamp": 1796871600.0,
+      "source": "PCGamer latest",
+      "summary": "We've got a pretty good idea."
+    },
+    {
+      "title": "The Game Awards premieres live on Thursday, here's exactly when and where to watch and what to expect",
+      "link": "https://www.pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026/",
+      "pubDate": "10.12.2026 um 02:00 Uhr",
+      "timestamp": 1796868000.0,
+      "source": "PCGamer latest",
+      "summary": "Trailers, more trailers, and some trophies too."
+    },
+    {
+      "title": "Palworld communications lead reacts to Pocketpair not receiving any award nominations in 2026",
+      "link": "https://www.gamesradar.com/games/survival/palworld-communications-lead-reacts-to-pocketpair-not-receiving-any-award-nominations-in-2026-id-have-loved-to-see-the-team-recognised/",
+      "pubDate": "10.12.2026 um 01:10 Uhr",
+      "timestamp": 1796865055.0,
       "source": "Latest from GamesRadar+",
-      "summary": "Exclusive: Returning to the ending of Endgame was the \"fun\" and \"risk\" of Avengers: Doomsday, according to Joe Russo"
+      "summary": "Bucky is taking the Game Awards snub in stride"
     },
     {
-      "title": "Injustice 3 Leak Points to Big Fighting Game Reveal at The Game Awards",
-      "link": "https://www.polygon.com/injustice-3-leaks-netherrealm-studios-dc-the-game-awards-2026/",
-      "pubDate": "09.12.2026 um 14:59 Uhr",
-      "timestamp": 1796828396.0,
+      "title": "10 Most Iconic Green Cards in Magic: The Gathering History",
+      "link": "https://www.polygon.com/mtg-best-green-cards-magic-the-gathering/",
+      "pubDate": "10.12.2026 um 01:00 Uhr",
+      "timestamp": 1796864417.0,
       "source": "Polygon.com",
-      "summary": "NetherRealm's next fighting game, DC superhero brawler Injustice 3, has leaked ahead of a The Game Awards 2026 reveal."
+      "summary": "From sneaky combat tricks to board-shattering beasts, these 10 quintessential green cards show off Magic at its wildest."
     },
     {
-      "title": "Game Awards 2026 predictions: GTA 6 on PC, Divinity, and a new Warlock trailer make my top 10 shortlist",
-      "link": "https://www.gamesradar.com/games/events-conferences/game-awards-2026-predictions/",
-      "pubDate": "09.12.2026 um 14:59 Uhr",
-      "timestamp": 1796828381.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "From Resident Evil Veronica to GTA 6, I'm making 10 predictions for The Game Awards 2026 to help you know what to look out for"
+      "title": "How to pull off the perfect Cartel Heist in GTA 6",
+      "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/",
+      "pubDate": "10.12.2026 um 00:41 Uhr",
+      "timestamp": 1796863280.0,
+      "source": "PCGamer latest",
+      "summary": "Steal more cash, keep the crew alive, and avoid long escape sequences."
     },
     {
-      "title": "Should you buy Eddie's NFT in GTA 6?",
-      "link": "https://www.polygon.com/gta-6-nft-eddie-acosta-say-yes-to-yield-should-you-buy-grand-theft-auto/",
-      "pubDate": "09.12.2026 um 14:22 Uhr",
-      "timestamp": 1796826178.0,
+      "title": "Anthony Mackie and Simu Liu Reveal One of Their Marvel Castmates Wore a 'Fake Butt' in Avengers: Doomsday",
+      "link": "https://www.ign.com/articles/anthony-mackie-and-simu-liu-reveal-one-of-their-marvel-castmates-wore-a-fake-butt-in-avengers-doomsday",
+      "pubDate": "10.12.2026 um 00:34 Uhr",
+      "timestamp": 1796862887.0,
+      "source": "IGN All",
+      "summary": "Anthony Mackie and Simu Liu exposed one of their castmates for wearing a prosthetic bum, crediting the built-in muscles of their superhero suit for ma..."
+    },
+    {
+      "title": "The moment Mandy went viral... - GTA 6",
+      "link": "https://www.polygon.com/video/the-moment-mandy-went-viral-gta-6/",
+      "pubDate": "10.12.2026 um 00:22 Uhr",
+      "timestamp": 1796862175.0,
       "source": "Polygon.com",
-      "summary": "This is a guide explaining whether you should spend $20,000 on Eddie Acosta's NFT or refuse during the \"Say Yes To Yield\" mission in GTA 6."
+      "summary": "What's the magic behind Mandy? Just ask her voice actress, Lexi Shoaibi!"
     },
     {
-      "title": "Riders Republic for Xbox Is $2.99 Today Only",
-      "link": "https://www.ign.com/articles/riders-republic-for-xbox-is-299-today-only",
-      "pubDate": "09.12.2026 um 14:18 Uhr",
-      "timestamp": 1796825911.0,
+      "title": "Save 20% Off the LEGO One Piece The Baratie Floating Restaurant",
+      "link": "https://www.ign.com/articles/lego-one-piece-baratie-floating-restaurant-deal-december-2026",
+      "pubDate": "10.12.2026 um 00:15 Uhr",
+      "timestamp": 1796861700.0,
       "source": "IGN All",
       "summary": ""
     },
     {
-      "title": "Sonic the Hedgehog 4 Gets First Official Trailer With a Surprise Time-Travel Twist",
-      "link": "https://www.polygon.com/sonic-the-hedgehog-4-trailer-metal-sonic-sonic-cd/",
-      "pubDate": "09.12.2026 um 14:17 Uhr",
-      "timestamp": 1796825861.0,
-      "source": "Polygon.com",
-      "summary": "Paramount Pictures just released the first official trailer for Sonic the Hedgehog 4, introducing Amy Rose, Metal Sonic, and lots of time travel."
+      "title": "One Of The Best Cowboy Games Ever Made Is Free On Steam Right Now, Go Get It",
+      "link": "https://kotaku.com/one-of-the-best-cowboy-games-ever-made-is-free-on-steam-right-now-go-get-it-2001006787",
+      "pubDate": "09.12.2026 um 23:34 Uhr",
+      "timestamp": 1796859266.0,
+      "source": "Kotaku",
+      "summary": "Seriously, if you haven't played Call of Juarez: Gunslinger, you should play it ASAP"
     },
     {
-      "title": "First Trailer For Sonic The Hedgehog 4 Revealed",
-      "link": "https://www.ign.com/articles/first-trailer-for-sonic-the-hedgehog-4-revealed",
-      "pubDate": "09.12.2026 um 14:06 Uhr",
-      "timestamp": 1796825201.0,
+      "title": "The Elder Scrolls 3: Morrowind Joins Several Other Original Xbox Games in Getting Achievements",
+      "link": "https://www.ign.com/articles/the-elder-scrolls-3-morrowind-joins-several-other-original-xbox-games-in-getting-achievements",
+      "pubDate": "09.12.2026 um 23:25 Uhr",
+      "timestamp": 1796858706.0,
       "source": "IGN All",
-      "summary": "The first trailer for Sonic the Hedgehog 4 just dropped, revaling the main cast of characters and a time travel plot."
+      "summary": "The Elder Scrolls 3: Morrowind has joined a handful of other original Xbox games in getting achievements."
+    },
+    {
+      "title": "Inscryption Creator Reveals Spiritual Sequel Steam Release in April 2027",
+      "link": "https://www.polygon.com/inscryption-sequel-pony-island-2-release-date-2027/",
+      "pubDate": "09.12.2026 um 23:20 Uhr",
+      "timestamp": 1796858441.0,
+      "source": "Polygon.com",
+      "summary": "Inscryption creator Daniel Mullins reveals new details on spiritual sequel Pony Island 2: Panda Circus at Day of the Devs."
+    },
+    {
+      "title": "Travis Scott Spotted Filming Music Video With GTA 6 Lucia Actress Manni L. Perez in Miami",
+      "link": "https://www.ign.com/articles/travis-scott-spotted-filming-music-video-with-gta-6-lucia-actress-manni-l-perez-in-miami",
+      "pubDate": "09.12.2026 um 23:19 Uhr",
+      "timestamp": 1796858378.0,
+      "source": "IGN All",
+      "summary": "Travis Scott is filming a music video in Miami, and Manni L. Perez — the voice of Lucia Caminos from GTA 6 — is starring in it."
+    },
+    {
+      "title": "The Witcher 4 and Cyberpunk 2 are made \"by people\" for \"everything the player sees and experiences\"",
+      "link": "https://www.gamesradar.com/games/rpg/cd-projekt-red-embraces-ai-for-efficiency-but-the-witcher-4-and-cyberpunk-2-are-made-by-people-for-everything-the-player-sees-and-experiences/",
+      "pubDate": "09.12.2026 um 22:34 Uhr",
+      "timestamp": 1796855682.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "\"The ⁠storyline, graphics, animations and music\" will all be human-made"
+    },
+    {
+      "title": "GTA 6 Has Taken Over This Retirement Home",
+      "link": "https://kotaku.com/gta-6-has-taken-over-this-french-retirement-home-2001006754",
+      "pubDate": "09.12.2026 um 22:30 Uhr",
+      "timestamp": 1796855445.0,
+      "source": "Kotaku",
+      "summary": "The 'G' stands for 'grandma'"
+    },
+    {
+      "title": "Butcher & Blackbird Movie Casts Gotham's David Mazouz as the Phantom Flayer",
+      "link": "https://www.ign.com/articles/butcher-blackbird-movie-casts-gothams-david-mazouz-as-the-phantom-flayer",
+      "pubDate": "09.12.2026 um 22:04 Uhr",
+      "timestamp": 1796853893.0,
+      "source": "IGN All",
+      "summary": "Gotham's David Mazouz, Kieron Moore and Michael Bradway join the Butcher & Blackbird movie at Prime Video. Here's who they play and what we know."
+    },
+    {
+      "title": "Every Easter Egg We Found in the Sonic 4 Movie Trailer",
+      "link": "https://www.ign.com/articles/every-easter-egg-we-found-in-the-sonic-4-movie-trailer",
+      "pubDate": "09.12.2026 um 22:01 Uhr",
+      "timestamp": 1796853679.0,
+      "source": "IGN All",
+      "summary": "The first trailer for Sonic 4 has been revealed, and fans are understandably losing their minds over the oodles of Easter eggs they’ve spotted in it."
     }
   ],
   "sim": [
     {
-      "title": "Grand Theft Auto VI: Where to find the Ferrari SF90 Stradale clone",
+      "title": "iRacing Weekly Tune-in | eSports & Community Events | December 12th to December 16th, 2026",
+      "link": "https://www.iracing.com/iracing-weekly-tune-in-esports-community-events-december-12th-to-december-16th-2026/",
+      "pubDate": "09.12.2026 um 22:00 Uhr",
+      "timestamp": 1796853650.0,
+      "source": "iRacing.com",
+      "summary": "Welcome to the iRacing Weekly Tune-in, your guide to what is available to watch this week on the official iRacing broadcast channels, as well as some ..."
+    },
+    {
+      "title": "Gran Turismo 30th Anniversary DualSense Hands-On: Better in Person",
+      "link": "https://www.gtplanet.net/gran-turismo-30th-anniversary-dualsense-hands-on-better-in-person-20261209/",
+      "pubDate": "09.12.2026 um 21:58 Uhr",
+      "timestamp": 1796853490.0,
+      "source": "GTPlanet",
+      "summary": "Sony sent us the Gran Turismo 30th anniversary DualSense ahead of its December 10 launch..."
+    },
+    {
+      "title": "Gran Turismo 7 Spec IV Part 2: Everything you need to know",
+      "link": "https://traxion.gg/gran-turismo-7-spec-iv-part-2-everything-you-need-to-know/",
+      "pubDate": "09.12.2026 um 16:35 Uhr",
+      "timestamp": 1796834102.0,
+      "source": "Traxion.GG",
+      "summary": "A significant update for a significant racing game, Gran Turismo 7’s Spec IV Part 2 is here, and these are the key highlights. The post Gran Turismo 7..."
+    },
+    {
+      "title": "Grand Theft Auto 6: Where to find the Ferrari SF90 Stradale clone",
       "link": "https://traxion.gg/grand-theft-auto-vi-where-to-find-the-ferrari-sf90-stradale-clone/",
       "pubDate": "09.12.2026 um 15:22 Uhr",
       "timestamp": 1796829759.0,
@@ -309,7 +333,7 @@
       "summary": "iRacing’s 2027 Season 1 build is here, bringing the long-awaited single-player career mode alongside the Lamborghini Temerario GT3, Paul Ricard and Wi..."
     },
     {
-      "title": "Gran Turismo 7 Spec IV Part 2 Lands Tomorrow: Autumn Ring Reverse Confirmed, Shuffle/Family Modes",
+      "title": "Gran Turismo 7 Spec IV Part 2: Autumn Ring Reverse Confirmed, Shuffle/Family Modes",
       "link": "https://www.gtplanet.net/gran-turismo-7-spec-iv-part-2-lands-tomorrow-autumn-ring-reverse-confirmed-shuffle-family-modes-20261209/",
       "pubDate": "09.12.2026 um 14:30 Uhr",
       "timestamp": 1796826632.0,
@@ -355,14 +379,6 @@
       "timestamp": 1796817147.0,
       "source": "Traxion.GG",
       "summary": "The sim racing world has gone mad this week. First, there&#8217;s the arrival of Le Mans Ultimate&#8217;s V1.5 update, with US tracks and a surprise C..."
-    },
-    {
-      "title": "WATCH: Assetto Corsa EVO’s free roam is better with friends",
-      "link": "https://traxion.gg/watch-assetto-corsa-evos-free-roam-is-better-with-friends/",
-      "pubDate": "09.12.2026 um 10:13 Uhr",
-      "timestamp": 1796811203.0,
-      "source": "Traxion.GG",
-      "summary": "The Traxion team has put Assetto Corsa EVO's free roam to the test through a series of online challenges... The post WATCH: Assetto Corsa EVO&#8217;s ..."
     },
     {
       "title": "Kazunori Yamauchi Explains How Gran Turismo Got Its Name",
@@ -419,22 +435,6 @@
       "timestamp": 1796748839.0,
       "source": "iRacing.com",
       "summary": "iRacing’s 2027 Season 1 build will significantly expand the sim’s AI Racing and single-player offering across multiple types of racing. In total, thre..."
-    },
-    {
-      "title": "Aiden Forster holds off Aiden Stull at Eldora for second win in-a-row | 2026 World of Outlaws Pro Series Sprint Car Championship",
-      "link": "https://www.iracing.com/aiden-forster-holds-off-aiden-stull-at-eldora-for-second-win-in-a-row-2026-world-of-outlaws-pro-series-sprint-car-championship/",
-      "pubDate": "08.12.2026 um 16:30 Uhr",
-      "timestamp": 1796747409.0,
-      "source": "iRacing.com",
-      "summary": "Eldora Speedway was transformed into a World of Aidens showdown as the World of Outlaws iRacing Pro Series Sprint Car Championship honed in on its cha..."
-    },
-    {
-      "title": "This Week in iRacing | December 8th to December 14th, 2026",
-      "link": "https://www.iracing.com/this-week-in-iracing-december-8th-to-december-14th-2026/",
-      "pubDate": "07.12.2026 um 22:00 Uhr",
-      "timestamp": 1796680818.0,
-      "source": "iRacing.com",
-      "summary": "Welcome back to This Week in iRacing, your guide to the daily, even hourly racing that members can get into, based on where their license level is at...."
     }
   ]
 }
