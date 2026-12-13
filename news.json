@@ -1,151 +1,223 @@
 {
   "de": [
     {
-      "title": "Armored Core Prisoner's Vigil: From Software ist mit mech-tig viel Action zurück",
-      "link": "https://www.computerbase.de/news/gaming/mech-tig-viel-action-armored-core-prisoners-vigil-laesst-robos-kaempfen.100256/",
-      "pubDate": "12.12.2026 um 21:33 Uhr",
-      "timestamp": 1797107580.0,
-      "source": "ComputerBase",
-      "summary": "From Software ist zurück. Nicht mit einem Souls-Spiel, sondern dieser anderen Serie, die das Studio betreut: Das Mecha-Spiel Armored Core. Prisoner's ..."
-    },
-    {
-      "title": "EVE Online und Vanguard gehackt: Datendiebstahl legt Identi­tät von Spielern offen",
-      "link": "https://www.computerbase.de/news/gaming/eve-online-und-vanguard-gehackt-datendiebstahl-legt-identitaet-von-spielern-offen.100790/",
-      "pubDate": "12.12.2026 um 20:55 Uhr",
-      "timestamp": 1797105300.0,
-      "source": "ComputerBase",
-      "summary": "Über den Anmeldedienst von EVE Online und EVE Vanguard hat ein Angreifer für die meisten Spielerkonten E-Mail-Adressen, Benutzernamen und Charakternam..."
-    },
-    {
-      "title": "Monster Hunter ist erst dann richtig gut, wenn ihr aufhört, zu kämpfen",
-      "link": "https://mein-mmo.de/monster-hunter-ist-erst-dann-richtig-gut-wenn-ihr-aufhoert-zu-kaempfen/",
-      "pubDate": "12.12.2026 um 19:08 Uhr",
-      "timestamp": 1797102526.0,
+      "title": "Ich kann Nekromanten nicht ausstehen, aber der Lich in Path of Exile 2 macht alles richtig",
+      "link": "https://mein-mmo.de/path-of-exile-2-lich-alles-richtig/",
+      "pubDate": "13.12.2026 um 11:59 Uhr",
+      "timestamp": 1797163164.0,
       "source": "Mein-MMO",
-      "summary": "MeinMMO-Redakteur Nikolas Hernes liebt Monster Hunter. Aber nicht die Kämpfe sind der Grund, warum kein Konkurrent an die Reihe herankommt. Der Beitra..."
+      "summary": "In Path of Exile 2 ist der Lich ein Schwarzmagier, der mit Flüchen und Chaos-Zaubern arbeitet. Viel besser als lahme Zombies! Der Beitrag Ich kann Nek..."
     },
     {
-      "title": "PSP-Emulator: PPSSPP 2.0 unterstützt Installation der Origi­nal-Firmware",
-      "link": "https://www.computerbase.de/news/apps/psp-emulator-ppsspp-2-0-unterstuetzt-installation-der-original-firmware.100789/",
-      "pubDate": "12.12.2026 um 18:42 Uhr",
-      "timestamp": 1797097320.0,
+      "title": "Path of Exile 2: Welche Klasse sollte ich spielen?",
+      "link": "https://mein-mmo.de/path-of-exile-2-welche-klasse-spielen/",
+      "pubDate": "13.12.2026 um 11:47 Uhr",
+      "timestamp": 1797162474.0,
+      "source": "Mein-MMO",
+      "summary": "MeinMMO erklärt euch, welche Klasse in Path of Exile 2 zu eurem Spielstil passt und wie sie sich spielt. Der Beitrag Path of Exile 2: Welche Klasse so..."
+    },
+    {
+      "title": "Game of the Year?!: Ihr nominiert eure eigenen Spiele des Jahres!",
+      "link": "https://www.computerbase.de/news/gaming/game-of-the-year-ihr-nominiert-eure-eigenen-spiele-des-jahres.100691/",
+      "pubDate": "13.12.2026 um 12:00 Uhr",
+      "timestamp": 1797159600.0,
       "source": "ComputerBase",
-      "summary": "PPSSPP 2.0 unterstützt erstmals die Installation der originalen Firmware der PlayStation Portable. Über die Originaloberfläche des Handhelds XrossMedi..."
+      "summary": "Die Spiele des Jahres sind gekürt! – oder? Bei den Game Awards hatten Spieler selbst wenig zu sagen. Auf ComputerBase sieht das heute anders aus: Dies..."
     },
     {
-      "title": "Cyberangriffe auf Airlines: Unbefugte Zugriffe bei Ryanair, Wizz Air, Jet2 und LOT",
-      "link": "https://www.computerbase.de/news/wirtschaft/cyberangriffe-auf-airlines-unbefugte-zugriffe-bei-ryanair-wizz-air-jet2-und-lot.100788/",
-      "pubDate": "12.12.2026 um 17:45 Uhr",
-      "timestamp": 1797093900.0,
-      "source": "ComputerBase",
-      "summary": "Nach Ryanair, Wizz Air und Jet2 meldet auch LOT Polish Airlines einen Datendiebstahl. Während Angreifer bei den drei Billigfluggesellschaften persönli..."
+      "title": "WoW Forever muss zwei neue Klassen bekommen, damit ihr glücklich seid",
+      "link": "https://mein-mmo.de/wow-forever-umfrage-auswertung-zwei-klassen/",
+      "pubDate": "13.12.2026 um 11:00 Uhr",
+      "timestamp": 1797159600.0,
+      "source": "Mein-MMO",
+      "summary": "Wenn es nach euch geht, bräuchte es in WoW Forever zwei neue Klassen. MeinMMO stellt euch die Gewinner unserer Umfrage vor.  Der Beitrag WoW Forever m..."
     },
     {
-      "title": "SMIC-Mitbegründer: Der Rückstand zu TSMC beträgt mindestens fünf bis sechs Jahre",
-      "link": "https://www.computerbase.de/news/wirtschaft/smic-mitbegruender-der-rueckstand-zu-tsmc-betraegt-mindestens-fuenf-bis-sechs-jahre.100779/",
-      "pubDate": "12.12.2026 um 15:22 Uhr",
-      "timestamp": 1797085320.0,
-      "source": "ComputerBase",
-      "summary": "In einem überraschend offenen Interview in chinesischen Medien hat sich SMICs Co-Founder über den Rückstand Chinas und Optionen geäußert. Er erklärt d..."
-    },
-    {
-      "title": "Xbox: Interne Umfrage zeigt sinkendes Vertrauen der Mitarbeiter in die Führungsriege",
-      "link": "https://www.eurogamer.de/xbox-mitarbeiter-umfrage-vertrauensverlust-fuehrung",
-      "pubDate": "12.12.2026 um 13:36 Uhr",
-      "timestamp": 1797082570.0,
+      "title": "Bad Boys 5: Drehbuchautor schreibt die Geschichte mit KI-Hilfe",
+      "link": "https://www.eurogamer.de/bad-boys-5-drehbuch-joe-carnahan-kuenstliche-intelligenz",
+      "pubDate": "13.12.2026 um 10:56 Uhr",
+      "timestamp": 1797159410.0,
       "source": "Eurogamer.de News",
-      "summary": "Laut den Ergebnissen einer internen Microsoft-Umfrage f&uuml;hlen sich die Xbox-Mitarbeiter weniger mit dem Unternehmen verbunden und haben weniger Ve..."
+      "summary": "W&auml;hrend in Hollywood erbittert &uuml;ber den Einsatz k&uuml;nstlicher Intelligenz diskutiert wird, macht Drehbuchautor und Regisseur Joe Carnahan..."
     },
     {
-      "title": "Die Generation Z ist reicher als jede Generation vor ihr, aber sie hat kaum etwas davon",
-      "link": "https://mein-mmo.de/genz-reicher-als-jede-generation-vor-ihr/",
-      "pubDate": "12.12.2026 um 13:34 Uhr",
-      "timestamp": 1797082440.0,
+      "title": "Path of Exile 2 Tier List: Die besten Klassen und ihre stärksten Builds",
+      "link": "https://mein-mmo.de/path-of-exile-2-tier-list-beste-builds-und-ascendancy/",
+      "pubDate": "13.12.2026 um 10:41 Uhr",
+      "timestamp": 1797158466.0,
       "source": "Mein-MMO",
-      "summary": "Jungen Menschen geht es heute finanziell deutlich besser als früheren Generationen. Das erklären Forscher in einem Bericht. Der Beitrag Die Generation..."
+      "summary": "MeinMMO stellt euch die stärksten Klassen und Aszendenzen in Path of Exile 2 zum Release vor samt ihrer besten Builds. Der Beitrag Path of Exile 2 Tie..."
     },
     {
-      "title": "Path of Exile 2: Loot Filter – So aktiviert und updatet ihr ihn auf PC, PS5 und Xbox",
-      "link": "https://mein-mmo.de/path-of-exile-2-lootfilter-aktivieren/",
-      "pubDate": "12.12.2026 um 13:03 Uhr",
-      "timestamp": 1797080633.0,
-      "source": "Mein-MMO",
-      "summary": "Eines der wichtigsten Tools von Path of Exile 2 sind die Loot Filter. Wir erklären euch, wie ihr sie auf PC, PS5 und Xbox aktivieren könnt. Der Beitra..."
-    },
-    {
-      "title": "The Witcher 4: Was es mit Cintra und der neuen Herrscherin Aurelia auf sich hat",
-      "link": "https://www.eurogamer.de/the-witcher-4-cintra-aurelia-lady-gaga",
-      "pubDate": "12.12.2026 um 12:58 Uhr",
-      "timestamp": 1797080320.0,
+      "title": "Until Dawn 2: Neues PS5-Gameplay überrascht mit schwarzem Humor",
+      "link": "https://www.eurogamer.de/until-dawn-2-neues-gameplay-ps5-dispatch",
+      "pubDate": "13.12.2026 um 10:21 Uhr",
+      "timestamp": 1797157310.0,
       "source": "Eurogamer.de News",
-      "summary": "Der neue Trailer, der im Rahmen der Game Awards 2026 gezeigt wurde, hat einige interessante Details f&uuml;r The Witcher 4 zutage gef&ouml;rdert. Unte..."
+      "summary": "Die neue Gameplay-Pr&auml;sentation zu Until Dawn 2 widmet sich weniger dem Horror als den zwischenmenschlichen Konflikten seiner Protagonisten. Und d..."
     },
     {
-      "title": "Eine kleine Änderung in Path of Exile 2 bewahrt euch vor einem großen Fehler",
-      "link": "https://mein-mmo.de/path-of-exile-2-liga-standard-aenderung/",
-      "pubDate": "12.12.2026 um 12:34 Uhr",
-      "timestamp": 1797078886.0,
+      "title": "Path of Exile 2: Shark Fin/Haiflosse – Was ihr damit tun müsst",
+      "link": "https://mein-mmo.de/path-of-exile-2-shark-fin-haiflosse/",
+      "pubDate": "13.12.2026 um 10:16 Uhr",
+      "timestamp": 1797156966.0,
       "source": "Mein-MMO",
-      "summary": "Statt auf den Stanard-Modus verweist Path of Exile 2 jetzt auf die Liga. Neue Spieler werden so vor einer schlechten Wahl bewahrt. Der Beitrag Eine kl..."
+      "summary": "Mit der Haiflosse („Shark Fin“) bekommt ihr in Path of Exile 2 einen permanenten Buff. So sichert ihr ihn euch. Der Beitrag Path of Exile 2: Shark Fin..."
     },
     {
-      "title": "Path of Exile 2 fixt schweren Fehler auf PS5, macht die Liga wieder spielbar",
-      "link": "https://mein-mmo.de/path-of-exile-2-hotfix-12-dezember/",
-      "pubDate": "12.12.2026 um 12:30 Uhr",
-      "timestamp": 1797078600.0,
+      "title": "The Witcher 4: Wie ihr Ciri spielt, soll auch die Geschichte beeinflussen",
+      "link": "https://www.eurogamer.de/the-witcher-4-ciri-gameplay-cyberpunk-2077",
+      "pubDate": "13.12.2026 um 10:02 Uhr",
+      "timestamp": 1797156160.0,
+      "source": "Eurogamer.de News",
+      "summary": "Welche Auswirkungen haben die F&auml;higkeiten, auf die ihr euch in einem Rollenspiel spezialisiert, abseits der K&auml;mpfe? In The Witcher 4 m&ouml;..."
+    },
+    {
+      "title": "7 mächtige Zauber in D&D, mit denen ihr jedes Schlachtfeld in Sekunden verändern könnt",
+      "link": "https://mein-mmo.de/7-maechtige-flaechenzauber-in-dungeons-dragons-liste/",
+      "pubDate": "13.12.2026 um 10:00 Uhr",
+      "timestamp": 1797156000.0,
       "source": "Mein-MMO",
-      "summary": "Die Liga-Mechanik zur Release-Liga von Path of Exile 2 lässt eure PS5 nun nicht mehr abstürzen. Die Patch Notes gibt's hier. Der Beitrag Path of Exile..."
+      "summary": "MeinMMO stellt euch 7 mächtige Zauber in Dungeons &#038; Dragons vor, wenn ihr mit mehr als einem Gegner klarkommen müsst. Der Beitrag 7 mächtige Zaub..."
     },
     {
-      "title": "Clutch: Forza Horizon wird im März herausgefordert",
-      "link": "https://www.computerbase.de/news/gaming/clutch-forza-horizon-wird-im-maerz-herausgefordert.100786/",
-      "pubDate": "12.12.2026 um 13:00 Uhr",
-      "timestamp": 1797076800.0,
+      "title": "Romance of the Three Kingdoms 15 angekündigt: Koei Tecmo zeigt ersten Trailer",
+      "link": "https://www.eurogamer.de/romance-of-the-three-kingdoms-15-angekuendigt-trailer",
+      "pubDate": "13.12.2026 um 09:44 Uhr",
+      "timestamp": 1797155070.0,
+      "source": "Eurogamer.de News",
+      "summary": "Sechs Jahre nach dem letzten regul&auml;ren Hauptteil geht eine der &auml;ltesten Strategieserien der Videospielgeschichte in die n&auml;chste Runde. ..."
+    },
+    {
+      "title": "Mass-Effect-like: Exodus lockt mit Demo und niedrigen Anforderungen",
+      "link": "https://www.computerbase.de/news/gaming/mass-effect-like-exodus-lockt-mit-demo-und-niedrigen-anforderungen.100792/",
+      "pubDate": "13.12.2026 um 10:39 Uhr",
+      "timestamp": 1797154740.0,
       "source": "ComputerBase",
-      "summary": "Open World Racing kennt eigentlich nur einen Namen: Forza Horizon. Das soll sich bald ändern. Konkurrenz für die im Grunde einzig relevante Serie im S..."
+      "summary": "Exodus kommt von ehemaligen BioWare-Entwicklern. Kein Wunder: Es sieht aus wie ein Mass-Effect-Like. Das verspricht genau das zu sein, was sich Fans d..."
     },
     {
-      "title": "Hollow Knight Silksong: Sea of Sorrow-Erweiterung treibt Steam-Zahlen stark nach oben",
-      "link": "https://www.eurogamer.de/hollow-knight-silksong-sea-of-sorrow-steam-spielerzahlen",
-      "pubDate": "12.12.2026 um 11:36 Uhr",
-      "timestamp": 1797075380.0,
+      "title": "Fortnite Winterfest 2026: Die Macher von KPop Demon Hunters liefern den Weihnachtstrailer",
+      "link": "https://www.eurogamer.de/fortnite-winterfest-2026-sony-pictures-animation-trailer",
+      "pubDate": "13.12.2026 um 09:01 Uhr",
+      "timestamp": 1797152500.0,
       "source": "Eurogamer.de News",
-      "summary": "Seit dem 11. Dezember ist der kostenlose DLC Sea of Sorrow f&uuml;r Hollow Knight: Silksong verf&uuml;gbar und mit ihm sind jede Menge Spieler wieder ..."
+      "summary": "F&uuml;r das diesj&auml;hrige Weihnachtsevent in Fortnite hat sich Epic Games prominente Unterst&uuml;tzung aus Hollywood gesichert. Sony Pictures Ani..."
     },
     {
-      "title": "Path of Exile 2: Knight’s Sword/Ritterschwert – Was ihr damit tun müsst",
-      "link": "https://mein-mmo.de/path-of-exile-2-knights-sword-ritterschwert/",
-      "pubDate": "12.12.2026 um 11:34 Uhr",
-      "timestamp": 1797075269.0,
+      "title": "DroidDeck: Snapdragon-NPU übernimmt Frame Generation und Upscaling auf Android",
+      "link": "https://www.computerbase.de/news/apps/droiddeck-snapdragon-npu-uebernimmt-frame-generation-und-upscaling-auf-android.100787/",
+      "pubDate": "13.12.2026 um 10:00 Uhr",
+      "timestamp": 1797152400.0,
+      "source": "ComputerBase",
+      "summary": "Während die NPU in Desktop-PCs für Spieler bislang kaum genutzt wird, haben die Entwickler von DroidDeck gleich zwei Aufgaben für den KI-Beschleuniger..."
+    },
+    {
+      "title": "Ich spiele seit über 11 Jahren Final Fantasy XIV und würde jedem Einsteiger die gleichen 3 Klassen empfehlen",
+      "link": "https://mein-mmo.de/final-fantasy-14-beste-einsteiger-klassen/",
+      "pubDate": "13.12.2026 um 09:00 Uhr",
+      "timestamp": 1797152400.0,
       "source": "Mein-MMO",
-      "summary": "Das Ritterschwert („Knight's Sword“) liefert euch eine wertvolle Belohnung in Path of Exile 2, wenn ihr es zum richtigen Grab tragt. Der Beitrag Path ..."
+      "summary": "Jeder fängt mal neu an und Final Fantasy XIV bietet eine riesige Klassen-Auswahl. MeinMMO-Redakteur Alex hat klare Empfehlungen, welche ihr wählen sol..."
     },
     {
-      "title": "5 Animes ohne Happy End, in denen der Held im Finale stirbt",
-      "link": "https://mein-mmo.de/5-anime-held-ende-tot/",
-      "pubDate": "12.12.2026 um 11:00 Uhr",
-      "timestamp": 1797073200.0,
-      "source": "Mein-MMO",
-      "summary": "MeinMMO listet euch 5 Anime auf, in denen der Held das große Finale nicht überlebt. Welche davon kennt ihr? Der Beitrag 5 Animes ohne Happy End, in de..."
-    },
-    {
-      "title": "GTA 6 soll laut neuem Bericht 60 Millionen Einheiten in drei Wochen verkauft haben",
-      "link": "https://www.eurogamer.de/gta-6-60-millionen-verkaeufe-alinea-analytics",
-      "pubDate": "12.12.2026 um 10:39 Uhr",
-      "timestamp": 1797071980.0,
+      "title": "Star Wars: KOTOR Remake bleibt der Original-Story treu, bringt aber neue Entscheidungen",
+      "link": "https://www.eurogamer.de/star-wars-kotor-remake-story-neue-entscheidungen",
+      "pubDate": "13.12.2026 um 08:43 Uhr",
+      "timestamp": 1797151410.0,
       "source": "Eurogamer.de News",
-      "summary": "Vergleichbare Berichte waren ja zu erwarten, wenn wir &uuml;ber GTA 6 reden, aber es ist doch immer wieder spannend, dies dann auch tats&auml;chlich z..."
+      "summary": "Mehr als f&uuml;nf Jahre nach der urspr&uuml;nglichen Ank&uuml;ndigung hat sich Star Wars: Knights of the Old Republic Remake bei den Game Awards 2026..."
     },
     {
-      "title": "WoW Forever: Blizzard schwächt neue Raids nach heftiger Kritik deutlich ab",
-      "link": "https://www.eurogamer.de/wow-forever-blizzard-raid-nerf",
-      "pubDate": "12.12.2026 um 09:45 Uhr",
-      "timestamp": 1797068700.0,
+      "title": "Final Fantasy 7 Remake: Director bedauert, dass Midgar nicht mehr Freiheiten bot",
+      "link": "https://www.eurogamer.de/final-fantasy-7-remake-director-midgar-freiheit",
+      "pubDate": "13.12.2026 um 08:20 Uhr",
+      "timestamp": 1797150050.0,
       "source": "Eurogamer.de News",
-      "summary": "Erst gestern haben wir euch dar&uuml;ber berichtet, dass zahlreiche Spieler die Schwierigkeit der neuen Raids in World of Warcraft: Forever kritisiert..."
+      "summary": "Mit Final Fantasy 7 Revelation geht im kommenden April eines der ambitioniertesten Remake-Projekte der Videospielgeschichte zu Ende. Doch auch nach me..."
+    },
+    {
+      "title": "The Witcher 4: Die Bücher von Andrzej Sapkowski bleiben für CD Projekt Red Gesetz",
+      "link": "https://www.eurogamer.de/the-witcher-4-buecher-sapkowski",
+      "pubDate": "13.12.2026 um 08:12 Uhr",
+      "timestamp": 1797149540.0,
+      "source": "Eurogamer.de News",
+      "summary": "Mit The Witcher 4 r&uuml;ckt CD Projekt Red Ciri anstelle von Geralt ins Zentrum der Rollenspielreihe. Trotz des Wechsels der Hauptfigur halten die En..."
     }
   ],
   "int": [
+    {
+      "title": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
+      "link": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
+      "pubDate": "13.12.2026 um 11:29 Uhr",
+      "timestamp": 1797161390.0,
+      "source": "Eurogamer.net News",
+      "summary": "The Witcher 4 has passed 1 million wishlists in less than 24 hours following the debut of its new trailer at The Game Awards. Read more"
+    },
+    {
+      "title": "Bruce Willis’ 118-Minute Time-Travel Thriller Is One of the Best Sci-Fi Movies on Netflix",
+      "link": "https://www.polygon.com/looper-sci-fi-thriller-bruce-willis-netflix/",
+      "pubDate": "13.12.2026 um 11:00 Uhr",
+      "timestamp": 1797159617.0,
+      "source": "Polygon.com",
+      "summary": "Watch Rian Johnson’s Looper on Netflix. Joseph Gordon-Levitt plays a hit man ordered to kill his future self, played by Bruce Willis."
+    },
+    {
+      "title": "68 Years Later, Peanuts’ Most Mysterious Character Is Finally Making Her Official Debut — But There's a Catch",
+      "link": "https://www.polygon.com/charlie-brown-pencil-pal-history-peanuts-snoopy-unleashed/",
+      "pubDate": "13.12.2026 um 09:04 Uhr",
+      "timestamp": 1797152657.0,
+      "source": "Polygon.com",
+      "summary": "Meet Charlie Brown’s Peanuts pen pal Morag and find out how Snoopy Unleashed introduces a new pen pal, Mia, on Apple TV in 2027."
+    },
+    {
+      "title": "38 Years Later, Calvin and Hobbes’ Funniest Running Joke About Bedtime Still Holds Up",
+      "link": "https://www.polygon.com/calvin-hobbes-hamster-huey/",
+      "pubDate": "13.12.2026 um 09:00 Uhr",
+      "timestamp": 1797152416.0,
+      "source": "Polygon.com",
+      "summary": "Revisit six Calvin and Hobbes strips about Hamster Huey and the Gooey Kablooie, Calvin’s favorite bedtime story and his dad’s least favorite."
+    },
+    {
+      "title": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'",
+      "link": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
+      "pubDate": "13.12.2026 um 04:00 Uhr",
+      "timestamp": 1797134456.0,
+      "source": "PCGamer latest",
+      "summary": "Vote for Ulala, you cowards."
+    },
+    {
+      "title": "The Witcher 4's narrative director says, 'The books are our Bible'",
+      "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
+      "pubDate": "13.12.2026 um 01:41 Uhr",
+      "timestamp": 1797126090.0,
+      "source": "PCGamer latest",
+      "summary": "Thou shalt not."
+    },
+    {
+      "title": "5 Sci-Fi Sequels That Are 10/10 Masterpieces",
+      "link": "https://www.polygon.com/best-sci-fi-movie-sequels-perfect-masterpieces/",
+      "pubDate": "13.12.2026 um 01:00 Uhr",
+      "timestamp": 1797123617.0,
+      "source": "Polygon.com",
+      "summary": "These classic, time-tested picks never disappoint."
+    },
+    {
+      "title": "Joe Carnahan Says He Wrote a Version of Bad Boys 5 in Just 3.5 Weeks, Thanks to AI",
+      "link": "https://www.ign.com/articles/joe-carnahan-says-he-wrote-a-version-of-bad-boys-5-in-just-35-weeks-thanks-to-ai",
+      "pubDate": "12.12.2026 um 23:24 Uhr",
+      "timestamp": 1797117892.0,
+      "source": "IGN All",
+      "summary": "Bad Boys for Life writer Joe Carnahan has said he wrote a version of Bad Boys 5 in just three and a half weeks – and he used AI as a \"research assista..."
+    },
+    {
+      "title": "The Witcher 4 is taking cues from Cyberpunk 2077's character building and interactive cutscenes: 'Players can play Ciri in some quite different ways'",
+      "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
+      "pubDate": "12.12.2026 um 23:15 Uhr",
+      "timestamp": 1797117323.0,
+      "source": "PCGamer latest",
+      "summary": "New school witchering."
+    },
     {
       "title": "5 Years Later, Oscar Isaac’s Best Dune Line Is Still the Greatest Quote About Power in Sci-Fi History",
       "link": "https://www.polygon.com/dune-oscar-isaac-best-sci-fi-quote-about-power/",
@@ -217,81 +289,17 @@
       "timestamp": 1797109766.0,
       "source": "Kotaku",
       "summary": "While confidence in the brand remains strong, employee optimism with the higher ups is sinking and their sense of belonging at the company has tanked"
-    },
-    {
-      "title": "Before Queen's Domain, its devs released a free, cursed, scatological Legend of Zelda parody⁠—and there's weirdly a lot here for QD fans",
-      "link": "https://www.pcgamer.com/games/rpg/before-queens-domain-its-devs-released-a-free-cursed-scatological-legend-of-zelda-parody-and-theres-weirdly-a-lot-here-for-qd-fans/",
-      "pubDate": "12.12.2026 um 21:02 Uhr",
-      "timestamp": 1797109338.0,
-      "source": "PCGamer latest",
-      "summary": "I'm telling you, The Legend of Melda has Lore Implications."
-    },
-    {
-      "title": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development",
-      "link": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
-      "pubDate": "12.12.2026 um 20:41 Uhr",
-      "timestamp": 1797108102.0,
-      "source": "PCGamer latest",
-      "summary": "It's also considering options for a potential acquisition, as a treat."
-    },
-    {
-      "title": "Charlie Cox Knows Marvel Could Recast Daredevil But Says 'It Doesn't Worry Me'",
-      "link": "https://www.ign.com/articles/charlie-cox-knows-marvel-could-recast-daredevil-but-says-it-doesnt-worry-me",
-      "pubDate": "12.12.2026 um 19:15 Uhr",
-      "timestamp": 1797102956.0,
-      "source": "IGN All",
-      "summary": "Charlie Cox knows Marvel could recast Daredevil but said the idea of someone else playing the part \"doesn't worry me.\""
-    },
-    {
-      "title": "All hope is not lost for Wild Arms successor Armed Fantasia despite its apparent cancellation, as its devs share their intent to get it made",
-      "link": "https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made",
-      "pubDate": "12.12.2026 um 19:09 Uhr",
-      "timestamp": 1797102580.0,
-      "source": "Rock Paper Shotgun News",
-      "summary": "Back in September, publisher 505 Games announced that they had decided to cancel Armed Fantasia, a spiritual successor to PS2 classic Wild Arms from f..."
-    },
-    {
-      "title": "Mortal Kombat’s Johnny Cage Was Inspired by an ’80s Action Movie You Can Watch for Free",
-      "link": "https://www.polygon.com/bloodsport-jean-claude-van-damme-80s-action-movie-free-streaming/",
-      "pubDate": "12.12.2026 um 19:00 Uhr",
-      "timestamp": 1797102017.0,
-      "source": "Polygon.com",
-      "summary": "Bloodsport is streaming free on Pluto TV. Revisit the gloriously ridiculous '80s action movie that made Jean-Claude Van Damme a star."
-    },
-    {
-      "title": "The cast of Widow's Bay on the great \"relief\" of the Apple TV show finding an audience, and their season 2 hopes",
-      "link": "https://www.gamesradar.com/entertainment/horror-shows/widows-bay-cast-on-the-great-relief-of-the-apple-tv-sensation-finding-an-audience-and-their-season-2-hopes/",
-      "pubDate": "12.12.2026 um 19:00 Uhr",
-      "timestamp": 1797102000.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "Year in Review 2026 | The cast of Widow's Bay look back on one of 2026's best shows, and tease what's to come"
-    },
-    {
-      "title": "Cyberpunk 2077 patch 2.51 writes 18 modders into the game's credits",
-      "link": "https://www.eurogamer.net/cyberpunk-2077-credits-modders-patch-2-51",
-      "pubDate": "12.12.2026 um 18:59 Uhr",
-      "timestamp": 1797101960.0,
-      "source": "Eurogamer.net News",
-      "summary": "Eighteen members of the Cyberpunk 2077 modding community now have their names in the game's credits after CD Projekt Red recognised the people who bui..."
-    },
-    {
-      "title": "6 Upcoming Steam Games To Wishlist From Game Awards Season Reveals",
-      "link": "https://www.polygon.com/wishlister-dec-12/",
-      "pubDate": "12.12.2026 um 18:44 Uhr",
-      "timestamp": 1797101098.0,
-      "source": "Polygon.com",
-      "summary": "December marks the Game Awards, but also lots of smaller showcases too. Here are six games to Wishlist from non-TGA shows."
-    },
-    {
-      "title": "How to use the Knight Sword in Path of Exile 2",
-      "link": "https://www.pcgamer.com/games/rpg/path-of-exile-2-knight-sword-quest-item/",
-      "pubDate": "12.12.2026 um 18:23 Uhr",
-      "timestamp": 1797099780.0,
-      "source": "PCGamer latest",
-      "summary": "It yearns to be returned to its rightful master."
     }
   ],
   "sim": [
+    {
+      "title": "GTPlanet vs. Mariah Carey 2026",
+      "link": "https://www.gtplanet.net/gtplanet-vs-mariah-carey-2026-20261212/",
+      "pubDate": "12.12.2026 um 23:41 Uhr",
+      "timestamp": 1797118881.0,
+      "source": "GTPlanet",
+      "summary": "I.."
+    },
     {
       "title": "Why Gran Turismo 7 is so unique",
       "link": "https://traxion.gg/why-gran-turismo-7-is-so-unique/",
@@ -427,14 +435,6 @@
       "timestamp": 1796921024.0,
       "source": "Traxion.GG",
       "summary": "A release date for American Truck Simulator's RAM &#038; Dodge DLC, which includes the 2002 Dodge Viper, has been revealed. The post American Truck Si..."
-    },
-    {
-      "title": "iRacing Weekly Tune-in | eSports & Community Events | December 12th to December 16th, 2026",
-      "link": "https://www.iracing.com/iracing-weekly-tune-in-esports-community-events-december-12th-to-december-16th-2026/",
-      "pubDate": "09.12.2026 um 22:00 Uhr",
-      "timestamp": 1796853650.0,
-      "source": "iRacing.com",
-      "summary": "Welcome to the iRacing Weekly Tune-in, your guide to what is available to watch this week on the official iRacing broadcast channels, as well as some ..."
     }
   ]
 }
