@@ -1,6 +1,78 @@
 {
   "de": [
     {
+      "title": "GTA 6 unter Windows: Spieler will Kampagne auf Mit­telklasse-PC beendet haben",
+      "link": "https://www.computerbase.de/news/gaming/gta-6-unter-windows-spieler-will-kampagne-auf-mittelklasse-pc-beendet-haben.100799/",
+      "pubDate": "13.12.2026 um 23:37 Uhr",
+      "timestamp": 1797201420.0,
+      "source": "ComputerBase",
+      "summary": "Rockstar Games hat GTA 6 bislang nicht für den PC angekündigt, doch ein Spieler will die gesamte Kampagne bereits unter Windows abgeschlossen haben. A..."
+    },
+    {
+      "title": "Path of Exile 2: Liga-Mechanik richtig nutzen – So kommt ihr leicht an starken Loot",
+      "link": "https://mein-mmo.de/path-of-exile-2-conquerors-of-wraeclast-erklaert/",
+      "pubDate": "13.12.2026 um 22:28 Uhr",
+      "timestamp": 1797200921.0,
+      "source": "Mein-MMO",
+      "summary": "Mit unseren Tipps zur „Conquerors of Wraeclast“-Liga in Path of Exile 2 spart ihr Truppen und vermeidet mögliche Fehler. Der Beitrag Path of Exile 2: ..."
+    },
+    {
+      "title": "Bloom-Ableger: Windows 11 erhält einen Schwung neuer Wallpaper",
+      "link": "https://www.computerbase.de/news/betriebssysteme/bloom-ableger-windows-11-erhaelt-einen-schwung-neuer-wallpaper.100795/",
+      "pubDate": "13.12.2026 um 19:51 Uhr",
+      "timestamp": 1797187860.0,
+      "source": "ComputerBase",
+      "summary": "Schon bei der Ignite-Konferenz zeigte Microsoft die neuen Motive für die Windows-11-Wallpaper, nun sind die Bloom-Ableger offiziell über den Microsoft..."
+    },
+    {
+      "title": "The Witcher 4: Lady Gagas Enthüllung sorgt für riesige Wunschlistenwelle",
+      "link": "https://www.eurogamer.de/the-witcher-4-lady-gaga-wunschlisten-rekord",
+      "pubDate": "13.12.2026 um 16:00 Uhr",
+      "timestamp": 1797177600.0,
+      "source": "Eurogamer.de News",
+      "summary": "The Witcher 4 hat in weniger als 24 Stunden die Marke von einer Million Wunschlisten geknackt. Zuvor feierte der neue Trailer bei The Game Awards Prem..."
+    },
+    {
+      "title": "Starke Single-Core-Leistung: Intel Core Ultra 9 4970K BFC erstmals im Geekbench",
+      "link": "https://www.computerbase.de/news/prozessoren/starke-single-core-leistung-intel-core-ultra-9-4970k-bfc-erstmals-im-geekbench.100796/",
+      "pubDate": "13.12.2026 um 16:58 Uhr",
+      "timestamp": 1797177480.0,
+      "source": "ComputerBase",
+      "summary": "Erstmals zeigt sich der Intel Core Ultra 9 4970K BFC namentlich im Geekbench-Browser. Die kommende Desktop-CPU für den neuen Sockel LGA1954 erreicht e..."
+    },
+    {
+      "title": "Free Game Claimer: Tool sammelt Gratis-Spiele bei Steam und Epic automatisch ein",
+      "link": "https://www.computerbase.de/news/gaming/free-game-claimer-browser-erweiterung-sammelt-gratis-spiele-ein.100793/",
+      "pubDate": "13.12.2026 um 15:31 Uhr",
+      "timestamp": 1797172260.0,
+      "source": "ComputerBase",
+      "summary": "Jeden Donnerstag lockt der Epic Games Store mit neuen Gratis-Spielen, doch nicht jeder denkt daran, sie auch einzusammeln. Die quelloffene Browser-Erw..."
+    },
+    {
+      "title": "Datenleck bei EVE Online: Spielernamen und mehr wurden offengelegt",
+      "link": "https://www.eurogamer.de/eve-online-datenleck-account-daten-fenris",
+      "pubDate": "13.12.2026 um 14:26 Uhr",
+      "timestamp": 1797171980.0,
+      "source": "Eurogamer.de News",
+      "summary": "Fenris Creations, der Entwickler von Eve Online, hat ein Datenleck best&auml;tigt. Dabei flossen Account-Daten von Spielern ab &ndash; in einigen F&au..."
+    },
+    {
+      "title": "Game Awards 2026: Zombies, Star Wars und Sci-Fi in der Pipeline",
+      "link": "https://www.computerbase.de/news/gaming/game-awards-2026-zombies-star-wars-und-sci-fi-in-der-pipeline.100794/",
+      "pubDate": "13.12.2026 um 13:30 Uhr",
+      "timestamp": 1797165000.0,
+      "source": "ComputerBase",
+      "summary": "Randnotizen oder nächster Hyper? Teil der Game Awards 2026 waren fünf spannende (Wieder-)Ankündigungen mit Zombies, Star Wars, Herr der Ringe und Sci-..."
+    },
+    {
+      "title": "Anvil Native 1800 HE im Test: 548 Euro teure Tastatur lässt Gefühle kochen",
+      "link": "https://www.computerbase.de/artikel/tastaturen/anvil-native-1800-he-review.100313/",
+      "pubDate": "13.12.2026 um 13:00 Uhr",
+      "timestamp": 1797163200.0,
+      "source": "ComputerBase",
+      "summary": "399 Euro für eine Tastatur. Startpreis! Mit Extras kostet Anvils Native 1800 HE sogar 548 Euro. Abgehoben, überteuert, überflüssig, man hört den Aufsc..."
+    },
+    {
       "title": "Ich kann Nekromanten nicht ausstehen, aber der Lich in Path of Exile 2 macht alles richtig",
       "link": "https://mein-mmo.de/path-of-exile-2-lich-alles-richtig/",
       "pubDate": "13.12.2026 um 11:59 Uhr",
@@ -71,227 +143,171 @@
       "timestamp": 1797156160.0,
       "source": "Eurogamer.de News",
       "summary": "Welche Auswirkungen haben die F&auml;higkeiten, auf die ihr euch in einem Rollenspiel spezialisiert, abseits der K&auml;mpfe? In The Witcher 4 m&ouml;..."
-    },
-    {
-      "title": "7 mächtige Zauber in D&D, mit denen ihr jedes Schlachtfeld in Sekunden verändern könnt",
-      "link": "https://mein-mmo.de/7-maechtige-flaechenzauber-in-dungeons-dragons-liste/",
-      "pubDate": "13.12.2026 um 10:00 Uhr",
-      "timestamp": 1797156000.0,
-      "source": "Mein-MMO",
-      "summary": "MeinMMO stellt euch 7 mächtige Zauber in Dungeons &#038; Dragons vor, wenn ihr mit mehr als einem Gegner klarkommen müsst. Der Beitrag 7 mächtige Zaub..."
-    },
-    {
-      "title": "Romance of the Three Kingdoms 15 angekündigt: Koei Tecmo zeigt ersten Trailer",
-      "link": "https://www.eurogamer.de/romance-of-the-three-kingdoms-15-angekuendigt-trailer",
-      "pubDate": "13.12.2026 um 09:44 Uhr",
-      "timestamp": 1797155070.0,
-      "source": "Eurogamer.de News",
-      "summary": "Sechs Jahre nach dem letzten regul&auml;ren Hauptteil geht eine der &auml;ltesten Strategieserien der Videospielgeschichte in die n&auml;chste Runde. ..."
-    },
-    {
-      "title": "Mass-Effect-like: Exodus lockt mit Demo und niedrigen Anforderungen",
-      "link": "https://www.computerbase.de/news/gaming/mass-effect-like-exodus-lockt-mit-demo-und-niedrigen-anforderungen.100792/",
-      "pubDate": "13.12.2026 um 10:39 Uhr",
-      "timestamp": 1797154740.0,
-      "source": "ComputerBase",
-      "summary": "Exodus kommt von ehemaligen BioWare-Entwicklern. Kein Wunder: Es sieht aus wie ein Mass-Effect-Like. Das verspricht genau das zu sein, was sich Fans d..."
-    },
-    {
-      "title": "Fortnite Winterfest 2026: Die Macher von KPop Demon Hunters liefern den Weihnachtstrailer",
-      "link": "https://www.eurogamer.de/fortnite-winterfest-2026-sony-pictures-animation-trailer",
-      "pubDate": "13.12.2026 um 09:01 Uhr",
-      "timestamp": 1797152500.0,
-      "source": "Eurogamer.de News",
-      "summary": "F&uuml;r das diesj&auml;hrige Weihnachtsevent in Fortnite hat sich Epic Games prominente Unterst&uuml;tzung aus Hollywood gesichert. Sony Pictures Ani..."
-    },
-    {
-      "title": "DroidDeck: Snapdragon-NPU übernimmt Frame Generation und Upscaling auf Android",
-      "link": "https://www.computerbase.de/news/apps/droiddeck-snapdragon-npu-uebernimmt-frame-generation-und-upscaling-auf-android.100787/",
-      "pubDate": "13.12.2026 um 10:00 Uhr",
-      "timestamp": 1797152400.0,
-      "source": "ComputerBase",
-      "summary": "Während die NPU in Desktop-PCs für Spieler bislang kaum genutzt wird, haben die Entwickler von DroidDeck gleich zwei Aufgaben für den KI-Beschleuniger..."
-    },
-    {
-      "title": "Ich spiele seit über 11 Jahren Final Fantasy XIV und würde jedem Einsteiger die gleichen 3 Klassen empfehlen",
-      "link": "https://mein-mmo.de/final-fantasy-14-beste-einsteiger-klassen/",
-      "pubDate": "13.12.2026 um 09:00 Uhr",
-      "timestamp": 1797152400.0,
-      "source": "Mein-MMO",
-      "summary": "Jeder fängt mal neu an und Final Fantasy XIV bietet eine riesige Klassen-Auswahl. MeinMMO-Redakteur Alex hat klare Empfehlungen, welche ihr wählen sol..."
-    },
-    {
-      "title": "Star Wars: KOTOR Remake bleibt der Original-Story treu, bringt aber neue Entscheidungen",
-      "link": "https://www.eurogamer.de/star-wars-kotor-remake-story-neue-entscheidungen",
-      "pubDate": "13.12.2026 um 08:43 Uhr",
-      "timestamp": 1797151410.0,
-      "source": "Eurogamer.de News",
-      "summary": "Mehr als f&uuml;nf Jahre nach der urspr&uuml;nglichen Ank&uuml;ndigung hat sich Star Wars: Knights of the Old Republic Remake bei den Game Awards 2026..."
-    },
-    {
-      "title": "Final Fantasy 7 Remake: Director bedauert, dass Midgar nicht mehr Freiheiten bot",
-      "link": "https://www.eurogamer.de/final-fantasy-7-remake-director-midgar-freiheit",
-      "pubDate": "13.12.2026 um 08:20 Uhr",
-      "timestamp": 1797150050.0,
-      "source": "Eurogamer.de News",
-      "summary": "Mit Final Fantasy 7 Revelation geht im kommenden April eines der ambitioniertesten Remake-Projekte der Videospielgeschichte zu Ende. Doch auch nach me..."
-    },
-    {
-      "title": "The Witcher 4: Die Bücher von Andrzej Sapkowski bleiben für CD Projekt Red Gesetz",
-      "link": "https://www.eurogamer.de/the-witcher-4-buecher-sapkowski",
-      "pubDate": "13.12.2026 um 08:12 Uhr",
-      "timestamp": 1797149540.0,
-      "source": "Eurogamer.de News",
-      "summary": "Mit The Witcher 4 r&uuml;ckt CD Projekt Red Ciri anstelle von Geralt ins Zentrum der Rollenspielreihe. Trotz des Wechsels der Hauptfigur halten die En..."
     }
   ],
   "int": [
     {
-      "title": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
-      "link": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
-      "pubDate": "13.12.2026 um 11:29 Uhr",
-      "timestamp": 1797161390.0,
-      "source": "Eurogamer.net News",
-      "summary": "The Witcher 4 has passed 1 million wishlists in less than 24 hours following the debut of its new trailer at The Game Awards. Read more"
-    },
-    {
-      "title": "Bruce Willis’ 118-Minute Time-Travel Thriller Is One of the Best Sci-Fi Movies on Netflix",
-      "link": "https://www.polygon.com/looper-sci-fi-thriller-bruce-willis-netflix/",
-      "pubDate": "13.12.2026 um 11:00 Uhr",
-      "timestamp": 1797159617.0,
+      "title": "Ubisoft Is Officially Shutting Down Its New Rainbow Six Game in 2027",
+      "link": "https://www.polygon.com/ubisoft-shutting-down-rainbox-six-mobile-2027/",
+      "pubDate": "14.12.2026 um 03:23 Uhr",
+      "timestamp": 1797218596.0,
       "source": "Polygon.com",
-      "summary": "Watch Rian Johnson’s Looper on Netflix. Joseph Gordon-Levitt plays a hit man ordered to kill his future self, played by Bruce Willis."
+      "summary": "Rainbow Six Mobile is shutting down in 2027, Ubisoft announced just months after the Android and iOS R6 game officially launched."
     },
     {
-      "title": "68 Years Later, Peanuts’ Most Mysterious Character Is Finally Making Her Official Debut — But There's a Catch",
-      "link": "https://www.polygon.com/charlie-brown-pencil-pal-history-peanuts-snoopy-unleashed/",
-      "pubDate": "13.12.2026 um 09:04 Uhr",
-      "timestamp": 1797152657.0,
+      "title": "Star Wars Officially Bringing Back Ezra and Thrawn for New 2027 Release",
+      "link": "https://www.polygon.com/star-wars-ahsoka-escape-from-thrawn-2027/",
+      "pubDate": "14.12.2026 um 03:11 Uhr",
+      "timestamp": 1797217877.0,
       "source": "Polygon.com",
-      "summary": "Meet Charlie Brown’s Peanuts pen pal Morag and find out how Snoopy Unleashed introduces a new pen pal, Mia, on Apple TV in 2027."
+      "summary": "Star Wars to tell Ezra's story during Ahsoka season 1 in new comic Escape From Thrawn coming in 2027"
     },
     {
-      "title": "38 Years Later, Calvin and Hobbes’ Funniest Running Joke About Bedtime Still Holds Up",
-      "link": "https://www.polygon.com/calvin-hobbes-hamster-huey/",
-      "pubDate": "13.12.2026 um 09:00 Uhr",
-      "timestamp": 1797152416.0,
+      "title": "Cyberpunk 2077 Is Getting an Official Sci-fi Movie Adaptation",
+      "link": "https://www.polygon.com/cyberpunk-2077-movie-adaptation-paramount-cd-projekt-red/",
+      "pubDate": "14.12.2026 um 02:35 Uhr",
+      "timestamp": 1797215717.0,
       "source": "Polygon.com",
-      "summary": "Revisit six Calvin and Hobbes strips about Hamster Huey and the Gooey Kablooie, Calvin’s favorite bedtime story and his dad’s least favorite."
+      "summary": "CD Projekt Red and Paramount Pictures are making a Cyberpunk 2077 live-action movie with Transformers producer on board."
     },
     {
-      "title": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'",
-      "link": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
-      "pubDate": "13.12.2026 um 04:00 Uhr",
-      "timestamp": 1797134456.0,
+      "title": "Pokémon Horizons Officially Returns to Netflix in 2027",
+      "link": "https://www.polygon.com/pokemon-horizons-season-4-netflix-2027-release-date/",
+      "pubDate": "14.12.2026 um 02:05 Uhr",
+      "timestamp": 1797213917.0,
+      "source": "Polygon.com",
+      "summary": "The Pokémon anime Pokémon Horizons officially returns with season 4 on Netflix in February 2027 ahead of Pokémon Winds and Waves."
+    },
+    {
+      "title": "5 Sci-Fi Book Trilogies Where Every Entry Is Perfect",
+      "link": "https://www.polygon.com/sci-fi-book-perfect-trilogies/",
+      "pubDate": "14.12.2026 um 01:08 Uhr",
+      "timestamp": 1797210497.0,
+      "source": "Polygon.com",
+      "summary": "Not all sci-fi trilogies are made equal, as some are impeccable from start to finish."
+    },
+    {
+      "title": "10 X-Men Movie Scenes That Are 10/10 Masterpieces",
+      "link": "https://www.polygon.com/best-x-men-franchise-movie-scenes/",
+      "pubDate": "14.12.2026 um 01:01 Uhr",
+      "timestamp": 1797210077.0,
+      "source": "Polygon.com",
+      "summary": "From Quicksilver's incredible rescues to Magneto's brutal revenge, these X-Men movie scenes are superhero cinema at its best."
+    },
+    {
+      "title": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'",
+      "link": "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future/",
+      "pubDate": "14.12.2026 um 01:00 Uhr",
+      "timestamp": 1797210046.0,
       "source": "PCGamer latest",
-      "summary": "Vote for Ulala, you cowards."
+      "summary": "\"The technology part became the noose that's tightening,\" as Daniel Thron said."
     },
     {
-      "title": "The Witcher 4's narrative director says, 'The books are our Bible'",
-      "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
-      "pubDate": "13.12.2026 um 01:41 Uhr",
-      "timestamp": 1797126090.0,
-      "source": "PCGamer latest",
-      "summary": "Thou shalt not."
-    },
-    {
-      "title": "5 Sci-Fi Sequels That Are 10/10 Masterpieces",
-      "link": "https://www.polygon.com/best-sci-fi-movie-sequels-perfect-masterpieces/",
-      "pubDate": "13.12.2026 um 01:00 Uhr",
-      "timestamp": 1797123617.0,
-      "source": "Polygon.com",
-      "summary": "These classic, time-tested picks never disappoint."
-    },
-    {
-      "title": "Joe Carnahan Says He Wrote a Version of Bad Boys 5 in Just 3.5 Weeks, Thanks to AI",
-      "link": "https://www.ign.com/articles/joe-carnahan-says-he-wrote-a-version-of-bad-boys-5-in-just-35-weeks-thanks-to-ai",
-      "pubDate": "12.12.2026 um 23:24 Uhr",
-      "timestamp": 1797117892.0,
+      "title": "nWay, Dev Behind Power Rangers: Battle for the Grid, Is Shutting Down",
+      "link": "https://www.ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
+      "pubDate": "14.12.2026 um 00:19 Uhr",
+      "timestamp": 1797207540.0,
       "source": "IGN All",
-      "summary": "Bad Boys for Life writer Joe Carnahan has said he wrote a version of Bad Boys 5 in just three and a half weeks – and he used AI as a \"research assista..."
+      "summary": "nWay, the game developer behind 2019's Power Rangers: Battle for the Grid, has announced it is shutting down."
     },
     {
-      "title": "The Witcher 4 is taking cues from Cyberpunk 2077's character building and interactive cutscenes: 'Players can play Ciri in some quite different ways'",
-      "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
-      "pubDate": "12.12.2026 um 23:15 Uhr",
-      "timestamp": 1797117323.0,
-      "source": "PCGamer latest",
-      "summary": "New school witchering."
-    },
-    {
-      "title": "5 Years Later, Oscar Isaac’s Best Dune Line Is Still the Greatest Quote About Power in Sci-Fi History",
-      "link": "https://www.polygon.com/dune-oscar-isaac-best-sci-fi-quote-about-power/",
-      "pubDate": "12.12.2026 um 23:00 Uhr",
-      "timestamp": 1797116417.0,
-      "source": "Polygon.com",
-      "summary": "There are numerous quotes about power in sci-fi, but none capture what power means so perfectly as Oscar Isaac in 'Dune.'"
-    },
-    {
-      "title": "Probably Stolen gets its first big update, letting you live your junk life dreams, recycle, and get the need for a random midnight snack",
-      "link": "https://www.rockpapershotgun.com/probably-stolen-gets-its-first-big-update-letting-you-live-your-junk-life-dreams-recycle-and-get-the-need-for-a-random-midnight-snack",
-      "pubDate": "12.12.2026 um 22:53 Uhr",
-      "timestamp": 1797116030.0,
-      "source": "Rock Paper Shotgun News",
-      "summary": "Another week, another Probably Stolen update! This time it's a fairly juicy one, the first major one in fact, previously teased in a roadmap last mont..."
-    },
-    {
-      "title": "Doomsday Cast Caps Off Kai Cenat’s Avengers Marathon Despite The Streamer Dozing Off Halfway Through",
-      "link": "https://kotaku.com/doomsday-cast-caps-off-kai-cenats-avengers-marathon-despite-the-streamer-dozing-off-halfway-through-2001008171",
-      "pubDate": "12.12.2026 um 22:18 Uhr",
-      "timestamp": 1797113890.0,
+      "title": "Microsoft Solitaire, Formerly Free Card Game, Has Doubled Annual Subscription Price To $20",
+      "link": "https://kotaku.com/microsoft-solitaire-formerly-free-card-game-has-doubled-annual-subscription-price-to-20-2001008328",
+      "pubDate": "13.12.2026 um 23:27 Uhr",
+      "timestamp": 1797204476.0,
       "source": "Kotaku",
-      "summary": "Never let the land of nod get in the way of rubbing shoulders with Kelsey Grammer"
+      "summary": "Once upon a time you got UNO for free"
     },
     {
-      "title": "GTA 6’s Boat Chases Do Not Need to Be So Annoying",
-      "link": "https://www.polygon.com/gta-6-boat-chases/",
-      "pubDate": "12.12.2026 um 22:00 Uhr",
-      "timestamp": 1797112817.0,
-      "source": "Polygon.com",
-      "summary": "The thrilling boat chases in Rockstar's latest lose just a bit of their shine thanks to some button-mapping shenanigans"
-    },
-    {
-      "title": "Final Fantasy Tactics writer's next game Lost Order is rife with themes of class struggle because so many people \"are kind of facing these problems right now\"",
-      "link": "https://www.rockpapershotgun.com/final-fantasy-tactics-writers-next-game-lost-order-is-rife-with-themes-of-class-struggle-because-so-many-people-are-kind-of-facing-these-problems-right-now",
-      "pubDate": "12.12.2026 um 21:50 Uhr",
-      "timestamp": 1797112240.0,
-      "source": "Rock Paper Shotgun News",
-      "summary": "To be honest with you, seeing the re-reveal of Lost Order earlier this week at The Geoffies meant very little to me because I hadn't even heard of it...."
-    },
-    {
-      "title": "Star Trek Is No Longer TV's Best Space Exploration Sci-Fi Thanks to Apple's 5-Part Series",
-      "link": "https://www.polygon.com/star-trek-for-all-mankind-on-apple-tv-streaming/",
-      "pubDate": "12.12.2026 um 21:28 Uhr",
-      "timestamp": 1797110897.0,
-      "source": "Polygon.com",
-      "summary": "To quote Captain Picard: \"Things are only impossible until they're not.\""
-    },
-    {
-      "title": "James Cameron Fires Back Against Claims He Has 'Bad Blood' With Disney Following Skydance Deal",
-      "link": "https://www.ign.com/articles/james-cameron-fires-back-against-claims-he-has-bad-blood-with-disney-following-skydance-deal",
-      "pubDate": "12.12.2026 um 21:16 Uhr",
-      "timestamp": 1797110219.0,
+      "title": "Fortnite Dev Calls Ali-A Infinite Token Video 'Misleading,' Confirms It Has Been Taken Down",
+      "link": "https://www.ign.com/articles/fortnite-dev-calls-ali-a-infinite-token-video-misleading-confirms-it-has-been-taken-down",
+      "pubDate": "13.12.2026 um 23:16 Uhr",
+      "timestamp": 1797203781.0,
       "source": "IGN All",
-      "summary": "James Cameron has fired back against the claim that he has \"bad blood\" with Disney following the announcement of his new deal with Skydance."
+      "summary": "Fortnite developer Epic Games has called an Ali-A video referencing a rumored Infinite Token \"misleading\" and confirmed it has been taken down followi..."
     },
     {
-      "title": "The Best Deals Today: Lego Batman: Legacy of the Dark Knight, Onimusha: Way of the Sword, and More",
-      "link": "https://www.ign.com/articles/best-deals-for-december-12-2026",
-      "pubDate": "12.12.2026 um 21:15 Uhr",
-      "timestamp": 1797110149.0,
+      "title": "Roger Craig Smith will play Batman in Injustice 3 and reportedly in Rocksteady's next Arkham game, too",
+      "link": "https://www.pcgamer.com/games/adventure/roger-craig-smith-will-play-batman-in-injustice-3-and-reportedly-in-rocksteadys-next-arkham-game-too/",
+      "pubDate": "13.12.2026 um 22:58 Uhr",
+      "timestamp": 1797202717.0,
+      "source": "PCGamer latest",
+      "summary": "The man who was once young Batman (and Sonic, and Ezio) may just be regular Batman in games to come."
+    },
+    {
+      "title": "'Even in the studio, for many of us, it was kept as a big secret': CDPR is still a little giddy about about Lady Gaga's inclusion in The Witcher 4",
+      "link": "https://www.pcgamer.com/games/the-witcher/even-in-the-studio-for-many-of-us-it-was-kept-as-a-big-secret-cdpr-is-still-a-little-giddy-about-about-lady-gagas-inclusion-in-the-witcher-4/",
+      "pubDate": "13.12.2026 um 22:58 Uhr",
+      "timestamp": 1797202701.0,
+      "source": "PCGamer latest",
+      "summary": "I want your love and I want to play Gwent—you and me could write a critically acclaimed Polish fantasy novel series."
+    },
+    {
+      "title": "The Best Deals Today: Hyrule Warriors: Age of Imprisonment, Astro Bot, Control Resonant, and More",
+      "link": "https://www.ign.com/articles/best-deals-for-december-13-2026",
+      "pubDate": "13.12.2026 um 22:38 Uhr",
+      "timestamp": 1797201538.0,
       "source": "IGN All",
       "summary": ""
     },
     {
-      "title": "Leaked Internal Survey Suggests Xbox Staff Are Losing Confidence With Leadership",
-      "link": "https://kotaku.com/leaked-internal-survey-suggests-xbox-staff-are-losing-confidence-with-leadership-2001008168",
-      "pubDate": "12.12.2026 um 21:09 Uhr",
-      "timestamp": 1797109766.0,
+      "title": "Fortnite Officially Teams Up With Avengers: Doomsday for Exclusive Trailer",
+      "link": "https://www.polygon.com/fortnite-avengers-doomsday-trailer/",
+      "pubDate": "13.12.2026 um 22:07 Uhr",
+      "timestamp": 1797199656.0,
+      "source": "Polygon.com",
+      "summary": "Fortnite reveals exclusive sneak peek at Avengers: Doomsday ahead of new in-game crossover event with Marvel."
+    },
+    {
+      "title": "Robert Downey Jr. Reveals Avengers: Doomsday Teaser Featuring Extended Magneto Fight, Dubs Doctor Doom 'Sorcerer Supreme'",
+      "link": "https://www.ign.com/articles/robert-downey-jr-reveals-avengers-doomsday-teaser-featuring-extended-magneto-fight-dubs-doctor-doom-sorcerer-supreme",
+      "pubDate": "13.12.2026 um 21:21 Uhr",
+      "timestamp": 1797196868.0,
+      "source": "IGN All",
+      "summary": "Robert Downey Jr. has declared his Doctor Doom the new \"Sorcerer Supreme\" in a new Avengers: Doomsday teaser that highlights an extended look at Magne..."
+    },
+    {
+      "title": "EVE Online Suffers Major Data Breach, Potentially Exposing Real-World Identities Of Players",
+      "link": "https://kotaku.com/eve-online-suffers-major-data-breach-potentially-exposing-real-world-identities-of-players-2001008326",
+      "pubDate": "13.12.2026 um 21:04 Uhr",
+      "timestamp": 1797195897.0,
       "source": "Kotaku",
-      "summary": "While confidence in the brand remains strong, employee optimism with the higher ups is sinking and their sense of belonging at the company has tanked"
+      "summary": "Developers Fenris Creations say they have fixed the vulnerability, but warn players that their personal information may have been compromised, especia..."
+    },
+    {
+      "title": "28 Years Later, The X-Files’ Best Christmas Episode Is Still a Perfect Ghost Story",
+      "link": "https://www.polygon.com/x-files-how-the-ghosts-stole-christmas-special-28th-anniversary/",
+      "pubDate": "13.12.2026 um 21:00 Uhr",
+      "timestamp": 1797195617.0,
+      "source": "Polygon.com",
+      "summary": "Revisit The X-Files’ “How the Ghosts Stole Christmas,” a holiday ghost story starring Lily Tomlin and Ed Asner."
+    },
+    {
+      "title": "YouTuber Determined To Solve ’80s Puzzle Book Denied Permit To Dig Up Montreal Park: ‘I Should Be Digging A Hole Right Now’",
+      "link": "https://kotaku.com/youtuber-determined-to-solve-80s-puzzle-book-denied-permit-to-dig-up-montreal-park-i-should-be-digging-a-hole-right-now-2001008322",
+      "pubDate": "13.12.2026 um 20:16 Uhr",
+      "timestamp": 1797192961.0,
+      "source": "Kotaku",
+      "summary": "Oh you better believe we have some 1980s treasure hunt fantasy riddle book drama"
     }
   ],
   "sim": [
+    {
+      "title": "Richard Burns Rally: Latest RallySimFans mod update adds career and night modes",
+      "link": "https://traxion.gg/richard-burns-rally-latest-rallysimfans-mod-update-adds-career-and-night-modes/",
+      "pubDate": "13.12.2026 um 21:55 Uhr",
+      "timestamp": 1797198917.0,
+      "source": "Traxion.GG",
+      "summary": "Richard Burns Rally's RSF mod has received a major update, adding night and career modes, along with countless quality-of-life improvements. The post ..."
+    },
+    {
+      "title": "Gran Turismo 7 Playerbase Winner Honors Late Father With Livery",
+      "link": "https://www.gtplanet.net/gran-turismo-7-playerbase-winner-honors-late-father-with-livery-20261213/",
+      "pubDate": "13.12.2026 um 20:08 Uhr",
+      "timestamp": 1797192509.0,
+      "source": "GTPlanet",
+      "summary": "Orion, the first winner of PlayStation's \"The Playerbase\" contest, is now in Gran Turismo 7 with a permanent livery honoring the dad whose ghost laps ..."
+    },
     {
       "title": "GTPlanet vs. Mariah Carey 2026",
       "link": "https://www.gtplanet.net/gtplanet-vs-mariah-carey-2026-20261212/",
@@ -413,28 +429,12 @@
       "summary": "Gran Turismo 7's Update 1..."
     },
     {
-      "title": "Gran Turismo 7 Update 1.73 Now Available: Full Spec IV Part 2 Patch Notes",
-      "link": "https://www.gtplanet.net/gran-turismo-7-update-1-73-now-available-full-spec-iv-part-2-patch-notes-20261210/",
-      "pubDate": "10.12.2026 um 20:53 Uhr",
-      "timestamp": 1796935988.0,
-      "source": "GTPlanet",
-      "summary": "Gran Turismo 7 update 1..."
-    },
-    {
       "title": "iRacing Career Mode // NASCAR Ladder",
       "link": "https://www.iracing.com/iracing-career-mode-nascar-ladder/",
       "pubDate": "10.12.2026 um 18:00 Uhr",
       "timestamp": 1796925627.0,
       "source": "iRacing.com",
       "summary": "iRacing’s Career Mode is available now! It’s the ultimate sim racing experience, featuring multiple full games’ worth of racing journeys as you fight ..."
-    },
-    {
-      "title": "American Truck Simulator’s RAM & Dodge car DLC releases this month",
-      "link": "https://traxion.gg/release-date-for-american-truck-simulators-ram-dodge-car-dlc-revealed/",
-      "pubDate": "10.12.2026 um 16:43 Uhr",
-      "timestamp": 1796921024.0,
-      "source": "Traxion.GG",
-      "summary": "A release date for American Truck Simulator's RAM &#038; Dodge DLC, which includes the 2002 Dodge Viper, has been revealed. The post American Truck Si..."
     }
   ]
 }
