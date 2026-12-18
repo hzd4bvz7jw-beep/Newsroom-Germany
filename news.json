@@ -1,297 +1,321 @@
 {
   "de": [
     {
+      "title": "Gerüchte bestätigt: GeForce RTX 3070 Ti steht mit „neuer“ GPU wieder im Handel",
+      "link": "https://www.computerbase.de/news/grafikkarten/geruechte-bestaetigt-geforce-rtx-3070-ti-steht-mit-neuer-gpu-wieder-im-handel.100909/",
+      "pubDate": "18.12.2026 um 20:16 Uhr",
+      "timestamp": 1797621360.0,
+      "source": "ComputerBase",
+      "summary": "Die Gerüchte um eine Rückkehr der GeForce RTX 3070 Ti werden jetzt bestätigt. In China wird ein Modell von Gainward bereits zum Kauf angeboten. Derwei..."
+    },
+    {
+      "title": "GTA 6: Diese bekannten Autos haben überraschend andere Technik",
+      "link": "https://www.playcentral.de/gta-6-autos-antrieb-sitze-getriebe-unterschiede/",
+      "pubDate": "18.12.2026 um 19:00 Uhr",
+      "timestamp": 1797620405.0,
+      "source": "PlayCentral",
+      "summary": "Tailgater S mit Allrad, Manana mit fünf Sitzen: Sieben bekannte GTA-Fahrzeuge unterscheiden sich technisch von ihren Online-Versionen."
+    },
+    {
+      "title": "BGH-Urteil: Auch Drittanbieter kön­nen für Cookies ohne Einwilligung haften",
+      "link": "https://www.computerbase.de/news/netzpolitik/bgh-urteil-auch-drittanbieter-koennen-fuer-cookies-ohne-einwilligung-haften.100904/",
+      "pubDate": "18.12.2026 um 19:16 Uhr",
+      "timestamp": 1797617760.0,
+      "source": "ComputerBase",
+      "summary": "Speichern Websites ohne die erforderliche Einwilligung der Nutzer Cookies auf deren Geräten, können dafür auch Drittanbieter haften. Das hat nun der B..."
+    },
+    {
+      "title": "GTA 6: Diese fünf bekannten Fahrzeuge haben ihren Hersteller gewechselt",
+      "link": "https://www.playcentral.de/gta-6-fahrzeuge-herstellerwechsel/",
+      "pubDate": "18.12.2026 um 18:11 Uhr",
+      "timestamp": 1797617492.0,
+      "source": "PlayCentral",
+      "summary": "Sultan, Chino, Bobcat XL, Stallion und Hauler tragen in GTA 6 andere Marken als in GTA Online. Diese fünf Herstellerwechsel sind zu beachten."
+    },
+    {
+      "title": "Nemesis gefunden: Titan Quest 2 plant den großen Bosskampf",
+      "link": "https://www.computerbase.de/news/gaming/titan-quest-2-entwickler-zeigen-neuerungen-fuer-version-1-0.100907/",
+      "pubDate": "18.12.2026 um 18:48 Uhr",
+      "timestamp": 1797616080.0,
+      "source": "ComputerBase",
+      "summary": "Titan Quest 2 ist fast fertig. Was Spieler im Januar im letzten Akt des Action-RPGs auf Basis der Unreal Engine 5 erwartet, ist das große Finale mit i..."
+    },
+    {
+      "title": "Nintendo Switch 2: Nintendo blickt auf das Spielejahr 2026 zurück und gibt einen Ausblick auf 2027",
+      "link": "https://www.eurogamer.de/nintendo-switch-2-jahresrueckblick-2026-ausblick-2027",
+      "pubDate": "18.12.2026 um 17:21 Uhr",
+      "timestamp": 1797614480.0,
+      "source": "Eurogamer.de News",
+      "summary": "Nintendo hat einen neuen Trailer ver&ouml;ffentlicht, der auf das Spielejahr 2026 zur&uuml;ckblickt und zugleich einen Vorgeschmack auf die kommenden ..."
+    },
+    {
+      "title": "Crusader Kings: Paradox macht KI-Nutzung offenbar zur Pflicht und droht Mitarbeitern mit Konsequenzen",
+      "link": "https://www.eurogamer.de/crusader-kings-3-paradox-ki-pflicht-entwickler",
+      "pubDate": "18.12.2026 um 17:05 Uhr",
+      "timestamp": 1797613540.0,
+      "source": "Eurogamer.de News",
+      "summary": "Ausgerechnet nach dem &Auml;rger um KI-generierte Texte in der j&uuml;ngsten Erweiterung f&uuml;r Crusader Kings 3 versch&auml;rft Paradox Interactive..."
+    },
+    {
+      "title": "Path of Exile 2: Spieler opfert ersten Level-100-Charakter für die Community",
+      "link": "https://www.computerbase.de/news/gaming/path-of-exile-2-spieler-opfert-ersten-level-100-charakter-fuer-die-community.100908/",
+      "pubDate": "18.12.2026 um 17:44 Uhr",
+      "timestamp": 1797612240.0,
+      "source": "ComputerBase",
+      "summary": "Knapp fünf Tage nach dem Start der Vollversion von Path of Exile 2 hat ein Spieler als Erster die Maximalstufe 100 erreicht. Rund 92 Stunden hatte er ..."
+    },
+    {
+      "title": "Halo-Mitschöpfer Marcus Lehto bezweifelt, dass die neuen Entwickler seine Hilfe wollen",
+      "link": "https://www.eurogamer.de/halo-marcus-lehto-kritik-activision-methodical-games",
+      "pubDate": "18.12.2026 um 16:03 Uhr",
+      "timestamp": 1797609820.0,
+      "source": "Eurogamer.de News",
+      "summary": "Halo-Mitsch&ouml;pfer Marcus Lehto bezweifelt, dass die neuen Verantwortlichen der Shooter-Reihe bei der Entwicklung des n&auml;chsten Serienteils auf..."
+    },
+    {
+      "title": "GTA 6: Livestreams in China nach Streit um Taiwan-Flagge gesperrt",
+      "link": "https://www.eurogamer.de/gta-6-china-livestream-verbot-taiwan-flagge",
+      "pubDate": "18.12.2026 um 15:46 Uhr",
+      "timestamp": 1797608790.0,
+      "source": "Eurogamer.de News",
+      "summary": "Rund drei Wochen nach der Ver&ouml;ffentlichung von GTA 6 haben mehrere gro&szlig;e chinesische Streaming-Plattformen die Live&uuml;bertragung von Roc..."
+    },
+    {
+      "title": "GTA 6: Welcome to Vice City und so schaltet ihr die neue Wohnung frei",
+      "link": "https://www.playcentral.de/gta-6-welcome-to-vice-city-komplettloesung/",
+      "pubDate": "18.12.2026 um 15:34 Uhr",
+      "timestamp": 1797608050.0,
+      "source": "PlayCentral",
+      "summary": "So erreicht ihr Dre’Quan im Jack of Hearts und schaltet Jason und Lucias neue Wohnung in Bayside frei."
+    },
+    {
+      "title": "Govee: Hacker konnte Nutzer orten und alle Geräte steuern",
+      "link": "https://www.computerbase.de/news/smart-home/govee-hacker-konnte-nutzer-orten-und-alle-geraete-steuern.100905/",
+      "pubDate": "18.12.2026 um 16:34 Uhr",
+      "timestamp": 1797608040.0,
+      "source": "ComputerBase",
+      "summary": "Ein Hacker konnte Govee-Geräte aus der Ferne steuern und den Wohnort des Nutzers bis auf den Meter genau ermitteln. Der Sicherheitsforscher Sammy Azdo..."
+    },
+    {
+      "title": "007 First Light: Fortsetzung offiziell bestätigt – Patrick Gibson bleibt James Bond",
+      "link": "https://www.eurogamer.de/007-first-light-2-fortsetzung-bestaetigt",
+      "pubDate": "18.12.2026 um 15:28 Uhr",
+      "timestamp": 1797607710.0,
+      "source": "Eurogamer.de News",
+      "summary": "Gut ein halbes Jahr nach der Ver&ouml;ffentlichung von 007 First Light haben IO Interactive und Amazon MGM Studios die Entwicklung einer Fortsetzung o..."
+    },
+    {
+      "title": "GTA 6: Dealer’s Choice und welche Folgen eure Wahl zwischen Pure und Cut hat",
+      "link": "https://www.playcentral.de/gta-6-dealers-choice-komplettloesung/",
+      "pubDate": "18.12.2026 um 15:23 Uhr",
+      "timestamp": 1797607407.0,
+      "source": "PlayCentral",
+      "summary": "Pure oder Cut? So läuft Dealer’s Choice in GTA 6 ab, welche Reaktionen eure Wahl auslöst und wie ihr Boobies Drogendeal friedlich beendet."
+    },
+    {
+      "title": "GTA 6: So reißt ihr Geldautomaten aus der Wand und verdient damit Geld",
+      "link": "https://www.playcentral.de/gta-6-geldautomaten-fahrzeug-ausrauben/",
+      "pubDate": "18.12.2026 um 15:19 Uhr",
+      "timestamp": 1797607184.0,
+      "source": "PlayCentral",
+      "summary": "Mit Winde und Pick-up Geldautomaten aus der Wand reißen, Kassetten plündern und markierte Scheine verkaufen: Yasmanis Jobs in GTA 6 erklärt."
+    },
+    {
+      "title": "Von Stürzen bis Zigarettenrauch: So hart hat Sony die Haltbarkeit der PS5 getestet",
+      "link": "https://www.eurogamer.de/ps5-haltbarkeit-sony-haertetest-zigarettenrauch",
+      "pubDate": "18.12.2026 um 15:09 Uhr",
+      "timestamp": 1797606590.0,
+      "source": "Eurogamer.de News",
+      "summary": "Sony zeigt, wie das Unternehmen die Hardware rund um die PS5 auf Herz und Nieren getestet hat. Was die Lebensdauer angeht, besonders die der gef&uuml;..."
+    },
+    {
+      "title": "Guild Wars 3 bekommt mystische Elfen als neues Volk, sind ein mehr als würdiger Ersatz für die Sylvari",
+      "link": "https://mein-mmo.de/guild-wars-3-vahti-vorstellung/",
+      "pubDate": "18.12.2026 um 14:54 Uhr",
+      "timestamp": 1797605679.0,
+      "source": "Mein-MMO",
+      "summary": "Guild Wars 3 zeigt das vierte spielbare Volk - die Vahti. Die haben es MeinMMO-Redakteur Alex so angetan, dass er die knuffigen Asura nun liegen lässt..."
+    },
+    {
       "title": "Rayman Legends Retold: Ubisoft kündigt Update 2 mit über 250 weiteren Korrekturen an",
       "link": "https://www.eurogamer.de/rayman-legends-retold-update-2-patch-notes",
       "pubDate": "18.12.2026 um 14:51 Uhr",
       "timestamp": 1797605510.0,
       "source": "Eurogamer.de News",
       "summary": "Gut zwei Wochen nach der Ver&ouml;ffentlichung von Rayman Legends Retold hat Ubisoft bereits das zweite umfangreiche Update f&uuml;r das Jump &rsquo;n..."
-    },
-    {
-      "title": "Lebendige Stühle und Wurmsöhne: Dune ist viel verrückter, als es die Filme zeigen",
-      "link": "https://mein-mmo.de/5-verrueckte-dinge-aus-dem-universum-von-dune/",
-      "pubDate": "18.12.2026 um 14:47 Uhr",
-      "timestamp": 1797605257.0,
-      "source": "Mein-MMO",
-      "summary": "Das Universum von Dune bietet mehr, als man in den Filmen sieht. Darunter sind auch total absurde Ereignisse. Der Beitrag Lebendige Stühle und Wurmsöh..."
-    },
-    {
-      "title": "Der beliebteste Modus in LoL ist nicht Ranked, sondern richtet sich an Casuals, die auch mal entspannen wollen",
-      "link": "https://mein-mmo.de/lol-die-meisten-matches-lieber-chillen/",
-      "pubDate": "18.12.2026 um 14:43 Uhr",
-      "timestamp": 1797605026.0,
-      "source": "Mein-MMO",
-      "summary": "Ein weiteres Jahr mit LoL neigt sich dem Ende und neue Statistiken zeigen: Spieler chillen lieber, statt zu schwitzen. Der Beitrag Der beliebteste Mod..."
-    },
-    {
-      "title": "GTA 6 in wenigen Monaten entwickeln: Epic-Games-COO konkretisiert seine KI-Prognose",
-      "link": "https://www.eurogamer.de/gta-6-ki-entwicklung-daniel-vogel-zeitplan-2027",
-      "pubDate": "18.12.2026 um 14:32 Uhr",
-      "timestamp": 1797604340.0,
-      "source": "Eurogamer.de News",
-      "summary": "Nachdem Epic-Games-COO Daniel Vogel mit seiner Einsch&auml;tzung zum Potenzial k&uuml;nstlicher Intelligenz in der Spieleentwicklung eine hitzige Deba..."
-    },
-    {
-      "title": "Klage gegen SpaceX: Grok soll zuerst Spiel­sucht und dann Suizid gefördert haben",
-      "link": "https://www.computerbase.de/news/apps/klage-gegen-spacex-grok-soll-zuerst-spielsucht-und-dann-suizid-gefoerdert-haben.100903/",
-      "pubDate": "18.12.2026 um 15:30 Uhr",
-      "timestamp": 1797604200.0,
-      "source": "ComputerBase",
-      "summary": "Nach dem Suizid eines 27-jährigen US-Amerikaners hat dessen Familie Klage gegen SpaceX eingereicht. Der KI-Chatbot Grok soll den Vater zweier Kinder z..."
-    },
-    {
-      "title": "Pokémon GO bringt im Januar ein neues Shiny und erhöht die Chance auf gleich 2 weitere",
-      "link": "https://mein-mmo.de/pokemon-go-winter-marathon-2027/",
-      "pubDate": "18.12.2026 um 14:15 Uhr",
-      "timestamp": 1797603300.0,
-      "source": "Mein-MMO",
-      "summary": "Ein neues Event wurde für 2027 in Pokémon GO angekündigt. Mit dabei ist ein neues Shiny sowie eine erhöhte Chance auf weitere schillernde Exemplare. D..."
-    },
-    {
-      "title": "The Witcher 4: Eigenes Team für Nebenmissionen – Red Dead Redemption 2 dient als Vorbild",
-      "link": "https://www.eurogamer.de/the-witcher-4-open-world-nebenquests-red-dead-redemption-2",
-      "pubDate": "18.12.2026 um 14:07 Uhr",
-      "timestamp": 1797602820.0,
-      "source": "Eurogamer.de News",
-      "summary": "CD Projekt Red hat f&uuml;r The Witcher 4 ein eigenes Entwicklerteam zusammengestellt, das sich ausschlie&szlig;lich um die optionalen Inhalte der off..."
-    },
-    {
-      "title": "Grafikdemo „Into the Woods“: Nvidia rendert 60 Millionen animierte Bäume in nur 6 GB VRAM",
-      "link": "https://www.computerbase.de/news/gaming/grafikdemo-into-the-woods-nvidia-rendert-60-millionen-animierte-baeume-in-nur-6-gb-vram.100902/",
-      "pubDate": "18.12.2026 um 14:40 Uhr",
-      "timestamp": 1797601200.0,
-      "source": "ComputerBase",
-      "summary": "Mit der Tech-Demo „Into the Woods“ demonstriert Nvidia, wie sich riesige, im Wind wiegende Wälder mittels Pathtracing in Echtzeit berechnen lassen. Au..."
-    },
-    {
-      "title": "„Wir haben was verbockt“ – In Fortnite solltet ihr jetzt eigentlich eine Palworld-Koop haben, aber etwas läuft gehörig schief",
-      "link": "https://mein-mmo.de/palworld-fortnite-kollab-offline/",
-      "pubDate": "18.12.2026 um 13:20 Uhr",
-      "timestamp": 1797600017.0,
-      "source": "Mein-MMO",
-      "summary": "Eigentlich solltet ihr jetzt als Palworlds Depresso in Fortnite unterwegs sein, aber die Kollab ging nicht live. Was ist da los? Der Beitrag „Wir habe..."
-    },
-    {
-      "title": "Fortnite: Palworld-Kooperation abgesagt, weil Epic Games \"einen Fehler gemacht\" hat",
-      "link": "https://www.eurogamer.de/fortnite-palworld-crossover-abgesagt-epic-fehler",
-      "pubDate": "18.12.2026 um 13:17 Uhr",
-      "timestamp": 1797599850.0,
-      "source": "Eurogamer.de News",
-      "summary": "Auf den Game Awards hat Epic Games eine Kollaboration zwischen Fortnite und Palworld angek&uuml;ndigt. Heute, eine Woche sp&auml;ter, macht das Untern..."
-    },
-    {
-      "title": "Noch lange kein Alteisen: Valve verbessert Vulkan für 15 Jahre alte Radeon HD 7000",
-      "link": "https://www.computerbase.de/news/grafikkarten/noch-lange-kein-alteisen-valve-verbessert-vulkan-fuer-15-jahre-alte-radeon-hd-7000.100898/",
-      "pubDate": "18.12.2026 um 14:00 Uhr",
-      "timestamp": 1797598800.0,
-      "source": "ComputerBase",
-      "summary": "Am 22. Dezember 2011 erschien auf ComputerBase der Test der Radeon HD 7970. Fast auf den Tag genau 15 Jahre später hat ein Entwickler aus Valves Linux..."
-    },
-    {
-      "title": "Eines der beliebtesten MMORPGs auf Steam kostet gerade nen Zwölfer, überbrückt perfekt die Wartezeit auf Guild Wars 3",
-      "link": "https://mein-mmo.de/guild-wars-reforged-steam-winter-sale-2026/",
-      "pubDate": "18.12.2026 um 13:00 Uhr",
-      "timestamp": 1797598800.0,
-      "source": "Mein-MMO",
-      "summary": "Guild Wars gehört in der Reforged-Version zu den am besten bewerteten MMORPGs auf Steam und ist im Winter Sale ein lohnendes Schnäppchen. Der Beitrag ..."
-    },
-    {
-      "title": "Guild Wars 3 bekommt mystische Elfen als neues Volk und sie sind ein würdiger Ersatz für die Sylvari",
-      "link": "https://mein-mmo.de/guild-wars-3-vahti-vorstellung/",
-      "pubDate": "18.12.2026 um 12:49 Uhr",
-      "timestamp": 1797598193.0,
-      "source": "Mein-MMO",
-      "summary": "Guild Wars 3 zeigt das vierte spielbare Volk - die Vahti. Die haben es MeinMMO-Redakteur Alex so angetan, dass er die knuffigen Asura nun liegen lässt..."
-    },
-    {
-      "title": "STALKER 2: 37 Händler und Techniker auf der Karte finden",
-      "link": "https://www.playcentral.de/stalker-2-haendler-techniker-fundorte-karte/",
-      "pubDate": "18.12.2026 um 12:41 Uhr",
-      "timestamp": 1797597688.0,
-      "source": "PlayCentral",
-      "summary": "25 Händler und 12 Techniker in STALKER 2: Unsere interaktive Karte führt euch direkt zu den Fundorten in jeder Region."
-    },
-    {
-      "title": "Outlook Classic: Microsoft streicht Um­stellung auf Nachfolger für März 2027",
-      "link": "https://www.computerbase.de/news/apps/klassisches-outlook-microsoft-verlaengert-den-support-bis-mindestens-2035.100900/",
-      "pubDate": "18.12.2026 um 13:25 Uhr",
-      "timestamp": 1797596700.0,
-      "source": "ComputerBase",
-      "summary": "Microsoft verlängert den Support für das klassische Outlook unter Windows von 2029 auf mindestens 2035 und streicht die für März 2027 geplante automat..."
-    },
-    {
-      "title": "GTA 6 lockt Millionen Spieler an und ausgerechnet Minecraft bekommt das besonders deutlich zu spüren",
-      "link": "https://www.playcentral.de/gta-6-launch-minecraft-spieler-abwanderung/",
-      "pubDate": "18.12.2026 um 12:19 Uhr",
-      "timestamp": 1797596393.0,
-      "source": "PlayCentral",
-      "summary": "GTA 6 hat nach seiner Veröffentlichung die Gewohnheiten von Millionen Gaming-Fans verändert. Besonders deutlich bekam das Minecraft zu spüren: Laut ei..."
-    },
-    {
-      "title": "Das KOTOR Remake erweitert die Dunkle Seite der Macht und lässt euch noch tiefer in die Rolle eines Sith eintauchen",
-      "link": "https://www.playcentral.de/kotor-remake-dunkle-seite-neue-inhalte/",
-      "pubDate": "18.12.2026 um 12:16 Uhr",
-      "timestamp": 1797596208.0,
-      "source": "PlayCentral",
-      "summary": "Nach mehr als fünf Jahren ist Star Wars: Knights of the Old Republic Remake bei den Game Awards am 10. Dezember 2026 zurückgekehrt. Saber Interactive ..."
-    },
-    {
-      "title": "Hogwarts Legacy: Sammlungstruhen finden mit Karte und Checkliste",
-      "link": "https://www.playcentral.de/hogwarts-legacy-sammlungstruhen-fundorte/",
-      "pubDate": "18.12.2026 um 12:08 Uhr",
-      "timestamp": 1797595684.0,
-      "source": "PlayCentral",
-      "summary": "Im Schloss Hogwarts, in Hogsmeade und in den Ländereien warten Sammlungstruhen mit Zauberstabgriffen, Beschwörungen und Eigenschaften. Unsere interakt..."
     }
   ],
   "int": [
     {
-      "title": "The Legend of Zelda movie Nintendo Direct set for next week, with the first trailer expected to be revealed",
-      "link": "https://www.gamesradar.com/entertainment/live-action-movies/the-legend-of-zelda-movie-nintendo-direct-set-for-next-week/",
-      "pubDate": "18.12.2026 um 14:40 Uhr",
-      "timestamp": 1797604831.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "Hey, listen! The Legend of Zelda movie trailer is almost here"
-    },
-    {
-      "title": "There’s A Good Chance We Get A Trailer For The Legend Of Zelda Movie Next Week",
-      "link": "https://kotaku.com/theres-a-good-chance-we-get-a-trailer-for-the-legend-of-zelda-movie-next-week-2001010726",
-      "pubDate": "18.12.2026 um 14:26 Uhr",
-      "timestamp": 1797604018.0,
+      "title": "Avengers: Doomsday Is Fantastic For The First 15 Minutes",
+      "link": "https://kotaku.com/avengers-doomsday-is-fantastic-for-the-first-15-minutes-2001010817",
+      "pubDate": "18.12.2026 um 19:30 Uhr",
+      "timestamp": 1797622233.0,
       "source": "Kotaku",
-      "summary": "It's finally time"
+      "summary": "Things start out on a very high note"
     },
     {
-      "title": "007 First Light sequel in works at IO Interactive: \"Players have embraced the game’s James Bond\"",
-      "link": "https://www.gamesradar.com/games/action/007-first-light-sequel-in-development-at-io-interactive-players-have-embraced-the-games-james-bond-in-a-way-that-has-truly-overwhelmed-us/",
-      "pubDate": "18.12.2026 um 14:23 Uhr",
-      "timestamp": 1797603815.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "Hitman studio says more James Bond is on the way"
-    },
-    {
-      "title": "007 First Light Is Officially Getting A Sequel As Amazon And IO Interactive Reveal The James Bond Game Has Sold 5 Million Copies",
-      "link": "https://kotaku.com/007-first-light-2-is-officially-in-development-as-amazon-and-io-interactive-reveal-james-bond-sequel-2001010721",
-      "pubDate": "18.12.2026 um 14:16 Uhr",
-      "timestamp": 1797603368.0,
+      "title": "Valve Says Demo-Focused Steam Events Trying To Fill The Gap Left By The Next Fest Cancellation Won’t Be Approved",
+      "link": "https://kotaku.com/valve-says-demo-focused-steam-events-trying-to-fill-the-gap-left-by-the-next-fest-cancellation-wont-be-approved-2001010833",
+      "pubDate": "18.12.2026 um 19:29 Uhr",
+      "timestamp": 1797622199.0,
       "source": "Kotaku",
-      "summary": "The Hitman developer isn't done with the spy series yet"
+      "summary": "The company says that third party events 'broadly centered around demo' don't fit newly updated Steam requirements"
     },
     {
-      "title": "The Legend of Zelda Movie's Official Reveal Coming in New Nintendo Direct",
-      "link": "https://www.polygon.com/the-legend-of-zelda-movie-nintendo-direct-date-time-2027-release/",
-      "pubDate": "18.12.2026 um 14:11 Uhr",
-      "timestamp": 1797603095.0,
-      "source": "Polygon.com",
-      "summary": "Nintendo announced a new Nintendo Direct for Dec. 22 dedicated to 2027's The Legend of Zelda movie."
-    },
-    {
-      "title": "China’s Sudden GTA 6 Ban On Livestreaming Platforms Linked To In-Game Taiwanese Flag",
-      "link": "https://kotaku.com/gta6-grand-theft-auto-vi-china-taiwan-flag-streaming-video-ban-2001010698",
-      "pubDate": "18.12.2026 um 14:00 Uhr",
-      "timestamp": 1797602409.0,
+      "title": "Despite Bad Reviews, Avengers: Doomsday Has Already Broken A Massive Box Office Record",
+      "link": "https://kotaku.com/despite-bad-reviews-avengers-doomsday-has-already-broken-a-massive-box-office-record-2001010816",
+      "pubDate": "18.12.2026 um 19:16 Uhr",
+      "timestamp": 1797621413.0,
       "source": "Kotaku",
-      "summary": "Streams have been wiped from Chinese streaming websites, roughly a week after social media kicked off about the flag's appearance"
+      "summary": "The new MCU movie just made more money than any other film via Thursday previews"
     },
     {
-      "title": "Every female Like A Dragon player ditching the series would be fine as long as plenty of blokes stick around, RGG studio head says for reasons I can't fathom",
-      "link": "https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom",
-      "pubDate": "18.12.2026 um 14:00 Uhr",
-      "timestamp": 1797602400.0,
-      "source": "Rock Paper Shotgun News",
-      "summary": "'That's no way he's actually said that, right? It has to be a mistranslation.' That's been my immediate reaction to a couple of things that Masayoshi ..."
-    },
-    {
-      "title": "Shang-Chi star Simu Liu thought he'd been cut from Avengers: Doomsday at one point",
-      "link": "https://www.gamesradar.com/entertainment/marvel-movies/shang-chi-star-simu-liu-says-he-had-no-idea-what-avengers-doomsday-was-about-while-promoting-it-and-was-sure-hed-been-cut-from-the-movie/",
-      "pubDate": "18.12.2026 um 13:54 Uhr",
-      "timestamp": 1797602068.0,
+      "title": "Players stunned as \"no wish\" Genshin Impact fan cashes in 6 years of grinding: 730,000 Primogems",
+      "link": "https://www.gamesradar.com/games/open-world/players-stunned-as-no-wish-genshin-impact-fan-cashes-in-6-years-of-grinding-uncorking-730-000-primogems-to-pull-cryo-archon-anastasya/",
+      "pubDate": "18.12.2026 um 19:03 Uhr",
+      "timestamp": 1797620585.0,
       "source": "Latest from GamesRadar+",
-      "summary": "Simu Liu wasn't sure he'd make the final cut of Avengers: Doomsday"
+      "summary": "With 4,900 Wishes saved, he says \"I didn't want to get baited by the gacha system\""
     },
     {
-      "title": "Sony Boss Officially Confirms the PS6 Is Not a Priority",
-      "link": "https://www.polygon.com/sony-playstation-6-not-priority-ceo/",
-      "pubDate": "18.12.2026 um 13:45 Uhr",
-      "timestamp": 1797601521.0,
+      "title": "Dune 3’s Guild Navigator Explained: How Prescience Works and Why It Looks So Weird",
+      "link": "https://www.polygon.com/dune-3-prescience-guild-navigator-explainer/",
+      "pubDate": "18.12.2026 um 19:00 Uhr",
+      "timestamp": 1797620419.0,
       "source": "Polygon.com",
-      "summary": "While analyzing the future of PlayStation consoles, Sony CEO Hiroki Totoki reveals why Sony continues to focus on the PS5."
+      "summary": "The movie’s weirdest creature demonstrates another spice power"
     },
     {
-      "title": "Resident Evil Producer Is Bringing Another Great Horror Game to the Big Screen",
-      "link": "https://www.polygon.com/outlast-film-adaptation-rights-neon-roy-lee/",
-      "pubDate": "18.12.2026 um 13:36 Uhr",
-      "timestamp": 1797600968.0,
+      "title": "Avengers: Secret Wars will be Marvel's biggest swing yet, and it's exactly what the MCU needs after Doomsday",
+      "link": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-secret-wars-will-be-marvels-biggest-swing-yet-and-its-exactly-what-the-mcu-needs-after-doomsday/",
+      "pubDate": "18.12.2026 um 19:00 Uhr",
+      "timestamp": 1797620400.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "Avengers: Secret Wars could be a welcome creative reset"
+    },
+    {
+      "title": "Mario Party Meets Vampire Survivors in a Surprise Free Party Game",
+      "link": "https://www.polygon.com/vampire-party-survivors-dev-poncle-free-game-steam/",
+      "pubDate": "18.12.2026 um 18:52 Uhr",
+      "timestamp": 1797619925.0,
       "source": "Polygon.com",
-      "summary": "Film distributor Neon just secured the rights to Red Barrels’ most terrifying video game, 'Outlast.'"
+      "summary": "Poncle has just surprise-dropped a free game on Steam, and fans only have a couple of days to claim it."
     },
     {
-      "title": "PS1 classic RPG Alundra finally hits PC as a cynical cash-in mired in accusations of generative AI use and creative theft",
-      "link": "https://www.rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft",
-      "pubDate": "18.12.2026 um 13:28 Uhr",
-      "timestamp": 1797600480.0,
-      "source": "Rock Paper Shotgun News",
-      "summary": "Venerable PS1 RPG Alundra, one of my own childhood favourites, is being re-released on Steam with some updated graphics and controls. Except... Except..."
+      "title": "The 3DS helped Amber Glenn chase her dreams",
+      "link": "https://www.polygon.com/video/the-3ds-helped-amber-glenn-chase-her-dreams/",
+      "pubDate": "18.12.2026 um 18:51 Uhr",
+      "timestamp": 1797619899.0,
+      "source": "Polygon.com",
+      "summary": "The 3DS helped Amber Glenn chase her dreams"
     },
     {
-      "title": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'",
-      "link": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/",
-      "pubDate": "18.12.2026 um 13:27 Uhr",
-      "timestamp": 1797600474.0,
+      "title": "Marvel fans have noticed a really weird detail about Avengers: Doomsday, and it’s an MCU first",
+      "link": "https://www.gamesradar.com/entertainment/marvel-movies/marvel-fans-have-noticed-a-really-weird-detail-about-avengers-doomsday-and-its-an-mcu-first/",
+      "pubDate": "18.12.2026 um 18:45 Uhr",
+      "timestamp": 1797619511.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "Avengers: Doomsday is in theaters now, by the way"
+    },
+    {
+      "title": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
+      "link": "https://www.eurogamer.net/vampire-survivors-party-game-free",
+      "pubDate": "18.12.2026 um 18:36 Uhr",
+      "timestamp": 1797618960.0,
+      "source": "Eurogamer.net News",
+      "summary": "Vampire Survivors and Vampire Crawlers developer poncle has rounded out its trilogy of vampire-less vampire games with a seemingly delightful Christma..."
+    },
+    {
+      "title": "GTA 6′s Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More",
+      "link": "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775",
+      "pubDate": "18.12.2026 um 18:30 Uhr",
+      "timestamp": 1797618603.0,
+      "source": "Kotaku",
+      "summary": "Keep in mind that all of these mods are built on top of a version of GTA 6 that was vibe-coded from a leaked Xbox build"
+    },
+    {
+      "title": "Where to scan No Flusher Tags in GTA 6 to solve the conspiracy and unlock Andrew Node's supercar",
+      "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-no-flusher-tags/",
+      "pubDate": "18.12.2026 um 18:20 Uhr",
+      "timestamp": 1797618001.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "Scanning GTA 6 No Flusher Tags sends you further down the DNA conspiracy rabbit hole but gives you access to one of the best cars"
+    },
+    {
+      "title": "KOTOR Remake has a \"couple of things\" the fandom imagined that \"didn't even exist\" in BioWare's RPG",
+      "link": "https://www.gamesradar.com/games/rpg/kotor-remake-has-a-couple-of-things-the-fandom-imagined-over-the-years-that-didnt-even-exist-in-biowares-star-wars-rpg-lead-says/",
+      "pubDate": "18.12.2026 um 18:17 Uhr",
+      "timestamp": 1797617821.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "You might have already seen some of them in the first trailer"
+    },
+    {
+      "title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
+      "link": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
+      "pubDate": "18.12.2026 um 18:10 Uhr",
+      "timestamp": 1797617417.0,
       "source": "PCGamer latest",
-      "summary": "\"The best time to adjust as a game developer was a year or two ago, and the second best time is now.\""
+      "summary": "Epic  hasn't said what kind of issue, whether technical or administrative, has created the problem."
     },
     {
-      "title": "The Steam Winter Sale is massive, so here are the 10 best games I'd recommend picking up",
-      "link": "https://www.gamesradar.com/games/best-steam-winter-sale-games-2026/",
-      "pubDate": "18.12.2026 um 13:05 Uhr",
-      "timestamp": 1797599137.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "With thousands of discounts in the Steam Winter Sale for 2026, I've brought together some highlights"
-    },
-    {
-      "title": "6 Years Later, Joe Manganiello’s Dark Superhero Movie Still Feels Ahead of Its Time",
-      "link": "https://www.polygon.com/archenemy-movie-6-year-anniversary-joe-manganiello-adam-egypt-mortimer/",
-      "pubDate": "18.12.2026 um 13:05 Uhr",
-      "timestamp": 1797599117.0,
+      "title": "Lord of the Rings Officially Gets New Collection for 25th Anniversary",
+      "link": "https://www.polygon.com/lord-of-the-rings-clothing-collection-25th-anniversary-kith/",
+      "pubDate": "18.12.2026 um 18:05 Uhr",
+      "timestamp": 1797617154.0,
       "source": "Polygon.com",
-      "summary": "Joe Manganiello plays a man who claims he’s a superhero from another dimension in Archenemy, a dark indie take on the genre."
+      "summary": "Lord of the Rings is getting a 25th anniversary collection of lifestyle and home goods, including clothes, accessories, and more."
     },
     {
-      "title": "Sony shows off the durability testing your PS5 has had, so I guess your stick drift is made up",
-      "link": "https://www.gamesradar.com/hardware/gaming-controllers/sony-shows-off-the-durability-testing-your-ps5-has-been-through-including-thumbstick-lifespan-tests-for-the-dualsense-so-i-guess-your-stick-drift-problems-are-just-made-up/",
-      "pubDate": "18.12.2026 um 12:59 Uhr",
-      "timestamp": 1797598749.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "Sony has posted a PlayStation Blog update that gives us an inside look at the stress testing its PS5 hardware undergoes. But I'm feeling a bit gaslit."
+      "title": "A PS1 RPG Classic Has Mysteriously Appeared On Steam And Everyone’s Worried It’s A Rogue AI Port",
+      "link": "https://kotaku.com/a-ps1-rpg-classic-has-mysteriously-appeared-on-steam-and-everyones-worried-its-a-rogue-ai-port-2001010807",
+      "pubDate": "18.12.2026 um 18:00 Uhr",
+      "timestamp": 1797616848.0,
+      "source": "Kotaku",
+      "summary": "Alundra deserves a proper remaster"
     },
     {
-      "title": "Should you buy a PlayStation Portal for GTA 6?",
-      "link": "https://www.gamesradar.com/hardware/handhelds/should-you-buy-a-playstation-portal-for-gta-6/",
-      "pubDate": "18.12.2026 um 12:56 Uhr",
-      "timestamp": 1797598608.0,
+      "title": "Quote of the Day from Spyro: A Realm Beyond creative director: \"Spyro is kind of like David Bowie\"",
+      "link": "https://www.gamesradar.com/games/action/quote-of-the-day-from-spyro-a-realm-beyond-creative-director-spyro-is-kind-of-like-david-bowie/",
+      "pubDate": "18.12.2026 um 18:00 Uhr",
+      "timestamp": 1797616800.0,
       "source": "Latest from GamesRadar+",
-      "summary": "The PS5 is incredibly difficult to get your hands on right now, but is the PlayStation Portal a worthy alternative?"
+      "summary": "Thin purple duke"
     },
     {
-      "title": "Amid soaring piracy of games, anime, and manga, Japan government plans crackdown on digital theft",
-      "link": "https://www.gamesradar.com/games/as-piracy-of-japanese-games-anime-and-manga-soars-government-reveals-plan-to-form-legal-operation-to-crack-down-on-digital-theft-globally/",
-      "pubDate": "18.12.2026 um 12:55 Uhr",
-      "timestamp": 1797598541.0,
+      "title": "\"A lot of things have changed in the JRPG world,\" says Trails studio head",
+      "link": "https://www.gamesradar.com/games/jrpg/a-lot-of-things-have-changed-in-the-jrpg-world-says-trails-studio-head-the-series-is-quite-close-to-an-action-rpg-at-this-point/",
+      "pubDate": "18.12.2026 um 18:00 Uhr",
+      "timestamp": 1797616800.0,
       "source": "Latest from GamesRadar+",
-      "summary": "Walk the plank (digitally)"
-    },
-    {
-      "title": "Denis Villeneuve says he aims to bring “humor” back to James Bond",
-      "link": "https://www.gamesradar.com/entertainment/james-bond-movies/denis-villeneuve-says-he-aims-to-bring-humor-back-to-james-bond/",
-      "pubDate": "18.12.2026 um 12:39 Uhr",
-      "timestamp": 1797597558.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "\"I'm not well known for comedy, but I love to laugh\""
+      "summary": "Year in Review 2026 | With Trails in the Sky 2nd Chapter reaching Metacritic heights, and 2 more RPGs released in 2026, the studio had \"an exciting, b..."
     }
   ],
   "sim": [
+    {
+      "title": "Automobilista 2’s foundational v1.7.0 update released",
+      "link": "https://traxion.gg/automobilista-2s-foundational-v1-7-0-update-released/",
+      "pubDate": "18.12.2026 um 19:02 Uhr",
+      "timestamp": 1797620559.0,
+      "source": "Traxion.GG",
+      "summary": "It's the 18th December 2026, and the highly anticipated patch is now public. The post Automobilista 2’s foundational v1.7.0 update released appeared f..."
+    },
+    {
+      "title": "Tested: Hot Wheels Infinite Rush’s Ferrari Expansion Pack is a fitting tribute",
+      "link": "https://traxion.gg/tested-hot-wheels-infinite-rushs-ferrari-expansion-is-a-fitting-tribute/",
+      "pubDate": "18.12.2026 um 16:20 Uhr",
+      "timestamp": 1797610848.0,
+      "source": "Traxion.GG",
+      "summary": "Out now, Hot Wheels Infinite Rush’s first major DLC expansion adds eight Ferraris and a themed island.  The post Tested: Hot Wheels Infinite Rush’s Fe..."
+    },
+    {
+      "title": "CONSPIT’s 2026 sim racing highlights",
+      "link": "https://traxion.gg/conspits-2026-sim-racing-highlights/",
+      "pubDate": "18.12.2026 um 14:10 Uhr",
+      "timestamp": 1797603000.0,
+      "source": "Traxion.GG",
+      "summary": "From a deluge of new products to firmware updates for existing models and exhibiting at sim racing shows, here are CONSPIT’s 2026 highlights. The post..."
+    },
     {
       "title": "CLUTCH car list: Everything confirmed so far (updated)",
       "link": "https://traxion.gg/clutch-every-car-confirmed-so-far-in-maverick-games-new-driving-game/",
@@ -365,36 +389,12 @@
       "summary": "Following another historic eNASCAR Coca-Cola iRacing Series season that saw Spire Motorsports’ Steven Wilson collect his third career title at the NAS..."
     },
     {
-      "title": "Ridge Racer 2 arcade game makes home console debut",
-      "link": "https://traxion.gg/ridge-racer-2-arcade-game-makes-home-console-debut/",
-      "pubDate": "17.12.2026 um 15:09 Uhr",
-      "timestamp": 1797520148.0,
-      "source": "Traxion.GG",
-      "summary": "After over 30 years, Ridge Racer's arcade sequel is finally playable on modern platforms.  The post Ridge Racer 2 arcade game makes home console debut..."
-    },
-    {
       "title": "THIS WEEK: THE Production Car Challenge at VIR | Special Event",
       "link": "https://www.iracing.com/this-week-the-production-car-challenge-at-vir-special-event/",
       "pubDate": "17.12.2026 um 14:00 Uhr",
       "timestamp": 1797516036.0,
       "source": "iRacing.com",
       "summary": "iRacing’s Special Event calendar features a selection of the world’s most compelling races across numerous disciplines. Whether you’re interested in s..."
-    },
-    {
-      "title": "Updated: Le Mans Ultimate complete track list 2026",
-      "link": "https://traxion.gg/le-mans-ultimate-complete-track-list/",
-      "pubDate": "17.12.2026 um 13:41 Uhr",
-      "timestamp": 1797514883.0,
-      "source": "Traxion.GG",
-      "summary": "We list all the tracks available in Studio 397 and Motorsport Games' Early Access endurance racing sim Le Mans Ultimate, including DLC. The post Updat..."
-    },
-    {
-      "title": "Updated: Le Mans Ultimate complete car list 2026",
-      "link": "https://traxion.gg/le-mans-ultimate-complete-car-list/",
-      "pubDate": "17.12.2026 um 13:36 Uhr",
-      "timestamp": 1797514568.0,
-      "source": "Traxion.GG",
-      "summary": "We list all the cars available in Studio 397 and Motorsport Games' Early Access endurance racing sim Le Mans Ultimate. The post Updated: Le Mans Ultim..."
     },
     {
       "title": "iRacing Weekly Tune-in | eSports & Community Events | December 16th to December 22nd, 2026",
