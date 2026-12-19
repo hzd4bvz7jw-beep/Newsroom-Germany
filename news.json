@@ -1,6 +1,38 @@
 {
   "de": [
     {
+      "title": "Website von Retro Gamer gehackt: Angreifer erbeutet Adres­sen, aber keine Zahlungsmittel",
+      "link": "https://www.computerbase.de/news/wirtschaft/website-von-retro-gamer-gehackt-angreifer-erbeutet-adressen-aber-keine-zahlungsmittel.100919/",
+      "pubDate": "19.12.2026 um 20:08 Uhr",
+      "timestamp": 1797707280.0,
+      "source": "ComputerBase",
+      "summary": "Ein Angreifer hat über das Support-Ticketsystem von Retro Gamer Schadcode auf den Server der Website eingeschleust. Laut ersten Erkenntnissen sollen d..."
+    },
+    {
+      "title": "Booking.com: Angreifer erbeuteten Aus­weis­da­ten bei Rei­se­portal-Dienstleister",
+      "link": "https://www.computerbase.de/news/wirtschaft/datenleck-bei-dienstleister-booking-com-warnt-vor-moeglichem-zugriff-auf-ausweisdaten.100916/",
+      "pubDate": "19.12.2026 um 19:43 Uhr",
+      "timestamp": 1797705780.0,
+      "source": "ComputerBase",
+      "summary": "Booking.com warnt vor einem Datenleck bei einem Dienstleister, der für das Buchungsportal die Identität von Nutzern überprüft. Unbefugte könnten auf p..."
+    },
+    {
+      "title": "20 Jahre nach meinem Einstieg ins Nerdtum habe ich die Urform des Rollenspiels für mich wieder entdeckt",
+      "link": "https://mein-mmo.de/mehr-rollenspiel-oldschool/",
+      "pubDate": "19.12.2026 um 17:54 Uhr",
+      "timestamp": 1797702840.0,
+      "source": "Mein-MMO",
+      "summary": "MeinMMO-Redakteurin Sophia Weiß will mehr Rollenspiel im Leben haben, kämpft aber mit zu wenig Zeit. Ausgerechnet die Oldschool-Variante ist die Lösun..."
+    },
+    {
+      "title": "Adobe Creative Cloud: Photoshop und Lightroom lassen generative KI abschalten",
+      "link": "https://www.computerbase.de/news/apps/adobe-creative-cloud-photoshop-und-lightroom-lassen-generative-ki-abschalten.100918/",
+      "pubDate": "19.12.2026 um 17:22 Uhr",
+      "timestamp": 1797697320.0,
+      "source": "ComputerBase",
+      "summary": "In Photoshop und Lightroom lassen sich ab sofort alle integrierten Werkzeuge für generative KI auf einmal abschalten. Die KI-gestützte Motivauswahl un..."
+    },
+    {
       "title": "Von 16 auf 245 FPS: UnhobbleX löst die CPU-Bremse alter PhysX-Spiele",
       "link": "https://www.computerbase.de/news/grafikkarten/physx-ohne-geforce-unhobblex-verteilt-physikeffekte-auf-bis-zu-32-cpu-threads.100914/",
       "pubDate": "19.12.2026 um 15:31 Uhr",
@@ -89,14 +121,6 @@
       "summary": "Ken Levine, Co-Sch&ouml;pfer des urspr&uuml;nglichen BioShock und Regisseur von Judas, hat sich in die KI-Debatte eingeschaltet und erkl&auml;rt, dass..."
     },
     {
-      "title": "Ich kann gar nicht so viel Rollenspielen, wie ich will – Also bin ich mit meinen Freunden jetzt Oldschool unterwegs",
-      "link": "https://mein-mmo.de/mehr-rollenspiel-oldschool/",
-      "pubDate": "19.12.2026 um 10:00 Uhr",
-      "timestamp": 1797674400.0,
-      "source": "Mein-MMO",
-      "summary": "MeinMMO-Redakteurin Sophia Weiß will mehr Rollenspiel im Leben haben, kämpft aber mit zu wenig Zeit. Ausgerechnet die Oldschool-Variante ist die Lösun..."
-    },
-    {
       "title": "The Legend of Zelda: Die Nintendo Direct nächste Woche enthüllt endlich den ersten Trailer",
       "link": "https://www.eurogamer.de/the-legend-of-zelda-realfilm-nintendo-direct-22-dezember",
       "pubDate": "19.12.2026 um 09:29 Uhr",
@@ -113,185 +137,169 @@
       "summary": "MeinMMO stellt euch 5 verschiedene Survival-Hits auf Steam vor und warum ihre Spieler ihnen seit Jahren treu bleiben. Der Beitrag 5 Survival-Hits auf ..."
     },
     {
-      "title": "Agenten vs. das offene Web: Reddit macht dicht, Wikipedia zahlt, Foren bluten aus",
-      "link": "https://www.computerbase.de/artikel/netzpolitik/agenten-web-reddit-wikipedia-foren.100804/",
-      "pubDate": "19.12.2026 um 09:30 Uhr",
-      "timestamp": 1797669000.0,
-      "source": "ComputerBase",
-      "summary": "Meta Muse und OpenAI Dots sind die nächste Stufe im Wettrüsten rund um Bots und KI-Agenten. Die Konsequenzen für das offene Web verschärfen sich: Von ..."
-    },
-    {
       "title": "Das Game of the Year 2026 ist gewählt, welches Spiel wird das beste in 2027?",
       "link": "https://mein-mmo.de/goty-2027-umfrage-jahresanfang/",
       "pubDate": "19.12.2026 um 08:00 Uhr",
       "timestamp": 1797667200.0,
       "source": "Mein-MMO",
       "summary": "Die Game Awards 2026 sind vorbei. Doch wenn ihr jetzt schon euer Spiel des Jahres 2027 wählen könntet, welches wäre es?  Der Beitrag Das Game of the Y..."
-    },
-    {
-      "title": "GOG Winter Sale: Baldur’s Gate 3 zum Tiefpreis und ein Gratisspiel",
-      "link": "https://www.computerbase.de/news/gaming/gog-winter-sale-baldur-s-gate-3-zum-tiefpreis-und-ein-gratisspiel.100910/",
-      "pubDate": "19.12.2026 um 08:45 Uhr",
-      "timestamp": 1797666300.0,
-      "source": "ComputerBase",
-      "summary": "Der GOG Winter Sale ist im vollen Gange und läuft noch bis zum 3. Januar um 9 Uhr. Jetzt locken die Betreiber mit weiteren Angeboten und einem Gratiss..."
-    },
-    {
-      "title": "Im Test vor 15 Jahren: Die 5,3 Zoll des Samsung Galaxy Note galten als absurd groß",
-      "link": "https://www.computerbase.de/news/smartphones/im-test-vor-15-jahren-die-5-3-zoll-des-samsung-galaxy-note-galten-als-absurd-gross.100812/",
-      "pubDate": "19.12.2026 um 08:00 Uhr",
-      "timestamp": 1797663600.0,
-      "source": "ComputerBase",
-      "summary": "Samsung wollte 2011 mit dem Galaxy Note die Lücke zwischen Smartphones und Tablets schließen. Das 5,3 Zoll große AMOLED-Display und der im Gehäuse ver..."
     }
   ],
   "int": [
     {
-      "title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
-      "link": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
-      "pubDate": "19.12.2026 um 15:20 Uhr",
-      "timestamp": 1797693650.0,
-      "source": "Eurogamer.net News",
-      "summary": "Call of Duty: Modern Warfare 4 is free to play from now until 21st December. Read more"
-    },
-    {
-      "title": "Jujutsu Kaisen Season 4 Teases Its Release Month With Flashy New Trailer",
-      "link": "https://www.polygon.com/jujutsu-kaisen-season-4-release-date/",
-      "pubDate": "19.12.2026 um 15:13 Uhr",
-      "timestamp": 1797693199.0,
-      "source": "Polygon.com",
-      "summary": "The Culling Game Part 2 will air in Oct. 2027"
-    },
-    {
-      "title": "Crimson Desert Franchise Could Expand Beyond Games Says Insider",
-      "link": "https://www.polygon.com/crimson-desert-sequel-future/",
-      "pubDate": "19.12.2026 um 15:00 Uhr",
-      "timestamp": 1797692417.0,
-      "source": "Polygon.com",
-      "summary": "While Pearl Abyss isn't ready to announce Crimson Desert 2, expect more updates in 2027 and potential spinoffs"
-    },
-    {
-      "title": "Halo Movie, Warcraft Show Are On The Way From Xbox And Skydance",
-      "link": "https://www.polygon.com/halo-movie-warcraft-show/",
-      "pubDate": "19.12.2026 um 14:39 Uhr",
-      "timestamp": 1797691155.0,
-      "source": "Polygon.com",
-      "summary": "Xbox forays into TV and film with new adaptations of two of its biggest franchises"
-    },
-    {
-      "title": "Amber Glenn is serious about Magic: The Gathering | Shelf Quest",
-      "link": "https://www.polygon.com/video/amber-glenn-is-serious-about-magic-the-gathering-shelf-quest/",
-      "pubDate": "19.12.2026 um 14:36 Uhr",
-      "timestamp": 1797690981.0,
-      "source": "Polygon.com",
-      "summary": "Team USA figure skater and Dancing With the Stars finalist Amber Glenn finally has time to play video games. After a childhood spent competing at the ..."
-    },
-    {
-      "title": "5 Best Team-Ups in 'Avengers: Doomsday,' Ranked",
-      "link": "https://www.polygon.com/5-best-team-ups-in-avengers-doomsday/",
-      "pubDate": "19.12.2026 um 14:00 Uhr",
-      "timestamp": 1797688817.0,
-      "source": "Polygon.com",
-      "summary": "Avengers: Doomsday features a variety of interesting team-ups of Marvel heroes. These are the five best"
-    },
-    {
-      "title": "Xbox's Forza Horizon 6 and Fable are two of the most pre-ordered games on PS5",
-      "link": "https://www.gamesradar.com/games/forza-horizon/xboxs-forza-horizon-6-and-fable-are-two-of-the-most-pre-ordered-games-on-ps5-and-one-analyst-says-there-might-be-no-going-back-to-console-exclusivity-after/",
-      "pubDate": "19.12.2026 um 13:53 Uhr",
-      "timestamp": 1797688398.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "God of War Laufey tops the chart"
-    },
-    {
-      "title": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
-      "link": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
-      "pubDate": "19.12.2026 um 13:52 Uhr",
-      "timestamp": 1797688343.0,
-      "source": "PCGamer latest",
-      "summary": "\"We have something in mind in particular.\""
-    },
-    {
-      "title": "Quentin Tarantino’s Most Iconic Movie Is About to Disappear From Streaming",
-      "link": "https://www.polygon.com/pulp-fiction-leaving-paramount-plus-december-2026/",
-      "pubDate": "19.12.2026 um 13:45 Uhr",
-      "timestamp": 1797687916.0,
-      "source": "Polygon.com",
-      "summary": "Pulp Fiction is leaving Paramount Plus in December, a week after Tarantino’s Cliff Booth movie hits Netflix."
-    },
-    {
-      "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
-      "link": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
-      "pubDate": "19.12.2026 um 13:02 Uhr",
-      "timestamp": 1797685360.0,
-      "source": "Eurogamer.net News",
-      "summary": "Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance. Rea..."
-    },
-    {
-      "title": "Cinema Protests Avengers: Doomsday’s Infinity Vision DLC Post-Credits Scene By Producing Cardboard Cut-Out Recreation",
-      "link": "https://kotaku.com/cinema-protests-avengers-doomsdays-infinity-vision-dlc-post-credits-scene-mcu-disney-2001011097",
-      "pubDate": "19.12.2026 um 13:01 Uhr",
-      "timestamp": 1797685264.0,
+      "title": "New Trailer And Plot Details For Naruto: Shadow Rising Released, Live-Action Naruto Movie Credited For Its Existence",
+      "link": "https://kotaku.com/new-trailer-and-plot-details-for-naruto-shadow-rising-released-live-action-naruto-movie-credited-for-its-existence-2001011107",
+      "pubDate": "19.12.2026 um 19:00 Uhr",
+      "timestamp": 1797706856.0,
       "source": "Kotaku",
-      "summary": "Fine, I'll do it myself"
+      "summary": "Destin Daniel Cretton's Naruto film is apparently what instigated the new manga's creation, according to creator Masashi Kishimoto"
     },
     {
-      "title": "The Witcher 4 will tease future Witcher games, CD Projekt Red says",
-      "link": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-will-tease-future-witcher-games-cd-projekt-red-says-but-you-might-not-realize-when-you-see-it/",
-      "pubDate": "19.12.2026 um 13:00 Uhr",
-      "timestamp": 1797685253.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "\"We want to plan long term\""
+      "title": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years",
+      "link": "https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years",
+      "pubDate": "19.12.2026 um 18:54 Uhr",
+      "timestamp": 1797706440.0,
+      "source": "Rock Paper Shotgun News",
+      "summary": "I'm going to share a take with you all, and you need to be normal about it, alright? Okay, thank you. I think that outside of the PS2, the greatest er..."
     },
     {
-      "title": "The Star Wars Sequel Trilogy Officially Returns in 2027, but There’s a Catch",
-      "link": "https://www.polygon.com/star-wars-sequel-trilogy-returns-2027-the-legacy-of-skywalker/",
-      "pubDate": "19.12.2026 um 13:00 Uhr",
-      "timestamp": 1797685217.0,
-      "source": "Polygon.com",
-      "summary": "If you miss characters from the Star Wars sequel trilogy, like Rey, Kylo, and others, 'Legacy of Skywalker' is just the treat you’re looking for."
-    },
-    {
-      "title": "Skydance gives the green light for a new live-action Halo movie and Warcraft television show",
-      "link": "https://www.gamesradar.com/entertainment/live-action-movies/skydance-gives-the-green-light-for-a-new-live-action-halo-movie-and-warcraft-television-show/",
-      "pubDate": "19.12.2026 um 12:33 Uhr",
-      "timestamp": 1797683593.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "Master Chief is finally headed to the movies"
-    },
-    {
-      "title": "'Pluribus' Season 2 Will 'Reward Everybody's Patience,' Creator Says",
-      "link": "https://www.polygon.com/pluribus-season-2-update-vince-gilligan-apple-tv/",
-      "pubDate": "19.12.2026 um 12:30 Uhr",
-      "timestamp": 1797683416.0,
-      "source": "Polygon.com",
-      "summary": "Vince Gilligan offers an update on his sci-fi Apple TV series Pluribus."
-    },
-    {
-      "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
-      "link": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
-      "pubDate": "19.12.2026 um 12:16 Uhr",
-      "timestamp": 1797682601.0,
+      "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
+      "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
+      "pubDate": "19.12.2026 um 18:43 Uhr",
+      "timestamp": 1797705809.0,
       "source": "PCGamer latest",
-      "summary": "Redbeet Interactive invites players to explore The Deep early next year."
+      "summary": "Like a Thanksgiving meal, the sides are the best part."
     },
     {
-      "title": "Halo is being turned into a film, while Warcraft is getting a series from the Fallout producers",
-      "link": "https://www.gamesradar.com/games/halo/xbox-and-skydance-sign-a-deal-to-finally-turn-halo-into-a-movie-and-warcraft-into-a-series-from-the-producers-of-the-fallout-show/",
-      "pubDate": "19.12.2026 um 12:10 Uhr",
-      "timestamp": 1797682205.0,
+      "title": "Resident Evil Veronica Is Capcom’s Chance To Turn a Flawed Favorite Into One of 2027’s Best Games",
+      "link": "https://www.ign.com/articles/resident-evil-veronica-is-capcoms-chance-to-turn-a-flawed-favorite-into-one-of-2027s-best-games",
+      "pubDate": "19.12.2026 um 18:00 Uhr",
+      "timestamp": 1797703200.0,
+      "source": "IGN All",
+      "summary": "Resident Evil Veronica has the chance to turn one of the series' most flawed games into the stone-cold classic it deserves to be."
+    },
+    {
+      "title": "\"The player has to feel some friction for it to be meaningful\": How the devs of Saros learned from Returnal in creating the ruthless world of Carcosa",
+      "link": "https://www.gamesradar.com/games/roguelike/the-player-has-to-feel-some-friction-for-it-to-be-meaningful-how-the-devs-of-saros-learned-from-returnal-in-creating-the-ruthless-world-of-carcosa/",
+      "pubDate": "19.12.2026 um 18:00 Uhr",
+      "timestamp": 1797703200.0,
       "source": "Latest from GamesRadar+",
-      "summary": "\"We're more than Blizzard games, we’re Blizzard Entertainment.\""
+      "summary": "Year in Review 2026 | \"I do think there's also some value to players in having a challenge that is somewhat uncompromising\", says Saros creative direc..."
     },
     {
-      "title": "An Outlast movie is once again in the works",
-      "link": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
-      "pubDate": "19.12.2026 um 12:05 Uhr",
-      "timestamp": 1797681900.0,
+      "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
+      "link": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
+      "pubDate": "19.12.2026 um 18:00 Uhr",
+      "timestamp": 1797703200.0,
+      "source": "PCGamer latest",
+      "summary": "A tale of two Dwangos."
+    },
+    {
+      "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
+      "link": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
+      "pubDate": "19.12.2026 um 18:00 Uhr",
+      "timestamp": 1797703200.0,
+      "source": "PCGamer latest",
+      "summary": "60 Famas Per Second."
+    },
+    {
+      "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
+      "link": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
+      "pubDate": "19.12.2026 um 18:00 Uhr",
+      "timestamp": 1797703200.0,
+      "source": "PCGamer latest",
+      "summary": "Get clapped, Clocky."
+    },
+    {
+      "title": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities",
+      "link": "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities",
+      "pubDate": "19.12.2026 um 17:55 Uhr",
+      "timestamp": 1797702910.0,
+      "source": "Rock Paper Shotgun News",
+      "summary": "As a child myself and a friend were treated to a trip to Legoland by my parents. I got my drivers licence, I waited as my friend and dad went on a rol..."
+    },
+    {
+      "title": "Naruto Creator Reveals Story Details for New Manga, Promises 2027 Release",
+      "link": "https://www.ign.com/articles/naruto-creator-reveals-story-details-for-new-manga-promises-2027-release",
+      "pubDate": "19.12.2026 um 17:51 Uhr",
+      "timestamp": 1797702672.0,
+      "source": "IGN All",
+      "summary": "Masashi Kishimoto has revealed first story details about the new Naruto manga while promising a 2027 launch plan."
+    },
+    {
+      "title": "This is why he sounds so familiar...",
+      "link": "https://www.polygon.com/video/this-is-why-he-sounds-so-familiar/",
+      "pubDate": "19.12.2026 um 17:48 Uhr",
+      "timestamp": 1797702499.0,
+      "source": "Polygon.com",
+      "summary": "Jimmie Yamaguchi from Fire Emblem: Fortune's Weave discusses how he got into the character of Fabio."
+    },
+    {
+      "title": "Resident Evil's Shinji Mikami loved GTA 3 so much he \"begged\" Capcom to localize it for Japan",
+      "link": "https://www.gamesradar.com/games/grand-theft-auto/resident-evil-creator-shinji-mikami-loved-gta-3-so-much-he-begged-capcoms-president-to-localize-it-for-japan/",
+      "pubDate": "19.12.2026 um 17:00 Uhr",
+      "timestamp": 1797699600.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "\"I actually recorded gameplay footage onto a VHS tape and went directly to the company president\""
+    },
+    {
+      "title": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
+      "link": "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick/",
+      "pubDate": "19.12.2026 um 17:00 Uhr",
+      "timestamp": 1797699600.0,
+      "source": "PCGamer latest",
+      "summary": "Indie RPGs have to work so much harder to get a nod, and this year some all-timers got snubbed."
+    },
+    {
+      "title": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still",
+      "link": "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
+      "pubDate": "19.12.2026 um 16:52 Uhr",
+      "timestamp": 1797699120.0,
+      "source": "Rock Paper Shotgun News",
+      "summary": "Last month, Valve shared that they were cancelling the upcoming February edition of their now fairly regular Steam Next Fest. At one point in time the..."
+    },
+    {
+      "title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
+      "link": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
+      "pubDate": "19.12.2026 um 16:31 Uhr",
+      "timestamp": 1797697870.0,
       "source": "Eurogamer.net News",
-      "summary": "An Outlast movie is in the works with JT Petty, who wrote the games, writing the script. Read more"
+      "summary": "The ground-up remake of BioShock has passed 1 million wishlists, less than a week after it was revealed at The Game Awards. Read more"
+    },
+    {
+      "title": "My Hero Academia's Next Movie Is Doing Something Very Unexpected",
+      "link": "https://www.polygon.com/my-hero-academia-new-movie-original-story/",
+      "pubDate": "19.12.2026 um 16:23 Uhr",
+      "timestamp": 1797697404.0,
+      "source": "Polygon.com",
+      "summary": "Kohei Horikoshi is writing an original story for the next My Hero Academia movie"
+    },
+    {
+      "title": "Yakuza boss is \"sorry\" for saying he doesn't care if female Like A Dragon fans drop the series",
+      "link": "https://www.gamesradar.com/games/yakuza-like-a-dragon/yakuza-boss-is-truly-sorry-for-saying-he-didnt-care-if-female-like-a-dragon-fans-dropped-the-series/",
+      "pubDate": "19.12.2026 um 16:04 Uhr",
+      "timestamp": 1797696280.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "Masayoshi Yokoyama responds to the backlash"
+    },
+    {
+      "title": "Picking a Game Release Date Is 'So Bad Now It Almost Doesn't Matter'",
+      "link": "https://www.polygon.com/indie-release-date-gta-6-murals/",
+      "pubDate": "19.12.2026 um 16:00 Uhr",
+      "timestamp": 1797696017.0,
+      "source": "Polygon.com",
+      "summary": "Dlala Studios, developer of Murals, offers advice on marketing games on Steam and in the face of big releases like GTA 6 and Hollow Knight: Silksong"
     }
   ],
   "sim": [
+    {
+      "title": "iRacing Career Mode // Touring Car Ladder",
+      "link": "https://www.iracing.com/iracing-career-mode-touring-car-ladder/",
+      "pubDate": "19.12.2026 um 18:00 Uhr",
+      "timestamp": 1797703225.0,
+      "source": "iRacing.com",
+      "summary": "iRacing’s Career Mode is available now! It’s the ultimate sim racing experience, featuring multiple full games’ worth of racing journeys as you fight ..."
+    },
     {
       "title": "Henry Moore wins 2026 British F4 Esports Championship",
       "link": "https://traxion.gg/henry-moore-wins-2026-british-f4-esports-championship/",
@@ -427,14 +435,6 @@
       "timestamp": 1797362410.0,
       "source": "GTPlanet",
       "summary": "The MOZA Racing Global Time Trial Challenge runs December 15-30 in Gran Turismo 7, with the world's three fastest players at the Nordschleife winning ..."
-    },
-    {
-      "title": "iRacing Career Mode // Formula Car Ladder",
-      "link": "https://www.iracing.com/iracing-career-mode-formula-car-ladder/",
-      "pubDate": "15.12.2026 um 18:00 Uhr",
-      "timestamp": 1797357634.0,
-      "source": "iRacing.com",
-      "summary": "iRacing’s Career Mode is available now! It’s the ultimate sim racing experience, featuring multiple full games’ worth of racing journeys as you fight ..."
     }
   ]
 }
