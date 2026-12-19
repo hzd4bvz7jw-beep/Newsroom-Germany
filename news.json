@@ -1,6 +1,14 @@
 {
   "de": [
     {
+      "title": "Cyberangriff: Shelly Cloud setzt Firm­ware-Updates vorläufig aus",
+      "link": "https://www.computerbase.de/news/smart-home/angriff-auf-shelly-cloud-smart-home-hersteller-fordert-nutzer-zum-passwortwechsel-auf.100917/",
+      "pubDate": "19.12.2026 um 21:00 Uhr",
+      "timestamp": 1797710400.0,
+      "source": "ComputerBase",
+      "summary": "Nach einem Angriff auf Shelly Cloud fordert der Smart-Home-Hersteller seine Nutzer zum Passwortwechsel auf. Neben E-Mail-Adressen soll der Angreifer a..."
+    },
+    {
       "title": "Website von Retro Gamer gehackt: Angreifer erbeutet Adres­sen, aber keine Zahlungsmittel",
       "link": "https://www.computerbase.de/news/wirtschaft/website-von-retro-gamer-gehackt-angreifer-erbeutet-adressen-aber-keine-zahlungsmittel.100919/",
       "pubDate": "19.12.2026 um 20:08 Uhr",
@@ -105,14 +113,6 @@
       "summary": "MeinMMO-Redakteur Niko hat sich 2026 erneut eines der besten Spiele zu One Piece gekauft, weil es den Geist des Animes perfekt auffängt. Der Beitrag F..."
     },
     {
-      "title": "007: First Light: Sequel verspricht mehr Bond. James Bond.",
-      "link": "https://www.computerbase.de/news/gaming/bond-mehr-bond-sequel-fuer-007-first-light-ist-in-arbeit.100911/",
-      "pubDate": "19.12.2026 um 11:45 Uhr",
-      "timestamp": 1797677100.0,
-      "source": "ComputerBase",
-      "summary": "Das Bond-Spiel 007: First Light wird fortgesetzt, kündigte Entwickler IO Interactive an. Kein Wunder, seine Formel funktioniert und kann auf eine zugk..."
-    },
-    {
       "title": "BioShock Co-Schöpfer Ken Levine hält KI für ein nützliches Werkzeug - aber nie für kreative Zwecke",
       "link": "https://www.eurogamer.de/bioshock-ken-levine-ki-judas-qualitaetssicherung",
       "pubDate": "19.12.2026 um 10:14 Uhr",
@@ -146,6 +146,102 @@
     }
   ],
   "int": [
+    {
+      "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
+      "link": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
+      "pubDate": "19.12.2026 um 22:41 Uhr",
+      "timestamp": 1797720102.0,
+      "source": "PCGamer latest",
+      "summary": "Don't take it Persona-lly."
+    },
+    {
+      "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
+      "link": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
+      "pubDate": "19.12.2026 um 22:41 Uhr",
+      "timestamp": 1797720077.0,
+      "source": "PCGamer latest",
+      "summary": "CD Projekt and BioWare have a lot of shared history."
+    },
+    {
+      "title": "Avengers: Doomsday Stars Describe Film’s Production As Expensive, Confusing Mess In New Report",
+      "link": "https://kotaku.com/avengers-doomsday-stars-describe-films-production-as-expensive-confusing-mess-in-new-report-2001011128",
+      "pubDate": "19.12.2026 um 22:23 Uhr",
+      "timestamp": 1797719024.0,
+      "source": "Kotaku",
+      "summary": "Letitia Wright doesn’t know where her fight scenes went, Alan Cumming didn’t know where he was and Sam Jackson doesn’t know why he wasn’t there"
+    },
+    {
+      "title": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
+      "link": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
+      "pubDate": "19.12.2026 um 21:33 Uhr",
+      "timestamp": 1797715980.0,
+      "source": "Rock Paper Shotgun News",
+      "summary": "Money, unfortunately, is life. Without it, you can't have a life, but with it, it controls your life! You already hate capitalism though I'm sure, so ..."
+    },
+    {
+      "title": "Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel",
+      "link": "https://www.polygon.com/cd-projekt-red-cyberpunk-2077-sequel-chappell-roan/",
+      "pubDate": "19.12.2026 um 21:00 Uhr",
+      "timestamp": 1797714017.0,
+      "source": "Polygon.com",
+      "summary": "Now that we know we can have even more pop stars in our CDPR games, it's time to get Chappell Roan on the phone for the Cyberpunk 2077 sequel."
+    },
+    {
+      "title": "'Think About It as a Season of TV,' Matsuno On Why Lost Order is a Live Service RPG | IGN Interview",
+      "link": "https://www.ign.com/articles/final-fantasys-matsuno-yoshida-cygames-okada-lost-order-interview",
+      "pubDate": "19.12.2026 um 21:00 Uhr",
+      "timestamp": 1797714000.0,
+      "source": "IGN All",
+      "summary": "While Matsuno sees it as entertainment, the setting of Lost Order allows him to explore different political topics and class struggle through its char..."
+    },
+    {
+      "title": "\"I've played a lot of sweethearts in my time\": Saros lead Rahul Kohli on starring as its flawed protagonist",
+      "link": "https://www.gamesradar.com/games/roguelike/ive-played-a-lot-of-sweethearts-in-my-time-saros-lead-rahul-kohli-on-starring-as-its-flawed-protagonist/",
+      "pubDate": "19.12.2026 um 21:00 Uhr",
+      "timestamp": 1797714000.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "Year in Review 2026 | Rahul Kohli explains how his starring role in Saros finally let him step out of his specific typecasting"
+    },
+    {
+      "title": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
+      "link": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
+      "pubDate": "19.12.2026 um 20:30 Uhr",
+      "timestamp": 1797712231.0,
+      "source": "Kotaku",
+      "summary": "With the aid of an SUV and a pile of tires, a now-viral clip shows players how they can register a war machine as if it were any other vehicle"
+    },
+    {
+      "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
+      "link": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
+      "pubDate": "19.12.2026 um 20:09 Uhr",
+      "timestamp": 1797710956.0,
+      "source": "PCGamer latest",
+      "summary": "\"Being beautiful should be the least interesting thing about this new species.\""
+    },
+    {
+      "title": "Megabonk Creator Finally Reveals Their Secret Identity",
+      "link": "https://www.polygon.com/megabonk-vedinad-creator-dani-revealed/",
+      "pubDate": "19.12.2026 um 19:41 Uhr",
+      "timestamp": 1797709289.0,
+      "source": "Polygon.com",
+      "summary": "Vedinad, the creator of 2025's viral roguelike game, Megabonk, has stepped out of the shadows and revealed themselves to be the popular YouTuber Dani."
+    },
+    {
+      "title": "Long-Rumored, Extra-Violent Assembly Cut Of Gremlins Leaks Online",
+      "link": "https://kotaku.com/long-rumored-extra-violent-assembly-cut-of-gremlins-leaks-online-2001011117",
+      "pubDate": "19.12.2026 um 19:36 Uhr",
+      "timestamp": 1797708968.0,
+      "source": "Kotaku",
+      "summary": "Originally drafted as an R-rated horror comedy, the uncovered footage is a much more gruesome version of Joe Dante’s yuletide calamity"
+    },
+    {
+      "title": "Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev",
+      "link": "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
+      "pubDate": "19.12.2026 um 19:28 Uhr",
+      "timestamp": 1797708499.0,
+      "source": "IGN All",
+      "summary": "The secret identity of the developer behind viral indie game Megabonk has been revealed to be none other than YouTuber DaniDev."
+    },
     {
       "title": "New Trailer And Plot Details For Naruto: Shadow Rising Released, Live-Action Naruto Movie Credited For Its Existence",
       "link": "https://kotaku.com/new-trailer-and-plot-details-for-naruto-shadow-rising-released-live-action-naruto-movie-credited-for-its-existence-2001011107",
@@ -193,102 +289,6 @@
       "timestamp": 1797703200.0,
       "source": "PCGamer latest",
       "summary": "A tale of two Dwangos."
-    },
-    {
-      "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
-      "link": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
-      "pubDate": "19.12.2026 um 18:00 Uhr",
-      "timestamp": 1797703200.0,
-      "source": "PCGamer latest",
-      "summary": "60 Famas Per Second."
-    },
-    {
-      "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
-      "link": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
-      "pubDate": "19.12.2026 um 18:00 Uhr",
-      "timestamp": 1797703200.0,
-      "source": "PCGamer latest",
-      "summary": "Get clapped, Clocky."
-    },
-    {
-      "title": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities",
-      "link": "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities",
-      "pubDate": "19.12.2026 um 17:55 Uhr",
-      "timestamp": 1797702910.0,
-      "source": "Rock Paper Shotgun News",
-      "summary": "As a child myself and a friend were treated to a trip to Legoland by my parents. I got my drivers licence, I waited as my friend and dad went on a rol..."
-    },
-    {
-      "title": "Naruto Creator Reveals Story Details for New Manga, Promises 2027 Release",
-      "link": "https://www.ign.com/articles/naruto-creator-reveals-story-details-for-new-manga-promises-2027-release",
-      "pubDate": "19.12.2026 um 17:51 Uhr",
-      "timestamp": 1797702672.0,
-      "source": "IGN All",
-      "summary": "Masashi Kishimoto has revealed first story details about the new Naruto manga while promising a 2027 launch plan."
-    },
-    {
-      "title": "This is why he sounds so familiar...",
-      "link": "https://www.polygon.com/video/this-is-why-he-sounds-so-familiar/",
-      "pubDate": "19.12.2026 um 17:48 Uhr",
-      "timestamp": 1797702499.0,
-      "source": "Polygon.com",
-      "summary": "Jimmie Yamaguchi from Fire Emblem: Fortune's Weave discusses how he got into the character of Fabio."
-    },
-    {
-      "title": "Resident Evil's Shinji Mikami loved GTA 3 so much he \"begged\" Capcom to localize it for Japan",
-      "link": "https://www.gamesradar.com/games/grand-theft-auto/resident-evil-creator-shinji-mikami-loved-gta-3-so-much-he-begged-capcoms-president-to-localize-it-for-japan/",
-      "pubDate": "19.12.2026 um 17:00 Uhr",
-      "timestamp": 1797699600.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "\"I actually recorded gameplay footage onto a VHS tape and went directly to the company president\""
-    },
-    {
-      "title": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
-      "link": "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick/",
-      "pubDate": "19.12.2026 um 17:00 Uhr",
-      "timestamp": 1797699600.0,
-      "source": "PCGamer latest",
-      "summary": "Indie RPGs have to work so much harder to get a nod, and this year some all-timers got snubbed."
-    },
-    {
-      "title": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still",
-      "link": "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
-      "pubDate": "19.12.2026 um 16:52 Uhr",
-      "timestamp": 1797699120.0,
-      "source": "Rock Paper Shotgun News",
-      "summary": "Last month, Valve shared that they were cancelling the upcoming February edition of their now fairly regular Steam Next Fest. At one point in time the..."
-    },
-    {
-      "title": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
-      "link": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
-      "pubDate": "19.12.2026 um 16:31 Uhr",
-      "timestamp": 1797697870.0,
-      "source": "Eurogamer.net News",
-      "summary": "The ground-up remake of BioShock has passed 1 million wishlists, less than a week after it was revealed at The Game Awards. Read more"
-    },
-    {
-      "title": "My Hero Academia's Next Movie Is Doing Something Very Unexpected",
-      "link": "https://www.polygon.com/my-hero-academia-new-movie-original-story/",
-      "pubDate": "19.12.2026 um 16:23 Uhr",
-      "timestamp": 1797697404.0,
-      "source": "Polygon.com",
-      "summary": "Kohei Horikoshi is writing an original story for the next My Hero Academia movie"
-    },
-    {
-      "title": "Yakuza boss is \"sorry\" for saying he doesn't care if female Like A Dragon fans drop the series",
-      "link": "https://www.gamesradar.com/games/yakuza-like-a-dragon/yakuza-boss-is-truly-sorry-for-saying-he-didnt-care-if-female-like-a-dragon-fans-dropped-the-series/",
-      "pubDate": "19.12.2026 um 16:04 Uhr",
-      "timestamp": 1797696280.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "Masayoshi Yokoyama responds to the backlash"
-    },
-    {
-      "title": "Picking a Game Release Date Is 'So Bad Now It Almost Doesn't Matter'",
-      "link": "https://www.polygon.com/indie-release-date-gta-6-murals/",
-      "pubDate": "19.12.2026 um 16:00 Uhr",
-      "timestamp": 1797696017.0,
-      "source": "Polygon.com",
-      "summary": "Dlala Studios, developer of Murals, offers advice on marketing games on Steam and in the face of big releases like GTA 6 and Hollow Knight: Silksong"
     }
   ],
   "sim": [
