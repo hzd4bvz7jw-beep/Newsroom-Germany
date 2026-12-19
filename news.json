@@ -1,6 +1,86 @@
 {
   "de": [
     {
+      "title": "Von 16 auf 245 FPS: UnhobbleX löst die CPU-Bremse alter PhysX-Spiele",
+      "link": "https://www.computerbase.de/news/grafikkarten/physx-ohne-geforce-unhobblex-verteilt-physikeffekte-auf-bis-zu-32-cpu-threads.100914/",
+      "pubDate": "19.12.2026 um 15:31 Uhr",
+      "timestamp": 1797690660.0,
+      "source": "ComputerBase",
+      "summary": "Wer in Mafia II, Borderlands 2 oder Metro 2033 die aufwendigen PhysX-Effekte ohne GeForce nutzen wollte, musste bislang erhebliche Leistungseinbußen i..."
+    },
+    {
+      "title": "Sichere Verschlüsselung: Microsoft forciert Um­stieg auf Post-Quan­ten-Kryptografie",
+      "link": "https://www.computerbase.de/news/apps/sichere-verschluesselung-microsoft-forciert-umstieg-auf-post-quanten-kryptografie.100915/",
+      "pubDate": "19.12.2026 um 15:15 Uhr",
+      "timestamp": 1797689700.0,
+      "source": "ComputerBase",
+      "summary": "Microsoft empfiehlt Unternehmen, schon jetzt mit dem Umstieg auf Post-Quanten-Kryptografie zu beginnen. Windows 11 ab Version 24H2 und Windows Server ..."
+    },
+    {
+      "title": "Xbox und Skydance bestätigen Zusammenarbeit für einen Halo-Film und eine Warcraft-Serie",
+      "link": "https://www.eurogamer.de/xbox-skydance-halo-film-warcraft-serie",
+      "pubDate": "19.12.2026 um 14:02 Uhr",
+      "timestamp": 1797688950.0,
+      "source": "Eurogamer.de News",
+      "summary": "Xbox hat eine gro&szlig; angelegte Zusammenarbeit mit Skydance best&auml;tigt. Diese soll nicht nur eine Halo-Verfilmung umfassen, sondern auch eine S..."
+    },
+    {
+      "title": "Datendiebstahl bei mydealz: Nutzer sollten schnellst­möglich Passwörter ändern",
+      "link": "https://www.computerbase.de/news/netzpolitik/datendiebstahl-bei-mydealz-angreifer-erbeutet-e-mail-adressen-und-passwort-hashes.100913/",
+      "pubDate": "19.12.2026 um 14:45 Uhr",
+      "timestamp": 1797687900.0,
+      "source": "ComputerBase",
+      "summary": "Über die Software eines Drittanbieters hat sich ein Angreifer Zugriff auf die Nutzerdatenbank von mydealz verschafft und unter anderem Benutzernamen, ..."
+    },
+    {
+      "title": "The Witcher 4: CD Projekt Red führt neue Monster ein und nutzt Redesigns von bekannten Gegnern",
+      "link": "https://www.eurogamer.de/the-witcher-4-neue-monster-sphaerenkonjunktion",
+      "pubDate": "19.12.2026 um 12:55 Uhr",
+      "timestamp": 1797684950.0,
+      "source": "Eurogamer.de News",
+      "summary": "Einst brachte die Sph&auml;renkonjunktion die Monster in die Welt von The Witcher und sorgte somit auch f&uuml;r die Erschaffung der Hexer, um diesen ..."
+    },
+    {
+      "title": "Doctor Doom kann noch viel fieser als in Avengers Doomsday, lässt sogar Thanos wie einen Schmuseriesen aussehen",
+      "link": "https://mein-mmo.de/doctor-doom-kann-noch-viel-fieser-als-in-avengers-doomsday-unthinkable/",
+      "pubDate": "19.12.2026 um 12:00 Uhr",
+      "timestamp": 1797681600.0,
+      "source": "Mein-MMO",
+      "summary": "Doctor Doom ist in Avengers: Doomsday schon ein ziemlich böser Kerl, in einer Comic-Story übertrifft er fast jeden Fiesling. Der Beitrag Doctor Doom k..."
+    },
+    {
+      "title": "The Legend of Zelda: Ocarina of Time-Remake wird zum finanziell erfolgreichsten Switch 2-Spiel",
+      "link": "https://www.eurogamer.de/zelda-ocarina-of-time-remake-switch-2-umsatz-rekord",
+      "pubDate": "19.12.2026 um 11:09 Uhr",
+      "timestamp": 1797678590.0,
+      "source": "Eurogamer.de News",
+      "summary": "Etwas mehr als ein Monat ist seit der Ver&ouml;ffentlichung des Remakes von The Legend of Zelda: Ocarina of Time vergangen. Die Zeit hat jedoch mehr a..."
+    },
+    {
+      "title": "k-AI-nen Schimmer: KI kann keinen Spaß in Videospielen generie­ren",
+      "link": "https://www.computerbase.de/news/gaming/k-ai-nen-schimmer-ki-kann-keinen-spass-in-videospielen-generieren.100912/",
+      "pubDate": "19.12.2026 um 12:08 Uhr",
+      "timestamp": 1797678480.0,
+      "source": "ComputerBase",
+      "summary": "„Sie hat keine verdammten Schimmer davon, was Spaß ist“. KI hat für BioShock-Vater Ken Levine bei der Spieleentwicklung einen klaren Platz. Sie ersetz..."
+    },
+    {
+      "title": "Für 8 € bekommt ihr auf Steam gerade das beste moderne Spiel zu One Piece, hab’s mir selbst sogar schon zweimal gekauft",
+      "link": "https://mein-mmo.de/bestes-modernes-one-piece-spiel-angebot-steam/",
+      "pubDate": "19.12.2026 um 11:00 Uhr",
+      "timestamp": 1797678000.0,
+      "source": "Mein-MMO",
+      "summary": "MeinMMO-Redakteur Niko hat sich 2026 erneut eines der besten Spiele zu One Piece gekauft, weil es den Geist des Animes perfekt auffängt. Der Beitrag F..."
+    },
+    {
+      "title": "007: First Light: Sequel verspricht mehr Bond. James Bond.",
+      "link": "https://www.computerbase.de/news/gaming/bond-mehr-bond-sequel-fuer-007-first-light-ist-in-arbeit.100911/",
+      "pubDate": "19.12.2026 um 11:45 Uhr",
+      "timestamp": 1797677100.0,
+      "source": "ComputerBase",
+      "summary": "Das Bond-Spiel 007: First Light wird fortgesetzt, kündigte Entwickler IO Interactive an. Kein Wunder, seine Formel funktioniert und kann auf eine zugk..."
+    },
+    {
       "title": "BioShock Co-Schöpfer Ken Levine hält KI für ein nützliches Werkzeug - aber nie für kreative Zwecke",
       "link": "https://www.eurogamer.de/bioshock-ken-levine-ki-judas-qualitaetssicherung",
       "pubDate": "19.12.2026 um 10:14 Uhr",
@@ -63,232 +143,152 @@
       "timestamp": 1797663600.0,
       "source": "ComputerBase",
       "summary": "Samsung wollte 2011 mit dem Galaxy Note die Lücke zwischen Smartphones und Tablets schließen. Das 5,3 Zoll große AMOLED-Display und der im Gehäuse ver..."
-    },
-    {
-      "title": "WoW Forever: Wir alle spielen nur eine riesengroße Beta",
-      "link": "https://mein-mmo.de/wow-forever-wir-spielen-alle-eine-beta/",
-      "pubDate": "19.12.2026 um 07:00 Uhr",
-      "timestamp": 1797663600.0,
-      "source": "Mein-MMO",
-      "summary": "MeinMMO-Dämon Cortyn ist sich sicher: WoW Forever war nicht bereit für den Release. Das Spiel ist noch in einer unfertigen Beta-Phase. Der Beitrag WoW..."
-    },
-    {
-      "title": "Neues MMORPG sieht aus wie das alte WoW, zeigt jetzt 20 Minuten Gameplay",
-      "link": "https://mein-mmo.de/mmorpg-news-rueckblick-der-woche-19-dezember-2026/",
-      "pubDate": "19.12.2026 um 06:30 Uhr",
-      "timestamp": 1797661800.0,
-      "source": "Mein-MMO",
-      "summary": "Das MeinMMO-Format „MMORPG-News in 5 Minuten“: Dieses Mal mit zig Weihnachtspartys, Forever-Hotfixes und einer SWTOR-Erweiterung. Der Beitrag Neues MM..."
-    },
-    {
-      "title": "Lady Gaga ist einer der Schurken in The Witcher 4, aber was für eine Kreatur könnte dahinter stecken?",
-      "link": "https://mein-mmo.de/witcher-4-lady-gaga-was-koennte-sie-sein/",
-      "pubDate": "18.12.2026 um 21:29 Uhr",
-      "timestamp": 1797629348.0,
-      "source": "Mein-MMO",
-      "summary": "Lady Gaga wird im neuen Trailer zu Witcher 4 prominent gezeigt. Sie ist kein Vampir, aber was könnte sie eigentlich sein? Der Beitrag Lady Gaga ist ei..."
-    },
-    {
-      "title": "Der beliebteste Modus in League of Legends ist nicht die Rangliste",
-      "link": "https://mein-mmo.de/lol-die-meisten-matches-lieber-chillen/",
-      "pubDate": "18.12.2026 um 21:28 Uhr",
-      "timestamp": 1797629282.0,
-      "source": "Mein-MMO",
-      "summary": "Ein weiteres Jahr mit LoL neigt sich dem Ende und neue Statistiken zeigen: Spieler chillen lieber, statt zu schwitzen. Der Beitrag Der beliebteste Mod..."
-    },
-    {
-      "title": "5 Dinge in Dune, die zu verrückt für die Filme sind",
-      "link": "https://mein-mmo.de/5-verrueckte-dinge-aus-dem-universum-von-dune/",
-      "pubDate": "18.12.2026 um 21:26 Uhr",
-      "timestamp": 1797629204.0,
-      "source": "Mein-MMO",
-      "summary": "Das Universum von Dune bietet mehr, als man in den Filmen sieht. Darunter sind auch total absurde Ereignisse. Der Beitrag 5 Dinge in Dune, die zu verr..."
-    },
-    {
-      "title": "Gerüchte bestätigt: GeForce RTX 3070 Ti steht mit „neuer“ GPU wieder im Handel",
-      "link": "https://www.computerbase.de/news/grafikkarten/geruechte-bestaetigt-geforce-rtx-3070-ti-steht-mit-neuer-gpu-wieder-im-handel.100909/",
-      "pubDate": "18.12.2026 um 20:16 Uhr",
-      "timestamp": 1797621360.0,
-      "source": "ComputerBase",
-      "summary": "Die Gerüchte um eine Rückkehr der GeForce RTX 3070 Ti werden jetzt bestätigt. In China wird ein Modell von Gainward bereits zum Kauf angeboten. Derwei..."
-    },
-    {
-      "title": "GTA 6: Diese bekannten Autos haben überraschend andere Technik",
-      "link": "https://www.playcentral.de/gta-6-autos-antrieb-sitze-getriebe-unterschiede/",
-      "pubDate": "18.12.2026 um 19:00 Uhr",
-      "timestamp": 1797620405.0,
-      "source": "PlayCentral",
-      "summary": "Tailgater S mit Allrad, Manana mit fünf Sitzen: Sieben bekannte GTA-Fahrzeuge unterscheiden sich technisch von ihren Online-Versionen."
-    },
-    {
-      "title": "Cookie-Urteil: Bundesgerichtshof nimmt auch Drittan­bie­ter in die Pflicht",
-      "link": "https://www.computerbase.de/news/netzpolitik/bgh-urteil-auch-drittanbieter-koennen-fuer-cookies-ohne-einwilligung-haften.100904/",
-      "pubDate": "18.12.2026 um 19:16 Uhr",
-      "timestamp": 1797617760.0,
-      "source": "ComputerBase",
-      "summary": "Speichern Websites ohne die erforderliche Einwilligung der Nutzer Cookies auf deren Geräten, können dafür auch Drittanbieter haften. Das hat nun der B..."
-    },
-    {
-      "title": "GTA 6: Diese fünf bekannten Fahrzeuge haben ihren Hersteller gewechselt",
-      "link": "https://www.playcentral.de/gta-6-fahrzeuge-herstellerwechsel/",
-      "pubDate": "18.12.2026 um 18:11 Uhr",
-      "timestamp": 1797617492.0,
-      "source": "PlayCentral",
-      "summary": "Sultan, Chino, Bobcat XL, Stallion und Hauler tragen in GTA 6 andere Marken als in GTA Online. Diese fünf Herstellerwechsel sind zu beachten."
-    },
-    {
-      "title": "Nemesis gefunden: Titan Quest 2 plant den großen Bosskampf",
-      "link": "https://www.computerbase.de/news/gaming/titan-quest-2-entwickler-zeigen-neuerungen-fuer-version-1-0.100907/",
-      "pubDate": "18.12.2026 um 18:48 Uhr",
-      "timestamp": 1797616080.0,
-      "source": "ComputerBase",
-      "summary": "Titan Quest 2 ist fast fertig. Was Spieler im Januar im letzten Akt des Action-RPGs auf Basis der Unreal Engine 5 erwartet, ist das große Finale mit i..."
     }
   ],
   "int": [
     {
-      "title": "'Avengers: Doomsday’s Stark Solutions Easter Egg Goes Back to ’90s Marvel Comics",
-      "link": "https://www.polygon.com/avengers-doomsday-stark-solutions-ending-explained-marvel-comics-history/",
-      "pubDate": "19.12.2026 um 10:00 Uhr",
-      "timestamp": 1797674417.0,
-      "source": "Polygon.com",
-      "summary": "What is Stark Solutions? Here’s what the name on the pod in Avengers: Doomsday’s final scene meant for Tony Stark in Marvel Comics."
+      "title": "Call of Duty: Modern Warfare 4 is free to play this weekend, including the full DMZ mode",
+      "link": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-free-trial-weekend-dmz",
+      "pubDate": "19.12.2026 um 15:20 Uhr",
+      "timestamp": 1797693650.0,
+      "source": "Eurogamer.net News",
+      "summary": "Call of Duty: Modern Warfare 4 is free to play from now until 21st December. Read more"
     },
     {
-      "title": "Marvel fans are seriously confused about Daredevil: Born Again season 3",
-      "link": "https://www.gamesradar.com/entertainment/marvel-tv-shows/marvel-fans-are-seriously-confused-about-daredevil-born-again-season-3/",
-      "pubDate": "19.12.2026 um 09:55 Uhr",
-      "timestamp": 1797674156.0,
+      "title": "Jujutsu Kaisen Season 4 Teases Its Release Month With Flashy New Trailer",
+      "link": "https://www.polygon.com/jujutsu-kaisen-season-4-release-date/",
+      "pubDate": "19.12.2026 um 15:13 Uhr",
+      "timestamp": 1797693199.0,
+      "source": "Polygon.com",
+      "summary": "The Culling Game Part 2 will air in Oct. 2027"
+    },
+    {
+      "title": "Crimson Desert Franchise Could Expand Beyond Games Says Insider",
+      "link": "https://www.polygon.com/crimson-desert-sequel-future/",
+      "pubDate": "19.12.2026 um 15:00 Uhr",
+      "timestamp": 1797692417.0,
+      "source": "Polygon.com",
+      "summary": "While Pearl Abyss isn't ready to announce Crimson Desert 2, expect more updates in 2027 and potential spinoffs"
+    },
+    {
+      "title": "Halo Movie, Warcraft Show Are On The Way From Xbox And Skydance",
+      "link": "https://www.polygon.com/halo-movie-warcraft-show/",
+      "pubDate": "19.12.2026 um 14:39 Uhr",
+      "timestamp": 1797691155.0,
+      "source": "Polygon.com",
+      "summary": "Xbox forays into TV and film with new adaptations of two of its biggest franchises"
+    },
+    {
+      "title": "Amber Glenn is serious about Magic: The Gathering | Shelf Quest",
+      "link": "https://www.polygon.com/video/amber-glenn-is-serious-about-magic-the-gathering-shelf-quest/",
+      "pubDate": "19.12.2026 um 14:36 Uhr",
+      "timestamp": 1797690981.0,
+      "source": "Polygon.com",
+      "summary": "Team USA figure skater and Dancing With the Stars finalist Amber Glenn finally has time to play video games. After a childhood spent competing at the ..."
+    },
+    {
+      "title": "5 Best Team-Ups in 'Avengers: Doomsday,' Ranked",
+      "link": "https://www.polygon.com/5-best-team-ups-in-avengers-doomsday/",
+      "pubDate": "19.12.2026 um 14:00 Uhr",
+      "timestamp": 1797688817.0,
+      "source": "Polygon.com",
+      "summary": "Avengers: Doomsday features a variety of interesting team-ups of Marvel heroes. These are the five best"
+    },
+    {
+      "title": "Xbox's Forza Horizon 6 and Fable are two of the most pre-ordered games on PS5",
+      "link": "https://www.gamesradar.com/games/forza-horizon/xboxs-forza-horizon-6-and-fable-are-two-of-the-most-pre-ordered-games-on-ps5-and-one-analyst-says-there-might-be-no-going-back-to-console-exclusivity-after/",
+      "pubDate": "19.12.2026 um 13:53 Uhr",
+      "timestamp": 1797688398.0,
       "source": "Latest from GamesRadar+",
-      "summary": "Just how does the Devil of Hell's Kitchen handle a planetary incursion?"
+      "summary": "God of War Laufey tops the chart"
     },
     {
-      "title": "Deep Impact is better than Armageddon, and it's streaming for free on Tubi",
-      "link": "https://www.polygon.com/deep-impact-free-streaming-tubi/",
-      "pubDate": "19.12.2026 um 09:04 Uhr",
-      "timestamp": 1797671057.0,
-      "source": "Polygon.com",
-      "summary": "The 1998 disaster movie Deep Impact is a better movie than Armageddon, check it our for free on Tubi"
-    },
-    {
-      "title": "When Will 'Avengers: Doomsday' Come to Disney Plus Streaming, Blu-ray, and DVD?",
-      "link": "https://www.polygon.com/avengers-doomsday-movie-streaming-release-date-vod-disney-plus/",
-      "pubDate": "19.12.2026 um 08:00 Uhr",
-      "timestamp": 1797667216.0,
-      "source": "Polygon.com",
-      "summary": "Here’s when you can watch Marvel’s worlds collides in your living room"
-    },
-    {
-      "title": "9 Returning X-Men Movie Characters in 'Avengers: Doomsday,' Ranked From Wasted to Worth the Wait",
-      "link": "https://www.polygon.com/avengers-doomsday-best-x-men-cameos-ranked/",
-      "pubDate": "19.12.2026 um 05:00 Uhr",
-      "timestamp": 1797656418.0,
-      "source": "Polygon.com",
-      "summary": "Nine X-Men charcters from the Fox X-Men films return for Avengers: Doomsday. Here is a ranking of who got the best comeback."
-    },
-    {
-      "title": "Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way",
-      "link": "https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879",
-      "pubDate": "19.12.2026 um 04:52 Uhr",
-      "timestamp": 1797655941.0,
-      "source": "Kotaku",
-      "summary": "If at first you don't succeed..."
-    },
-    {
-      "title": "Every Marvel Character Doctor Doom Captures in 'Avengers: Doomsday'",
-      "link": "https://www.polygon.com/avengers-doomsday-doom-trophy-room-explained-secret-wars/",
-      "pubDate": "19.12.2026 um 04:00 Uhr",
-      "timestamp": 1797652817.0,
-      "source": "Polygon.com",
-      "summary": "Doom is the flood and the ark"
-    },
-    {
-      "title": "5 Perfect PS Vita Games That Slipped Out of Everyone’s Memory",
-      "link": "https://www.polygon.com/forgotten-ps-vita-games/",
-      "pubDate": "19.12.2026 um 04:00 Uhr",
-      "timestamp": 1797652817.0,
-      "source": "Polygon.com",
-      "summary": "These portable classics are as underrated as the system"
-    },
-    {
-      "title": "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
-      "link": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
-      "pubDate": "19.12.2026 um 02:25 Uhr",
-      "timestamp": 1797647134.0,
-      "source": "IGN All",
-      "summary": "Xbox and Skydance are working together to make a Halo movie and Warcraft TV show."
-    },
-    {
-      "title": "Planning a Trip for 2027? Maya Mobile’s Helpful eSIM Plans Now Can Cater to Single-Destination Trips",
-      "link": "https://www.ign.com/articles/maya-mobile-esim-plan-now-caters-to-single-destination-trips",
-      "pubDate": "19.12.2026 um 02:05 Uhr",
-      "timestamp": 1797645900.0,
-      "source": "IGN All",
-      "summary": "One country, extra savings."
-    },
-    {
-      "title": "Professor Layton and the New World of Steam Review",
-      "link": "https://www.ign.com/articles/professor-layton-and-the-new-world-of-steam-review",
-      "pubDate": "19.12.2026 um 01:15 Uhr",
-      "timestamp": 1797642926.0,
-      "source": "IGN All",
-      "summary": "A brain teasing revival that's enjoyable, but doesn’t quite live up to its legacy."
-    },
-    {
-      "title": "Every Officially Confirmed Marvel Movie and TV Show Coming Through 2029",
-      "link": "https://www.polygon.com/marvel-mcu-movies-tv-releases-2026-upcoming-releases/",
-      "pubDate": "19.12.2026 um 01:01 Uhr",
-      "timestamp": 1797642088.0,
-      "source": "Polygon.com",
-      "summary": "Marvel Studios full lineup of movies and TV shows coming in 2026 through 2029, as officially confirmed by Marvel."
-    },
-    {
-      "title": "Steam Players Can Officially Claim a Cozy Sim for Free Before 2027",
-      "link": "https://www.polygon.com/steam-holiday-express-train-simulator-free-december-2026/",
-      "pubDate": "19.12.2026 um 01:00 Uhr",
-      "timestamp": 1797642017.0,
-      "source": "Polygon.com",
-      "summary": "A cozy Christmas train simulator by Dovetail Games is free to claim before Jan. 4, 2027, the same day the Steam Winter Sale ends."
-    },
-    {
-      "title": "\"Warframe had its best financial year of all time,\" says creative director Rebecca Ford",
-      "link": "https://www.gamesradar.com/games/third-person-shooter/warframe-had-its-best-financial-year-of-all-time-says-creative-director-rebecca-ford-who-acknowledges-valid-critiques-going-into-2027/",
-      "pubDate": "19.12.2026 um 00:58 Uhr",
-      "timestamp": 1797641892.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "\"We strive to learn from 2026 and make 2027 stronger for its lessons\""
-    },
-    {
-      "title": "Dean Hall has a new submarine management game out, and a new games store to launch it on",
-      "link": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
-      "pubDate": "19.12.2026 um 00:11 Uhr",
-      "timestamp": 1797639062.0,
+      "title": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
+      "link": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
+      "pubDate": "19.12.2026 um 13:52 Uhr",
+      "timestamp": 1797688343.0,
       "source": "PCGamer latest",
-      "summary": "Torpedia enters early access after almost nine years of development, on a games platform that's only a couple of months old."
+      "summary": "\"We have something in mind in particular.\""
     },
     {
-      "title": "Toshiba’s G700 Series ArtVision TVs Are Ready to Remodel Your Living Room",
-      "link": "https://www.ign.com/articles/toshiba-g700-series-artvision-tvs-ready-to-remodel-your-living-room",
-      "pubDate": "18.12.2026 um 23:25 Uhr",
-      "timestamp": 1797636300.0,
-      "source": "IGN All",
-      "summary": "A little tech decor upgrade."
+      "title": "Quentin Tarantino’s Most Iconic Movie Is About to Disappear From Streaming",
+      "link": "https://www.polygon.com/pulp-fiction-leaving-paramount-plus-december-2026/",
+      "pubDate": "19.12.2026 um 13:45 Uhr",
+      "timestamp": 1797687916.0,
+      "source": "Polygon.com",
+      "summary": "Pulp Fiction is leaving Paramount Plus in December, a week after Tarantino’s Cliff Booth movie hits Netflix."
     },
     {
-      "title": "Valve won't let Steam devs set up alternatives to the Next Fest it canceled amid flood of AI slop",
-      "link": "https://www.gamesradar.com/games/valve-says-it-wont-let-steam-devs-set-up-alternatives-to-the-next-fest-it-canceled-as-ai-slop-floods-the-store/",
-      "pubDate": "18.12.2026 um 23:22 Uhr",
-      "timestamp": 1797636144.0,
+      "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
+      "link": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
+      "pubDate": "19.12.2026 um 13:02 Uhr",
+      "timestamp": 1797685360.0,
+      "source": "Eurogamer.net News",
+      "summary": "Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance. Rea..."
+    },
+    {
+      "title": "Cinema Protests Avengers: Doomsday’s Infinity Vision DLC Post-Credits Scene By Producing Cardboard Cut-Out Recreation",
+      "link": "https://kotaku.com/cinema-protests-avengers-doomsdays-infinity-vision-dlc-post-credits-scene-mcu-disney-2001011097",
+      "pubDate": "19.12.2026 um 13:01 Uhr",
+      "timestamp": 1797685264.0,
+      "source": "Kotaku",
+      "summary": "Fine, I'll do it myself"
+    },
+    {
+      "title": "The Witcher 4 will tease future Witcher games, CD Projekt Red says",
+      "link": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-will-tease-future-witcher-games-cd-projekt-red-says-but-you-might-not-realize-when-you-see-it/",
+      "pubDate": "19.12.2026 um 13:00 Uhr",
+      "timestamp": 1797685253.0,
       "source": "Latest from GamesRadar+",
-      "summary": "\"Unfortunately, hosting these events on Steam runs into the same build review process and backlog that caused us to cancel this February's Next Fest t..."
+      "summary": "\"We want to plan long term\""
     },
     {
-      "title": "'Endgame, How the F**k Did I Miss That?' — Samuel L. Jackson Doesn't Know Why Marvel Left Nick Fury Out of Avengers Movies Like Doomsday, Either",
-      "link": "https://www.ign.com/articles/endgame-how-the-fk-did-i-miss-that-samuel-l-jackson-doesnt-know-why-marvel-left-nick-fury-out-of-avengers-movies-like-doomsday-either",
-      "pubDate": "18.12.2026 um 23:16 Uhr",
-      "timestamp": 1797635789.0,
-      "source": "IGN All",
-      "summary": "Marvel Cinematic Universe star Samuel L. Jackson has said that he is just as confused about Marvel leaving Nick Fury out of past Avengers movies, but ..."
+      "title": "The Star Wars Sequel Trilogy Officially Returns in 2027, but There’s a Catch",
+      "link": "https://www.polygon.com/star-wars-sequel-trilogy-returns-2027-the-legacy-of-skywalker/",
+      "pubDate": "19.12.2026 um 13:00 Uhr",
+      "timestamp": 1797685217.0,
+      "source": "Polygon.com",
+      "summary": "If you miss characters from the Star Wars sequel trilogy, like Rey, Kylo, and others, 'Legacy of Skywalker' is just the treat you’re looking for."
+    },
+    {
+      "title": "Skydance gives the green light for a new live-action Halo movie and Warcraft television show",
+      "link": "https://www.gamesradar.com/entertainment/live-action-movies/skydance-gives-the-green-light-for-a-new-live-action-halo-movie-and-warcraft-television-show/",
+      "pubDate": "19.12.2026 um 12:33 Uhr",
+      "timestamp": 1797683593.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "Master Chief is finally headed to the movies"
+    },
+    {
+      "title": "'Pluribus' Season 2 Will 'Reward Everybody's Patience,' Creator Says",
+      "link": "https://www.polygon.com/pluribus-season-2-update-vince-gilligan-apple-tv/",
+      "pubDate": "19.12.2026 um 12:30 Uhr",
+      "timestamp": 1797683416.0,
+      "source": "Polygon.com",
+      "summary": "Vince Gilligan offers an update on his sci-fi Apple TV series Pluribus."
+    },
+    {
+      "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
+      "link": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
+      "pubDate": "19.12.2026 um 12:16 Uhr",
+      "timestamp": 1797682601.0,
+      "source": "PCGamer latest",
+      "summary": "Redbeet Interactive invites players to explore The Deep early next year."
+    },
+    {
+      "title": "Halo is being turned into a film, while Warcraft is getting a series from the Fallout producers",
+      "link": "https://www.gamesradar.com/games/halo/xbox-and-skydance-sign-a-deal-to-finally-turn-halo-into-a-movie-and-warcraft-into-a-series-from-the-producers-of-the-fallout-show/",
+      "pubDate": "19.12.2026 um 12:10 Uhr",
+      "timestamp": 1797682205.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "\"We're more than Blizzard games, we’re Blizzard Entertainment.\""
+    },
+    {
+      "title": "An Outlast movie is once again in the works",
+      "link": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
+      "pubDate": "19.12.2026 um 12:05 Uhr",
+      "timestamp": 1797681900.0,
+      "source": "Eurogamer.net News",
+      "summary": "An Outlast movie is in the works with JT Petty, who wrote the games, writing the script. Read more"
     }
   ],
   "sim": [
@@ -301,7 +301,7 @@
       "summary": "It was back-to-back titles for the talented sim racer. The post Henry Moore wins 2026 British F4 Esports Championship appeared first on Traxion.GG."
     },
     {
-      "title": "Over the Hill confirms wheel support, local split-screen in 2027 roadmap",
+      "title": "Over the Hill confirms wheel support, local split-screen in 2027 plan",
       "link": "https://traxion.gg/over-the-hill-confirms-wheel-support-local-split-screen-in-2027-roadmap/",
       "pubDate": "19.12.2026 um 06:00 Uhr",
       "timestamp": 1797660000.0,
