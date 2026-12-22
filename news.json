@@ -1,151 +1,247 @@
 {
   "de": [
     {
-      "title": "Adrenalin 26.12.1 macht Ärger: Radeon-Nutzer klagen über ruckelnde Videos",
-      "link": "https://www.computerbase.de/news/grafikkarten/adrenalin-26-12-1-macht-aerger-videos-haengen-nach-treiber-update-in-endlosschleifen.100940/",
-      "pubDate": "21.12.2026 um 20:28 Uhr",
-      "timestamp": 1797881280.0,
-      "source": "ComputerBase",
-      "summary": "Das Update auf Adrenalin 26.12.1 hat für einige Radeon-Nutzer unerwünschte Folgen: Die hardwarebeschleunigte Videowiedergabe in Browsern und Mediaplay..."
-    },
-    {
-      "title": "Grand Theft Auto 6: BioShock-Schöpfer Ken Levine lobt Rockstars Werk als echtes Next-Gen-Spiel",
-      "link": "https://www.eurogamer.de/gta-6-ken-levine-next-gen",
-      "pubDate": "21.12.2026 um 18:00 Uhr",
-      "timestamp": 1797876000.0,
+      "title": "Grand Theft Auto 6: So wenige Spieler haben die Hauptstory nach einem Monat beendet",
+      "link": "https://www.eurogamer.de/gta-6-story-abschlussrate-trophaeen",
+      "pubDate": "22.12.2026 um 11:02 Uhr",
+      "timestamp": 1797937340.0,
       "source": "Eurogamer.de News",
-      "summary": "Der BioShock-Sch&ouml;pfer Ken Levine &auml;u&szlig;erte sich in einem Interview &uuml;ber Grand Theft Auto 6. Seiner Meinung nach hebt sich Rockstars..."
+      "summary": "Grand Theft Auto 6 ist seit etwas &uuml;ber einem Monat auf dem Markt. Der Titel dominierte die Spielzeit auf PlayStation und Xbox &ndash; ganz zu sch..."
     },
     {
-      "title": "One Piece zeigt den neuen Teaser zu God Valley – Im Kino geht es weit zurück in die Piratenära",
-      "link": "https://www.playcentral.de/one-piece-film-god-valley-teaser-kinostart/",
-      "pubDate": "21.12.2026 um 17:02 Uhr",
-      "timestamp": 1797872534.0,
-      "source": "PlayCentral",
-      "summary": "Lange vor Ruffys erster Reise kreuzten sich auf einer Insel die Wege von drei der bekanntesten Namen der Piratenwelt. Genau diese Insel gibt dem nächs..."
-    },
-    {
-      "title": "The Witcher 4 wird durch CD Projekt Reds Erfahrung mit Cyberpunk 2077 und The Witcher 3 bereichert",
-      "link": "https://www.eurogamer.de/the-witcher-4-cyberpunk-2077-und-the-witcher-3-erfahrung",
-      "pubDate": "21.12.2026 um 17:00 Uhr",
-      "timestamp": 1797872450.0,
-      "source": "Eurogamer.de News",
-      "summary": "Mit The Witcher 4 soll uns ein ganz sch&ouml;ner Sprung bevorstehen. Nicht nur der Wechsel von Geralt zu Ciri wird das Spielgef&uuml;hl ver&auml;ndern..."
-    },
-    {
-      "title": "GTA 6 überholt in wenigen Tagen die Konkurrenz aus sechs Jahren PS5 und Xbox",
-      "link": "https://www.playcentral.de/gta-6-us-umsatzrekord-ps5-xbox-circana/",
-      "pubDate": "21.12.2026 um 16:59 Uhr",
-      "timestamp": 1797872377.0,
-      "source": "PlayCentral",
-      "summary": "GTA 6 hat schon im ersten Verkaufsmonat in den USA auf PS5 und Xbox Series X&#124;S mehr Umsatz erzielt als jedes andere Spiel auf der jeweiligen Plat..."
-    },
-    {
-      "title": "Mechanischer Aimbot: Roboterarm erzielt 100 Prozent Treffergenauigkeit",
-      "link": "https://www.computerbase.de/news/gaming/mechanischer-aimbot-roboterarm-erzielt-100-prozent-treffergenauigkeit.100934/",
-      "pubDate": "21.12.2026 um 17:33 Uhr",
-      "timestamp": 1797870780.0,
+      "title": "Claude Opus 5.6: Anthropic blockiert weiterhin LLM-Forschung, forciert aber eigene Entwicklung",
+      "link": "https://www.computerbase.de/news/apps/claude-opus-5-6-anthropic-blockiert-weiterhin-llm-forschung-forciert-aber-eigene-entwicklung.100952/",
+      "pubDate": "22.12.2026 um 11:51 Uhr",
+      "timestamp": 1797936660.0,
       "source": "ComputerBase",
-      "summary": "Vier Studenten der University of Texas at Dallas haben im Rahmen eines Robotikkurses einen Aimbot gebaut, der sich einer gewöhnlichen Computermaus bed..."
+      "summary": "Anthropic erneuert kurz vor Weihnachten die Modell-Familie. Opus 5.6 und Sonnet 5.6 bringen mehr Leistung zum selben Preis, Fortschritte gibt es insbe..."
     },
     {
-      "title": "Das MMORPG zu Warhammer ist offline, bekommt jetzt aber einen handgemachten neuen Spiel-Client und hübschere Grafik",
+      "title": "Warhammer Online ist seit Jahren offline, bekommt jetzt trotzdem einen handgemachten neuen Spiel-Client und hübschere Grafik",
       "link": "https://mein-mmo.de/warhammer-online-return-of-reckoning-update/",
-      "pubDate": "21.12.2026 um 16:23 Uhr",
-      "timestamp": 1797870208.0,
+      "pubDate": "22.12.2026 um 10:45 Uhr",
+      "timestamp": 1797936303.0,
       "source": "Mein-MMO",
-      "summary": "Das Fanprojekt zu Warhammer Online updatet ihren Spiel-Client und gönnt die Option auf eine hübschere Grafik.  Der Beitrag Das MMORPG zu Warhammer ist..."
+      "summary": "Das Fanprojekt zu Warhammer Online updatet ihren Spiel-Client und gönnt die Option auf eine hübschere Grafik.  Der Beitrag Warhammer Online ist seit J..."
     },
     {
-      "title": "AI-Hacks und Sicherheit: Wenn der Brandstifter die Feuerlöscher verkauft",
-      "link": "https://www.computerbase.de/news/apps/ai-hacks-und-sicherheit-wenn-der-brandstifter-die-feuerloescher-verkauft.100937/",
-      "pubDate": "21.12.2026 um 17:01 Uhr",
-      "timestamp": 1797868860.0,
-      "source": "ComputerBase",
-      "summary": "Wenn Unternehmen die Frontier-KI-Modelle zur Abwehr von Cyberattacken verwenden, ist es, als müsste man „dem Brandstifter den Feuerlöscher abkaufen“, ..."
-    },
-    {
-      "title": "PlayStation sticht nach dem Disc-Aus mit einem Social-Media-Beitrag ins Wespennest",
-      "link": "https://www.eurogamer.de/playstation-disc-aus-weihnachts-post-spott",
-      "pubDate": "21.12.2026 um 15:55 Uhr",
-      "timestamp": 1797868510.0,
-      "source": "Eurogamer.de News",
-      "summary": "Mit dem Weihnachtsfest vor der T&uuml;r werden sicher beim einen oder anderen Erinnerungen an vergangene Bescherungen wach und auch an die Freude, ein..."
-    },
-    {
-      "title": "The Witcher 4: Lady Gaga wird nicht als Aurelia singen, bestätigt der Game Director",
-      "link": "https://www.eurogamer.de/the-witcher-4-lady-gaga-gesang",
-      "pubDate": "21.12.2026 um 15:49 Uhr",
-      "timestamp": 1797868190.0,
-      "source": "Eurogamer.de News",
-      "summary": "Bei den Game Awards 2026 gab es neue Enth&uuml;llungen zum kommenden The Witcher 4. Dort wurden zum ersten Mal auch einige Schauspieler der Besetzung ..."
-    },
-    {
-      "title": "Spieler von Path of Exile 2 kritisiert den Skill Tree, weil er starke Fähigkeiten einfach versteckt",
-      "link": "https://mein-mmo.de/path-of-exile-2-spieler-kritisieren-versteckte-skills/",
-      "pubDate": "21.12.2026 um 15:30 Uhr",
-      "timestamp": 1797867056.0,
+      "title": "Epic Games untersagt jetzt das Training von KI mit Fortnite – Dabei liebt der Chef die Technologie",
+      "link": "https://mein-mmo.de/epic-games-ki-training-verbot-games/",
+      "pubDate": "22.12.2026 um 10:43 Uhr",
+      "timestamp": 1797936180.0,
       "source": "Mein-MMO",
-      "summary": "Path of Exile 2 ist nicht kompliziert genug. Im Skill Tree verstecken sich geheime Fähigkeiten, die ihr kaum zufällig finden könnt. Der Beitrag Spiele..."
+      "summary": "Der Chef von Epic Games liebt KI und feiert sie öffentlich. Jetzt verbietet seine Firma aber das Training dieser mit ihren Games.  Der Beitrag Epic Ga..."
     },
     {
-      "title": "The Witcher 4: Folgenreiche Entscheidungen und vielseitige Nebenquests",
-      "link": "https://www.playcentral.de/the-witcher-4-konsequenzen-nebenquests/",
-      "pubDate": "21.12.2026 um 15:16 Uhr",
-      "timestamp": 1797866188.0,
-      "source": "PlayCentral",
-      "summary": "Mit The Witcher 4 möchte CD Projekt RED nicht nur ein neues Kapitel in der Geschichte seiner erfolgreichen Rollenspielreihe aufschlagen, sondern auch ..."
+      "title": "Neues Mittelalter-MMORPG auf Steam wirft alten Krypto-Ballast ab, bietet Luftkämpfe auf Drachen",
+      "link": "https://mein-mmo.de/steam-danu-rise-of-the-templars-mmorpg-vorstellung/",
+      "pubDate": "22.12.2026 um 10:42 Uhr",
+      "timestamp": 1797936122.0,
+      "source": "Mein-MMO",
+      "summary": "Danu: Rise of the Templars hat für Steam sein Konzept umgekrempelt. Mit dem Release wird es keine Kryptowährung mehr im Spiel geben.  Der Beitrag Neue..."
     },
     {
-      "title": "Eigentlich wollte er nur seinen 3.000-Dollar-PC reparieren lassen – Vier Monate und 70 Mails später fehlen ihm zwei Drittel seines RAMs",
+      "title": "Reddit-Nutzer schickt PC mit 96 Gig RAM ein – 4 Monate und über 70 Mails später hat er nur noch 32",
       "link": "https://mein-mmo.de/fast-3000-dollar-pc-reparatur-ein-drittel-ram-verloren/",
-      "pubDate": "21.12.2026 um 15:07 Uhr",
-      "timestamp": 1797865653.0,
+      "pubDate": "22.12.2026 um 10:34 Uhr",
+      "timestamp": 1797935687.0,
       "source": "Mein-MMO",
       "summary": "Auf Reddit berichtet ein Nutzer von der Odyssee, einen Bluescreen an seinem Arbeits-PC fixen zu lassen und ist am Ende 64 Gigabyte RAM ärmer. Der Beit..."
     },
     {
-      "title": "Tim Sweeney feiert KI, aber ausgerechnet an Spielen von Epic Games darf sie nicht mehr lernen",
-      "link": "https://mein-mmo.de/epic-games-ki-training-verbot-games/",
-      "pubDate": "21.12.2026 um 15:05 Uhr",
-      "timestamp": 1797865558.0,
+      "title": "Tanken in MMORPGs war mir zu anstrengend – Dabei ist es wirklich leicht",
+      "link": "https://mein-mmo.de/tanken-in-mmorpgs-leichter-als-gedacht/",
+      "pubDate": "22.12.2026 um 10:26 Uhr",
+      "timestamp": 1797935201.0,
       "source": "Mein-MMO",
-      "summary": "Der Chef von Epic Games liebt KI und feiert sie öffentlich. Jetzt verbietet seine Firma aber das Training dieser mit ihren Games.  Der Beitrag Tim Swe..."
+      "summary": "Tanks haben in MMORPGs viel Verantwortung und dürfen sich keine Fehler leisten, dachte MeinMMO-Redakteurin Sophia Weiß, bevor sie es selbst testete. D..."
     },
     {
-      "title": "WoW: In Patch 12.2 bekommt ihr eine neue Art von Blutelfen",
-      "link": "https://mein-mmo.de/wow-blutelfen-neue-art-neue-augen/",
-      "pubDate": "21.12.2026 um 15:00 Uhr",
-      "timestamp": 1797865200.0,
-      "source": "Mein-MMO",
-      "summary": "Mehr Elfen braucht die Welt. Eine neue Anpassung in World of Warcraft erschafft eine neue Art von Blutelfen. Der Beitrag WoW: In Patch 12.2 bekommt ih..."
-    },
-    {
-      "title": "Onimusha: Way of the Sword – Capcom will nicht wieder 20 Jahre bis zum nächsten Teil warten",
-      "link": "https://www.eurogamer.de/onimusha-way-of-the-sword-nachfolger",
-      "pubDate": "21.12.2026 um 14:54 Uhr",
-      "timestamp": 1797864850.0,
-      "source": "Eurogamer.de News",
-      "summary": "Zwischen Onimusha: Way of the Sword und dem letzten Hauptteil, Onimusha: Dawn of Dreams, lagen ganze 20 Jahre. Die Pause zog sich so lange hin, dass d..."
-    },
-    {
-      "title": "The Witcher 4: Lady Gaga über Motion-Capture-Dreh und ihr Debüt als Aurelia von Cintra",
-      "link": "https://www.eurogamer.de/the-witcher-4-lady-gaga-motion-capture",
-      "pubDate": "21.12.2026 um 14:37 Uhr",
-      "timestamp": 1797863830.0,
-      "source": "Eurogamer.de News",
-      "summary": "Die diesj&auml;hrigen Game Awards haben uns nicht nur einen neuen Trailer f&uuml;r The Witcher 4 beschert, sondern auch Lady Gaga als Antagonistin f&u..."
-    },
-    {
-      "title": "300-mm-Wafer: „Es passiert extrem selten, dass wir ausverkauft sind“",
-      "link": "https://www.computerbase.de/news/wirtschaft/300-mm-wafer-es-passiert-extrem-selten-dass-wir-komplett-ausverkauft-sind.100931/",
-      "pubDate": "21.12.2026 um 15:14 Uhr",
-      "timestamp": 1797862440.0,
+      "title": "Windows 11 26H1: Letzter Insider-Build ver­bes­sert Suche, Audio und Braille",
+      "link": "https://www.computerbase.de/news/betriebssysteme/windows-11-26h1-letzter-insider-build-verbessert-suche-audio-und-braille.100950/",
+      "pubDate": "22.12.2026 um 11:19 Uhr",
+      "timestamp": 1797934740.0,
       "source": "ComputerBase",
-      "summary": "Ein weiterer Hersteller von 300-mm-Wafern meldet, dass seine Ware für das Jahr 2027 vollständig ausverkauft ist. Die Chefin des Unternehmens GlobalWaf..."
+      "summary": "Microsoft veröffentlicht mit Build 28120.3816 für Windows 11 26H1 die letzte Insider-Vorschau des Jahres. Die Startmenüsuche kann Vorschläge aus dem W..."
+    },
+    {
+      "title": "Über 30.000 PC-Fans fühlen sich wie Höhlenmenschen, als sie ein simples Feature das erste Mal mit eigenen primitiven Augen erblicken dürfen",
+      "link": "https://mein-mmo.de/pc-nutzer-stossen-erstmals-auf-scrollen-fuer-lautstaerkeregulierung/",
+      "pubDate": "22.12.2026 um 09:47 Uhr",
+      "timestamp": 1797932851.0,
+      "source": "Mein-MMO",
+      "summary": "Die Erkenntnis eines PC-Nutzers lässt selbst langjährige Computer-Enthusiasten sich wie Höhlenmenschen fühlen. Der Beitrag Über 30.000 PC-Fans fühlen ..."
+    },
+    {
+      "title": "Divinity: Original Sin 2 bekommt Cross-Gen-Multiplayer für PlayStation und Switch",
+      "link": "https://www.eurogamer.de/divinity-original-sin-2-cross-gen-update",
+      "pubDate": "22.12.2026 um 09:35 Uhr",
+      "timestamp": 1797932100.0,
+      "source": "Eurogamer.de News",
+      "summary": "Divinity: Original Sin 2 hat zwar schon fast zehn Jahre auf dem Buckel, erf&auml;hrt aber nach wie vor Aufmerksamkeit von den Larian Studios. Mehr"
+    },
+    {
+      "title": "LPDIMM: Mit LPDDR5X im SODIMM-Formfaktor gegen die Speicherkrise",
+      "link": "https://www.computerbase.de/news/arbeitsspeicher/lpdimm-mit-lpddr5x-im-sodimm-formfaktor-gegen-die-speicherkrise.100946/",
+      "pubDate": "22.12.2026 um 10:34 Uhr",
+      "timestamp": 1797932040.0,
+      "source": "ComputerBase",
+      "summary": "Die Speicherkrise holt bereits vor Jahren getestete Ideen wieder hervor und verpackt sie neu: LPDDR5X im SODIMM-Formfaktor alias LPDIMM. Das Design se..."
+    },
+    {
+      "title": "Mit einem Action-RPG versüße ich mir die Wartezeit auf den nächsten DLC von Monster Hunter, kostet auf Steam aktuell nur die Hälfte",
+      "link": "https://mein-mmo.de/monster-hunter-alternative-steam-angebot/",
+      "pubDate": "22.12.2026 um 09:24 Uhr",
+      "timestamp": 1797931478.0,
+      "source": "Mein-MMO",
+      "summary": "MeinMMO-Redakteur Niko verbringt seine Freizeit mit einer starken Alternative zu Monster Hunter, die auf Steam aktuell im Angebot ist. Der Beitrag Mit..."
+    },
+    {
+      "title": "Indie-Chef sitzt auf 80.000 Dollar Schulden, will jetzt sein Haus verkaufen – Weil Steam ihn 3 Wochen hat sitzen lassen",
+      "link": "https://mein-mmo.de/indie-entwickler-verkauft-haus-fur-studio/",
+      "pubDate": "22.12.2026 um 09:19 Uhr",
+      "timestamp": 1797931194.0,
+      "source": "Mein-MMO",
+      "summary": "Der Director eines Indie-Games hat angekündigt sein Haus zu verkaufen, um das Team hinter seinem Game zu bezahlen und es noch bis zum 1.0-Release zu s..."
+    },
+    {
+      "title": "One UI 9: Samsung-Update für Galaxy Watch 6 bringt Wear OS 7",
+      "link": "https://www.computerbase.de/news/wearables/one-ui-9-samsung-update-fuer-galaxy-watch-6-bringt-wear-os-7.100949/",
+      "pubDate": "22.12.2026 um 10:18 Uhr",
+      "timestamp": 1797931080.0,
+      "source": "ComputerBase",
+      "summary": "Samsung hat in Südkorea mit der Verteilung des finalen Updates auf One UI 9 Watch für die Galaxy Watch 6 (Test) und die Watch 6 Classic begonnen. Die ..."
+    },
+    {
+      "title": "Samsung Galaxy S27: GPU-Leistung soll um 33 Prozent zulegen",
+      "link": "https://www.computerbase.de/news/smartphones/samsung-galaxy-s27-gpu-leistung-soll-um-33-prozent-zulegen.100948/",
+      "pubDate": "22.12.2026 um 09:56 Uhr",
+      "timestamp": 1797929760.0,
+      "source": "ComputerBase",
+      "summary": "Samsung hat den Exynos 2700 vorgestellt, der wohl Anfang 2027 im Galaxy S27, Galaxy S27+ und Galaxy S27 Pro eingesetzt wird. Der in 2 nm gefertigte Pr..."
+    },
+    {
+      "title": "Dune: Awakening bekommt 2027 Begleiter – Funcom läutet das \"Year of the Fremen\" ein",
+      "link": "https://www.eurogamer.de/dune-awakening-begleiter-roadmap-2027",
+      "pubDate": "22.12.2026 um 08:46 Uhr",
+      "timestamp": 1797929190.0,
+      "source": "Eurogamer.de News",
+      "summary": "Funcom hat Begleiter als n&auml;chstes gro&szlig;es Feature f&uuml;r sein Survival-Spiel Dune: Awakening angek&uuml;ndigt. Mehr"
+    },
+    {
+      "title": "iOS 27.3.1: Apple schließt wohl bereits ausgenutzte Sicherheitslücke",
+      "link": "https://www.computerbase.de/news/betriebssysteme/ios-27-3-1-apple-schliesst-wohl-bereits-ausgenutzte-sicherheitsluecke.100945/",
+      "pubDate": "22.12.2026 um 09:30 Uhr",
+      "timestamp": 1797928200.0,
+      "source": "ComputerBase",
+      "summary": "Apple hat iOS 27.3.1 und iPadOS 27.3.1 veröffentlicht. Die Updates beheben unter anderem eine Sicherheitslücke, die Angreifern unter bestimmten Umstän..."
+    },
+    {
+      "title": "Grafikkarten-Treiber im Test: So viel schneller ist die Arc B580 geworden",
+      "link": "https://www.computerbase.de/artikel/grafikkarten/arc-b580-treiber-test.100780/",
+      "pubDate": "22.12.2026 um 09:00 Uhr",
+      "timestamp": 1797926400.0,
+      "source": "ComputerBase",
+      "summary": "Die Arc-B-Serie ist Intels aktuelle Grafikkarten-Generation. Anhand der Arc B580 haben wir uns die Treiberentwicklung seit dem Launch angesehen. Was h..."
     }
   ],
   "int": [
+    {
+      "title": "Japanese Industry Figures Choose Ocarina Of Time Over GTA6 As Game Of The Year",
+      "link": "https://kotaku.com/japanese-industry-award-zelda-ocarina-of-time-gta6-game-of-the-year-2001011830",
+      "pubDate": "22.12.2026 um 11:00 Uhr",
+      "timestamp": 1797937229.0,
+      "source": "Kotaku",
+      "summary": "Famitsu's yearly ballot of the Japanese games industry puts Rockstar's epic in second place"
+    },
+    {
+      "title": "James McAvoy’s 3-Episode Dune Sequel Is a Stealth Sci-Fi Masterpiece",
+      "link": "https://www.polygon.com/james-mcavoy-dune-sequel-sci-fi-masterpiece/",
+      "pubDate": "22.12.2026 um 11:00 Uhr",
+      "timestamp": 1797937218.0,
+      "source": "Polygon.com",
+      "summary": "Revolutions carry their own ruin, and empires eventually fall in this Dune miniseries."
+    },
+    {
+      "title": "'Avengers: Doomsday' Proves Marvel Still Can’t Move On From 'Endgame'",
+      "link": "https://www.polygon.com/avengers-doomsday-marvel-cant-move-on-from-endgame/",
+      "pubDate": "22.12.2026 um 11:00 Uhr",
+      "timestamp": 1797937218.0,
+      "source": "Polygon.com",
+      "summary": "Avengers: Doomsday has a packed cast and a thin villain, and no room for the heroes who arrived after Endgame."
+    },
+    {
+      "title": "8 Miniseries That Can Be Called Masterpieces, Ranked",
+      "link": "https://www.polygon.com/best-miniseries-masterpieces-ranked/",
+      "pubDate": "22.12.2026 um 10:57 Uhr",
+      "timestamp": 1797937037.0,
+      "source": "Polygon.com",
+      "summary": "From Chernobyl to Normal People, these eight miniseries hook you fast, pay off every promise and stick the landing without a second season"
+    },
+    {
+      "title": "Ryan Gosling's Ghost Rider could reportedly be introduced in Avengers: Secret Wars",
+      "link": "https://www.gamesradar.com/entertainment/marvel-movies/ryan-goslings-ghost-rider-could-reportedly-be-introduced-in-avengers-secret-wars/",
+      "pubDate": "22.12.2026 um 10:54 Uhr",
+      "timestamp": 1797936859.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "An early arrival for the Spirit of Vengeance"
+    },
+    {
+      "title": "The Legend of Zelda movie live trailer launch – news and updates on the live-action Nintendo adaptation's big reveal",
+      "link": "https://www.gamesradar.com/news/live/the-legend-of-zelda-movie-live-trailer-launch-nintendo-updates/",
+      "pubDate": "22.12.2026 um 10:50 Uhr",
+      "timestamp": 1797936654.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "Join us as we look ahead to the first Legend of Zelda movie trailer later today"
+    },
+    {
+      "title": "Alundra devs Matrix Corporation warn of \"firm action\" against the RPG's dodgy-looking Steam remaster, while confirming they weren't involved",
+      "link": "https://www.rockpapershotgun.com/alundra-devs-matrix-corporation-warn-of-firm-action-against-the-rpgs-dodgy-looking-steam-remaster-while-confirming-they-werent-involved",
+      "pubDate": "22.12.2026 um 10:35 Uhr",
+      "timestamp": 1797935720.0,
+      "source": "Rock Paper Shotgun News",
+      "summary": "You know the saying: if it quacks like a duck, then it's probably a sloppily cobbled-together recompilation that's been poorly disguised as an authori..."
+    },
+    {
+      "title": "What is the GTA 6 Apple Farm garage code to get the Declasse Applesauce Bobcat?",
+      "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-apple-farm-garage-code-orchard/",
+      "pubDate": "22.12.2026 um 09:57 Uhr",
+      "timestamp": 1797933424.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "To find the code at Farmer Scrumpy's Red Apple Orchard in GTA 6, you need to check out a magazine hidden in a barn loft"
+    },
+    {
+      "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
+      "link": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
+      "pubDate": "22.12.2026 um 09:55 Uhr",
+      "timestamp": 1797933340.0,
+      "source": "Eurogamer.net News",
+      "summary": "Grand Theft Auto 6 has been out for a little over a month, and seeing as it dominated playtime across PlayStation and Xbox, not to mention its record-..."
+    },
+    {
+      "title": "Marvel has seemingly confirmed that all of the big Avengers: Doomsday deaths are permanent ahead of Secret Wars",
+      "link": "https://www.gamesradar.com/entertainment/marvel-movies/marvel-has-seemingly-confirmed-that-all-of-the-big-avengers-doomsday-deaths-are-permanent-ahead-of-secret-wars/",
+      "pubDate": "22.12.2026 um 09:27 Uhr",
+      "timestamp": 1797931637.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "It's the end of the road"
+    },
+    {
+      "title": "Bioware’s Best Fantasy RPG Is Officially Under $10 on Steam",
+      "link": "https://www.polygon.com/dragon-age-origins-ultimate-edition-steam-sale/",
+      "pubDate": "22.12.2026 um 09:00 Uhr",
+      "timestamp": 1797930017.0,
+      "source": "Polygon.com",
+      "summary": "Return to Ferelden for the price of a health poultice."
+    },
+    {
+      "title": "Arknights: Endfield’s major new update is the right amount of bonkers",
+      "link": "https://www.polygon.com/arknights-endfields-major-new-update-bonkers/",
+      "pubDate": "22.12.2026 um 04:00 Uhr",
+      "timestamp": 1797912018.0,
+      "source": "Polygon.com",
+      "summary": "The 2.0 update adds tribe management, randomized combat stages and a tower-defense mode to an already crowded world."
+    },
     {
       "title": "18 Years Later, One Sci-Fi Mystery Episode Is Still TV's Most Unexpected Christmas Masterpiece",
       "link": "https://www.polygon.com/lost-the-constant-christmas-episode/",
@@ -153,6 +249,22 @@
       "timestamp": 1797904818.0,
       "source": "Polygon.com",
       "summary": "Lost's season 4 episode, 'The Constant,' may be a time-traveling thriller of a bottle episode, but it's full of holiday spirit."
+    },
+    {
+      "title": "Avengers: Doomsday Is Getting All Kinds of Fan-Made Deleted Scenes Thanks to AI Slop Videos",
+      "link": "https://www.ign.com/articles/avengers-doomsday-is-getting-all-kinds-of-fan-made-deleted-scenes-thanks-to-ai-slop-videos",
+      "pubDate": "22.12.2026 um 01:47 Uhr",
+      "timestamp": 1797904057.0,
+      "source": "IGN All",
+      "summary": "It seems clear that Avengers: Doomsday left a lot on the cutting room floor, so fans are creating all kinds of AI slop to put the pieces back together..."
+    },
+    {
+      "title": "'I Don't Want to Be Harry Again' — Daniel Radcliffe Has No 'Desire' to Return in The Cursed Child Broadway Play",
+      "link": "https://www.ign.com/articles/i-dont-want-to-be-harry-again-daniel-radcliffe-has-no-desire-to-return-in-the-cursed-child-broadway-play",
+      "pubDate": "22.12.2026 um 01:43 Uhr",
+      "timestamp": 1797903800.0,
+      "source": "IGN All",
+      "summary": "Daniel Radcliffe is officially done playing The Boy Who Lived, saying he has no interest in returning as the character in ‘The Cursed Child’ on Broadw..."
     },
     {
       "title": "Disney Doesn’t Want the Public to Know Exactly How Much Avengers: Doomsday Cost to Make",
@@ -177,118 +289,6 @@
       "timestamp": 1797899489.0,
       "source": "IGN All",
       "summary": "Avengers: Doomsday has been a pretty divisive movie, and it's partially because some Marvel fans believe it's littered with plot holes."
-    },
-    {
-      "title": "The Half-Life 3 subreddit has gone feral",
-      "link": "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/",
-      "pubDate": "21.12.2026 um 23:55 Uhr",
-      "timestamp": 1797897303.0,
-      "source": "PCGamer latest",
-      "summary": "After The Game Awards once again failed to deliver Half-Life news, r/HalfLife3 is speaking in tongues."
-    },
-    {
-      "title": "Doom Maker Id Software Confirms It Explored Making A Perfect Dark Reboot",
-      "link": "https://kotaku.com/doom-maker-id-software-confirms-it-explored-making-a-perfect-dark-reboot-2001011804",
-      "pubDate": "21.12.2026 um 23:45 Uhr",
-      "timestamp": 1797896702.0,
-      "source": "Kotaku",
-      "summary": "Turns out those rumors were sort of true, actually"
-    },
-    {
-      "title": "Avengers: Doomsday and Dune 3 Break Hollywood Record for Biggest Combined Death Toll",
-      "link": "https://www.polygon.com/avengers-doomsday-dune-3-dunesday-body-count-billions-dead/",
-      "pubDate": "21.12.2026 um 23:30 Uhr",
-      "timestamp": 1797895818.0,
-      "source": "Polygon.com",
-      "summary": "Avengers: Doomsday and Dune: Part Three brought in a combined $1.1 billion this weekend — and killed many billions along the way."
-    },
-    {
-      "title": "Avengers: Doomsday Post-Credits Scene Now Reportedly Included in All Showings, Not Just Infinity Vision",
-      "link": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-now-reportedly-included-in-all-showings-not-just-infinity-vision",
-      "pubDate": "21.12.2026 um 23:27 Uhr",
-      "timestamp": 1797895658.0,
-      "source": "IGN All",
-      "summary": "Following Disney’s confirmation to IGN that the Avengers: Doomsday post-credits scene was limited to Infinity Vision screenings only, new reports stat..."
-    },
-    {
-      "title": "PlayStation Deletes Christmas Tweet Referencing Physical Games As Backlash To Sony Killing Discs Shows No Signs Of Stopping",
-      "link": "https://kotaku.com/playstation-deletes-christmas-tweet-referencing-physical-games-as-backlash-to-sony-killing-discs-shows-no-signs-of-stopping-2001011797",
-      "pubDate": "21.12.2026 um 23:19 Uhr",
-      "timestamp": 1797895143.0,
-      "source": "Kotaku",
-      "summary": "Turns out people are still not happy about Sony's decision to end physical game production in 2028"
-    },
-    {
-      "title": "Avengers: Doomsday Plot Is a Little Too Similar to Super Smash Bros. Brawl's Story Mode, Fans Say",
-      "link": "https://www.ign.com/articles/avengers-doomsday-plot-is-a-little-too-similar-to-super-smash-bros-brawls-story-mode-fans-say",
-      "pubDate": "21.12.2026 um 23:11 Uhr",
-      "timestamp": 1797894667.0,
-      "source": "IGN All",
-      "summary": "Avengers: Doomsday's plot and Super Smash Bros. Brawl's Subspace Emissary story mode apparently have a few things in common, with fans taking to the i..."
-    },
-    {
-      "title": "Final Fantasy X Is The Platonic Ideal Of A Final Fantasy Game",
-      "link": "https://kotaku.com/final-fantasy-x-is-the-platonic-ideal-of-a-final-fantasy-game-2001011743",
-      "pubDate": "21.12.2026 um 22:20 Uhr",
-      "timestamp": 1797891645.0,
-      "source": "Kotaku",
-      "summary": "25 years later, it’s still Square Enix’s best"
-    },
-    {
-      "title": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
-      "link": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
-      "pubDate": "21.12.2026 um 22:16 Uhr",
-      "timestamp": 1797891383.0,
-      "source": "PCGamer latest",
-      "summary": "Josh Deane said earlier this month that the frustration of Destiny fans was \"justified,\" but he's ending the year on a more positive note."
-    },
-    {
-      "title": "Avengers: Doomsday Marketing Confirms Spoilery Fates of Various Marvel Heroes and Gives Hope for the Return of a Dead Character",
-      "link": "https://www.ign.com/articles/avengers-doomsday-marketing-confirms-spoilery-fates-of-various-marvel-heroes-and-gives-hope-for-the-return-of-a-dead-character",
-      "pubDate": "21.12.2026 um 22:12 Uhr",
-      "timestamp": 1797891170.0,
-      "source": "IGN All",
-      "summary": "Avengers: Doomsday completely changed the MCU forever, but there were a lot of characters left unaccounted for. Thankfully, Marvel has seemingly confi..."
-    },
-    {
-      "title": "La Cascara Motel safe code location in GTA 6",
-      "link": "https://www.polygon.com/gta-6-la-cascara-safe-code-standout-vehicle-weapon-location/",
-      "pubDate": "21.12.2026 um 22:06 Uhr",
-      "timestamp": 1797890803.0,
-      "source": "Polygon.com",
-      "summary": "GTA 6's La Cascara safe code is hidden away in a spot some distance away from the motel itself. Here's where to find the La Cascara safe code in GTA 6"
-    },
-    {
-      "title": "What We Know about Every Witcher and Cyberpunk Game in Active Development",
-      "link": "https://www.polygon.com/witcher-cyberpunk-cd-projekt-red-games-all-updates-release-dates/",
-      "pubDate": "21.12.2026 um 22:00 Uhr",
-      "timestamp": 1797890419.0,
-      "source": "Polygon.com",
-      "summary": "CD Projekt Red has multiple Witcher games in the works, as well as a Cyberpunk 2077 sequel. Here's everything we know about them."
-    },
-    {
-      "title": "Bungie chief teases \"forever home for Guardians beyond Destiny 2,\" reports surprising Marathon boost",
-      "link": "https://www.gamesradar.com/games/destiny/bungie-chief-teases-forever-home-for-guardians-beyond-destiny-2-reports-highest-in-game-satisfaction-ever-for-marathon-after-pve-update/",
-      "pubDate": "21.12.2026 um 21:44 Uhr",
-      "timestamp": 1797889487.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "\"Our engagement spike was stronger than what we thought it would be\""
-    },
-    {
-      "title": "Many Of 2026’s Best And Biggest Games Are On Sale On PS5 Right Now",
-      "link": "https://kotaku.com/many-of-2026s-best-and-biggest-games-are-on-sale-on-ps5-right-now-2001011749",
-      "pubDate": "21.12.2026 um 21:30 Uhr",
-      "timestamp": 1797888632.0,
-      "source": "Kotaku",
-      "summary": "The PSN Store's winter sale is live for everyone with deals on 007 First Light, Ace Combat 8, Blood of Dawnwalker, and Star Wars: Galactic Racer"
-    },
-    {
-      "title": "All Lombank Ocean Beach safe code locations in GTA 6",
-      "link": "https://www.polygon.com/gta-6-lombank-ocean-beach-safe-code-location-all/",
-      "pubDate": "21.12.2026 um 21:14 Uhr",
-      "timestamp": 1797887693.0,
-      "source": "Polygon.com",
-      "summary": "Here's where to find all the Lombank Ocean Beach safe codes in GTA 6 and where to find each branch's safe."
     }
   ],
   "sim": [
