@@ -1,6 +1,22 @@
 {
   "de": [
     {
+      "title": "Hardware-Hack: 5-Euro-Raspberry-Pi verdoppelt Nvidias CUDA-Kerne",
+      "link": "https://www.computerbase.de/news/grafikkarten/hardware-hack-5-euro-raspberry-pi-verdoppelt-nvidias-cuda-kerne.100959/",
+      "pubDate": "23.12.2026 um 06:00 Uhr",
+      "timestamp": 1798002000.0,
+      "source": "ComputerBase",
+      "summary": "Mithilfe eines rund fünf Euro teuren Raspberry Pi Pico hat der auf Nvidia-GPUs spezialisierte Techniker Greg Sky die Anzahl aktiver CUDA-Kerne auf der..."
+    },
+    {
+      "title": "WoW Forever: 250 Zwerge stürmen Donnerfels, richten großes Tauren-Massaker an",
+      "link": "https://mein-mmo.de/wow-forever-250-zwerge-stuermen-donnerfels-grosses-tauren-massaker/",
+      "pubDate": "23.12.2026 um 04:30 Uhr",
+      "timestamp": 1798000200.0,
+      "source": "Mein-MMO",
+      "summary": "Die großen PvP-Schlachten gehören zu WoW Forever einfach dazu. Alles was es braucht, ist eine Gilde voller Zwerge, die Tauren nicht leiden kann … Der ..."
+    },
+    {
       "title": "OpenAI Voyager: Frühere Zugriffe für Ent­wick­­lung und For­schung auf neue KI-Modelle",
       "link": "https://www.computerbase.de/news/apps/openai-voyager-fruehere-zugriffe-fuer-entwicklung-und-forschung-auf-neue-ki-modelle.100960/",
       "pubDate": "22.12.2026 um 21:09 Uhr",
@@ -127,25 +143,89 @@
       "timestamp": 1797950650.0,
       "source": "Eurogamer.de News",
       "summary": "Als potenzieller Mass-Effect-Erbe hat das kommende Sci-Fi-Rollenspiel Exodus nat&uuml;rlich auch ein paar moralische Entscheidungen im Gep&auml;ck. Me..."
-    },
-    {
-      "title": "Xbox-Ausfall: Anmeldung und Zugriff auf viele Spiele gestört (Update)",
-      "link": "https://www.computerbase.de/news/gaming/xbox-ausfall-anmeldung-und-zugriff-auf-viele-spiele-gestoert.100956/",
-      "pubDate": "22.12.2026 um 15:38 Uhr",
-      "timestamp": 1797950280.0,
-      "source": "ComputerBase",
-      "summary": "Eine größere Störung bei Xbox Live hindert derzeit einige Nutzer daran, sich anzumelden und Spiele zu spielen. Betroffene berichten von Verbindungsabb..."
-    },
-    {
-      "title": "Stuttometer: Open-Source-Tool fahndet nach Ursachen von Mikro­rucklern",
-      "link": "https://www.computerbase.de/news/gaming/stuttometer-open-source-tool-fahndet-nach-ursachen-von-mikrorucklern.100954/",
-      "pubDate": "22.12.2026 um 15:18 Uhr",
-      "timestamp": 1797949080.0,
-      "source": "ComputerBase",
-      "summary": "Selbst hohe Bildraten sind kein Garant für ein flüssiges Spielerlebnis. Einzelne aus der Reihe tanzende Frametimes lassen sich mit gängigen Werkzeugen..."
     }
   ],
   "int": [
+    {
+      "title": "My favorite game this year is a timely reminder about the importance of human connection",
+      "link": "https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/",
+      "pubDate": "23.12.2026 um 03:49 Uhr",
+      "timestamp": 1797997780.0,
+      "source": "PCGamer latest",
+      "summary": "Art is an attempt to connect, and I'm thankful I answered Schrödinger's Call."
+    },
+    {
+      "title": "Clint Eastwood Dead at 96",
+      "link": "https://www.ign.com/articles/clint-eastwood-dead-at-96",
+      "pubDate": "23.12.2026 um 01:57 Uhr",
+      "timestamp": 1797991046.0,
+      "source": "IGN All",
+      "summary": "The actor, director, and producer leaves behind a long and legendary legacy."
+    },
+    {
+      "title": "Obsession Star Inde Navarrette Names Outlast and the Wolf Among Us as Her Most-Wanted Video Game Movies — and Luckily, One of Them Is Already Being Made",
+      "link": "https://www.ign.com/articles/obsession-star-inde-navarrette-names-outlast-and-the-wolf-among-us-as-her-most-wanted-video-game-movies-and-luckily-one-of-them-is-already-being-made",
+      "pubDate": "23.12.2026 um 01:06 Uhr",
+      "timestamp": 1797988013.0,
+      "source": "IGN All",
+      "summary": "With so many video games getting the Hollywood treatment lately, Inde Navarrette was asked about the games she’d most like to help bring to the big sc..."
+    },
+    {
+      "title": "Boxing Day: These Gigabyte A16 Gaming Laptops Are Up to $600 Off Now",
+      "link": "https://www.ign.com/articles/boxing-day-gigabyte-a16-gaming-laptops-officeworks-au-deals",
+      "pubDate": "23.12.2026 um 01:02 Uhr",
+      "timestamp": 1797987722.0,
+      "source": "IGN All",
+      "summary": ""
+    },
+    {
+      "title": "5 Most Pointless Marvel Character Deaths in ‘Avengers: Doomsday,’ Ranked From Bad to Worst",
+      "link": "https://www.polygon.com/avengers-doomsday-who-dies-most-pointless-marvel-deaths/",
+      "pubDate": "23.12.2026 um 01:00 Uhr",
+      "timestamp": 1797987618.0,
+      "source": "Polygon.com",
+      "summary": "Many marvel heroes die in Avngers Doomsday. While some deaths were glorious, these five were wasted"
+    },
+    {
+      "title": "GTA 6 is \"a once in a generation title,\" says Fable creator Peter Molyneux: \"I am blown away\"",
+      "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-once-in-a-generation-title-says-fable-creator-peter-molyneux-i-am-blown-away/",
+      "pubDate": "23.12.2026 um 00:49 Uhr",
+      "timestamp": 1797986987.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "\"To make so many systems sing together and a world so fully realised is a massive achievement\""
+    },
+    {
+      "title": "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls",
+      "link": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
+      "pubDate": "23.12.2026 um 00:27 Uhr",
+      "timestamp": 1797985652.0,
+      "source": "PCGamer latest",
+      "summary": "The sort of casual FPS that's become far too rare."
+    },
+    {
+      "title": "The 6 things we want most from GTA 6 Online",
+      "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
+      "pubDate": "23.12.2026 um 00:18 Uhr",
+      "timestamp": 1797985136.0,
+      "source": "PCGamer latest",
+      "summary": "Like proximity chat, proper criminal networks, and absolutely zero flying motorcycles."
+    },
+    {
+      "title": "The Legend of Zelda Movie Appears to Have Used the Same Locations as The Lord of the Rings Films, Based on Shots from the Trailer",
+      "link": "https://www.ign.com/articles/the-legend-of-zelda-movie-appears-to-have-used-the-same-locations-as-the-lord-of-the-rings-films-based-on-shots-from-the-trailer",
+      "pubDate": "22.12.2026 um 23:56 Uhr",
+      "timestamp": 1797983803.0,
+      "source": "IGN All",
+      "summary": "The first trailer for The Legend of Zelda movie has inspired Lord of the Rings fans to analyse it frame by frame, pointing out shared filming location..."
+    },
+    {
+      "title": "Star Wars: Knights of the Old Republic 2 Remake Is 'Likely,' Says Saber CEO",
+      "link": "https://www.ign.com/articles/star-wars-knights-of-the-old-republic-2-remake-is-likely-says-saber-ceo",
+      "pubDate": "22.12.2026 um 23:23 Uhr",
+      "timestamp": 1797981833.0,
+      "source": "IGN All",
+      "summary": "The CEO of Saber Interactive has suggested a remake of Star Wars: Knights of the Old Republic 2 is highly likely."
+    },
     {
       "title": "Tim Sweeney, Whose AI-Forward Company Saw Severe Layoffs In 2026, Warns Developers Of Severe Layoffs If They Don’t Use AI In 2027",
       "link": "https://kotaku.com/tim-sweeney-whose-ai-forward-company-saw-severe-layoffs-in-2026-warns-developers-of-severe-layoffs-if-they-dont-use-ai-in-2027-2001012383",
@@ -153,6 +233,22 @@
       "timestamp": 1797981629.0,
       "source": "Kotaku",
       "summary": "The world’s foremost expert on not laying off employees has some advice"
+    },
+    {
+      "title": "The Baseus 10,000mAh 45W Power Bank With Integrated Apple Watch Charger Drops to $26",
+      "link": "https://www.ign.com/articles/baseus-power-bank-apple-watch-charger-deal-december-2026",
+      "pubDate": "22.12.2026 um 23:10 Uhr",
+      "timestamp": 1797981000.0,
+      "source": "IGN All",
+      "summary": "Charge your iPhone and Apple Watch with one convenient device."
+    },
+    {
+      "title": "Avengers: Secret Wars Will Be the 'End of the Multiverse Saga,' Says Marvel Studios President Kevin Feige",
+      "link": "https://www.ign.com/articles/avengers-secret-wars-will-be-the-end-of-the-multiverse-saga-says-marvel-studios-president-kevin-feige",
+      "pubDate": "22.12.2026 um 22:54 Uhr",
+      "timestamp": 1797980056.0,
+      "source": "IGN All",
+      "summary": "Marvel Studios president Kevin Feige has confirmed that Avengers: Secret Wars will be the end of the MCU's multiverse saga."
     },
     {
       "title": "Avengers: Doomsday Hits $1 Billion But Still Trails Endgame As Audience Scores Tick Downward And Disney Hides The Budget",
@@ -179,116 +275,20 @@
       "summary": "Freshly announced at The Game Awards, these six promising new Steam games are coming from some of gaming's best indie developers."
     },
     {
+      "title": "The Legend of Zelda: Will Link Talk, Ganondorf's Heel Turn, and More of Our Biggest Questions About the 2027 Movie",
+      "link": "https://www.ign.com/articles/legend-of-zelda-will-link-talk-biggest-questions-about-the-2027-movie-ganondorf-benjamin-evan-ainsworth",
+      "pubDate": "22.12.2026 um 22:40 Uhr",
+      "timestamp": 1797979252.0,
+      "source": "IGN All",
+      "summary": "The Legend of Zelda movie trailer is here, and it also happens to be one of our most anticipated films coming in 2027."
+    },
+    {
       "title": "Where to find the ghost cats and pet cemetary in GTA 6",
       "link": "https://www.polygon.com/gta-6-ghost-cat-pet-sematery-cemetary-easter-egg/",
       "pubDate": "22.12.2026 um 22:30 Uhr",
       "timestamp": 1797978628.0,
       "source": "Polygon.com",
       "summary": "GTA 6's ghost cats are part of its Pet Sematary Easter egg. Here's where to find the ghost cats in GTA 6 and what to do at the pet cemetery"
-    },
-    {
-      "title": "GTA 6 players sent an actor death threats because his character is \"very disrespectful\" to Lucia",
-      "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-players-sent-boobie-ikes-actor-hate-messages-and-death-threats-because-his-character-is-very-disrespectful-to-lucia/",
-      "pubDate": "22.12.2026 um 22:08 Uhr",
-      "timestamp": 1797977294.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "\"'Yo, that's my girl'\""
-    },
-    {
-      "title": "Turok Origins: ‘Is It Going To Set The World On Fire? I Don’t Think We Have That Expectation, But We Think It’s Really Good’",
-      "link": "https://kotaku.com/turok-origins-is-it-going-to-set-the-world-on-fire-i-dont-think-we-have-that-expectation-but-we-think-its-really-good-2001012356",
-      "pubDate": "22.12.2026 um 22:00 Uhr",
-      "timestamp": 1797976802.0,
-      "source": "Kotaku",
-      "summary": "Saber Interactive's CEO hypes up the return of a classic, sort of"
-    },
-    {
-      "title": "Avengers: Doomsday Officially Spearheads the MCU’s Biggest Gaming Push Ever",
-      "link": "https://www.polygon.com/avengers-doomsday-mcu-gaming-collabs-fortnite-snap-rivals-monopoly-go/",
-      "pubDate": "22.12.2026 um 21:51 Uhr",
-      "timestamp": 1797976290.0,
-      "source": "Polygon.com",
-      "summary": "Marvel is bringin Avengers: Doomsday to gaming in massive push that invades Fortnite, Marvel Rivals, and more"
-    },
-    {
-      "title": "KOTOR Won’t Be On Game Pass Day One",
-      "link": "https://kotaku.com/kotor-wont-be-on-game-pass-day-one-2001012366",
-      "pubDate": "22.12.2026 um 21:35 Uhr",
-      "timestamp": 1797975315.0,
-      "source": "Kotaku",
-      "summary": "An Xbox trailer stating otherwise seems to have been a mistake"
-    },
-    {
-      "title": "The 11 Best Video Game Hidden Gems of 2026",
-      "link": "https://www.polygon.com/best-gaming-hidden-gems-2026/",
-      "pubDate": "22.12.2026 um 21:30 Uhr",
-      "timestamp": 1797975018.0,
-      "source": "Polygon.com",
-      "summary": "2026 brought us a long list of deep cuts and hidden gems that will keep you playing catch-up well into 2027."
-    },
-    {
-      "title": "The New 2026 Legion 5a 15\" OLED RTX 5070 Gaming Laptop Drops to Just $1,299 at Walmart",
-      "link": "https://www.ign.com/articles/lenovo-legion-5a-gaming-laptop-deal-december-2026",
-      "pubDate": "22.12.2026 um 21:30 Uhr",
-      "timestamp": 1797975000.0,
-      "source": "IGN All",
-      "summary": "Best deal on a Lenovo gaming laptop right now."
-    },
-    {
-      "title": "Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets",
-      "link": "https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets",
-      "pubDate": "22.12.2026 um 21:29 Uhr",
-      "timestamp": 1797974940.0,
-      "source": "Rock Paper Shotgun News",
-      "summary": "There's a particular flavour of the internet that some of the oldheads reading this might be familiar with, but one that will be utterly mysterious to..."
-    },
-    {
-      "title": "Crusader Kings 3 Fans in Open Revolt as Studio Embraces AI",
-      "link": "https://www.polygon.com/crusader-kings-3-ai-use-dlc-fan-outcry/",
-      "pubDate": "22.12.2026 um 21:24 Uhr",
-      "timestamp": 1797974641.0,
-      "source": "Polygon.com",
-      "summary": "Crusader Kings 3 developer Paradox Interactive is getting slammed by players for openly embracing generative AI."
-    },
-    {
-      "title": "The US Government Is Officially Suing Roblox",
-      "link": "https://www.polygon.com/roblox-lawsuit-ftc-child-safety-predators/",
-      "pubDate": "22.12.2026 um 21:20 Uhr",
-      "timestamp": 1797974451.0,
-      "source": "Polygon.com",
-      "summary": "The FTC is suing Roblox over failing to protect children and teens from predators on the service, and deceiving parents about safety."
-    },
-    {
-      "title": "Save up to $350 Off the Sonos Arc Ultra Soundbar During the Sonos Recertified Sale",
-      "link": "https://www.ign.com/articles/sonos-arc-ultra-soundbar-deal-december-2026",
-      "pubDate": "22.12.2026 um 21:15 Uhr",
-      "timestamp": 1797974100.0,
-      "source": "IGN All",
-      "summary": "The speaker is in pristine condition with the exact same warranty as buying new."
-    },
-    {
-      "title": "Lost Ark players, it's time to get ready for the big handover in January",
-      "link": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
-      "pubDate": "22.12.2026 um 21:10 Uhr",
-      "timestamp": 1797973820.0,
-      "source": "PCGamer latest",
-      "summary": "The MMO is changing hands in just a few weeks, and new publisher Smilegate wants everyone to know what to expect."
-    },
-    {
-      "title": "58 Years Later, Captain Kirk's Best Star Trek Quote Is the Greatest Line in Sci-Fi History",
-      "link": "https://www.polygon.com/star-trek-best-captain-kirk-quote-original-series/",
-      "pubDate": "22.12.2026 um 21:04 Uhr",
-      "timestamp": 1797973458.0,
-      "source": "Polygon.com",
-      "summary": "Captain Kirk's speech in 'Return to Tomorrow' says more about what Star Trek stands for than any other line in the original series."
-    },
-    {
-      "title": "Rockstar Explains Why It Brought Back THAT Character in GTA 6's Story",
-      "link": "https://www.ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
-      "pubDate": "22.12.2026 um 21:04 Uhr",
-      "timestamp": 1797973455.0,
-      "source": "IGN All",
-      "summary": "Rockstar Games has shed some light on its decision to bring back a key legacy character in GTA 6."
     }
   ],
   "sim": [
