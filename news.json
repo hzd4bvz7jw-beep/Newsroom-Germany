@@ -1,6 +1,54 @@
 {
   "de": [
     {
+      "title": "Intel-Macs: OpenAI beendet Mitte Januar Support für ChatGPT und Codex",
+      "link": "https://www.computerbase.de/news/apps/intel-macs-openai-beendet-mitte-januar-support-fuer-chatgpt-und-codex.100978/",
+      "pubDate": "24.12.2026 um 17:11 Uhr",
+      "timestamp": 1798128660.0,
+      "source": "ComputerBase",
+      "summary": "OpenAI stellt am 15. Januar 2027 den offiziellen Support für die ChatGPT-Desktop-App und die Codex-Werkzeuge auf Intel-Macs ein. Bestehende Installati..."
+    },
+    {
+      "title": "Capcoms Erfolgsgeheimnis steckt laut Pragmata-Produzent in der Qualitätssicherung",
+      "link": "https://www.eurogamer.de/capcoms-erfolgsgeheimnis-steckt-laut-pragmata-produzent-in-der-qualitatssicherung",
+      "pubDate": "24.12.2026 um 15:55 Uhr",
+      "timestamp": 1798127750.0,
+      "source": "Eurogamer.de News",
+      "summary": "Wer wissen m&ouml;chte, warum Capcom in den vergangenen Jahren mit bemerkenswerter Regelm&auml;&szlig;igkeit gute und vor allem finanziell erfolgreich..."
+    },
+    {
+      "title": "Nintendo übernimmt Mehrheit an PUX – das Unternehmen arbeitete bereits an Pokémon mit",
+      "link": "https://www.eurogamer.de/nintendo-uebernimmt-mehrheit-pux-bilderkennung-pokemon",
+      "pubDate": "24.12.2026 um 14:10 Uhr",
+      "timestamp": 1798121440.0,
+      "source": "Eurogamer.de News",
+      "summary": "Nintendo &uuml;bernimmt die Mehrheit am japanischen Softwareentwickler PUX Corporation. Wie der Videospielkonzern aus Kyoto am heutigen 24. Dezember b..."
+    },
+    {
+      "title": "Path of Exile 2: Großes Update stärkt Arm­brüste, Fallen und Nah­kämpfer",
+      "link": "https://www.computerbase.de/news/gaming/path-of-exile-2-grosses-update-staerkt-armbrueste-fallen-und-nahkaempfer.100977/",
+      "pubDate": "24.12.2026 um 14:49 Uhr",
+      "timestamp": 1798120140.0,
+      "source": "ComputerBase",
+      "summary": "Mit Patch 1.0.1 für Path of Exile 2 sinken die Manakosten einzelner Armbrustfertigkeiten um bis zu 62 Prozent. Wer mehrere Fallen auf einmal wirft, ve..."
+    },
+    {
+      "title": "Path of Exile 2 bufft 4 Waffen und 6 Klassen, nerft eine – macht viele Builds angenehmer zu spielen",
+      "link": "https://mein-mmo.de/path-of-exile-2-patch-1-0-1-patch-notes/",
+      "pubDate": "24.12.2026 um 13:36 Uhr",
+      "timestamp": 1798119374.0,
+      "source": "Mein-MMO",
+      "summary": "Path of Exile 2 hat am 24. Dezember einen neuen Patch erhalten. Hier findet ihr die Patch Notes zu 1.0.1. Der Beitrag Path of Exile 2 bufft 4 Waffen u..."
+    },
+    {
+      "title": "Destiny 2: Bungie bringt vier Kampagnen zurück, um bei den Spielern etwas wiedergutzumachen",
+      "link": "https://www.eurogamer.de/destiny-2-bungie-kampagnen-raids-rueckkehr",
+      "pubDate": "24.12.2026 um 13:36 Uhr",
+      "timestamp": 1798119360.0,
+      "source": "Eurogamer.de News",
+      "summary": "Bungie will mit der R&uuml;ckkehr der einst aus Destiny 2 entfernten Kampagnen und Raids keineswegs die angeschlagene Shooter-Reihe retten. Vielmehr g..."
+    },
+    {
       "title": "Call of Duty: Modern Warfare 4 liegt hinter Zelda – Activision meldet dennoch deutliches Wachstum",
       "link": "https://www.eurogamer.de/call-of-duty-modern-warfare-4-verkaufszahlen-activision",
       "pubDate": "24.12.2026 um 12:57 Uhr",
@@ -95,210 +143,194 @@
       "timestamp": 1798107880.0,
       "source": "Eurogamer.de News",
       "summary": "Der Publishing- und Kommunikationsleiter bei Pocketpair, John Buckley, &auml;u&szlig;erte sich zur Zukunft des Survival-Genres. Seiner Meinung nach be..."
-    },
-    {
-      "title": "GTA 6 – Unsere Karte zeigt 64 Fundorte für versteckte Pakete und Beute",
-      "link": "https://www.playcentral.de/gta-6-versteckte-pakete-fundorte/",
-      "pubDate": "24.12.2026 um 10:22 Uhr",
-      "timestamp": 1798107774.0,
-      "source": "PlayCentral",
-      "summary": "In GTA 6 könnt ihr in Casa Guardia den Tresor ausräumen und trotzdem einen Teil des Geldes liegen lassen. Ein Stockwerk über dem Büro führt eine Leite..."
-    },
-    {
-      "title": "GTA 6 – So öffnet ihr die gelben SCOOP-Container und findet 249 Standorte auf der Karte",
-      "link": "https://www.playcentral.de/gta-6-scoop-container-oeffnen-fundorte/",
-      "pubDate": "24.12.2026 um 10:00 Uhr",
-      "timestamp": 1798106405.0,
-      "source": "PlayCentral",
-      "summary": "Steht ihr in GTA 6 vor einem gelben SCOOP-Container und seht die Meldung „Erfordert Trennschleifer“? Das Werkzeug bekommt ihr in Kapitel 3. Sobald ihr..."
-    },
-    {
-      "title": "Eines der seltensten Spiele für das Nintendo 64 wird für über 13.000 € verkauft und dafür gibt es einen absurden Grund",
-      "link": "https://mein-mmo.de/eines-der-seltensten-spiele-fuer-das-nintendo-64/",
-      "pubDate": "24.12.2026 um 10:00 Uhr",
-      "timestamp": 1798106400.0,
-      "source": "Mein-MMO",
-      "summary": "Ein Spiel für das N64 genießt heute Kultstatus und ist aufgrund einer absurden Situation eines der teuersten Spiele auf Nintendos Plattform. Der Beitr..."
-    },
-    {
-      "title": "Tomb Raider zeigt den Palast des Midas – Neues Gameplay führt Lara zurück nach Griechenland",
-      "link": "https://www.playcentral.de/tomb-raider-legacy-of-atlantis-gameplay-griechenland-midas/",
-      "pubDate": "24.12.2026 um 09:41 Uhr",
-      "timestamp": 1798105287.0,
-      "source": "PlayCentral",
-      "summary": "Wer 1996 in Tomb Raider auf die Hand der Midas-Statue geklettert ist, erinnert sich vermutlich noch an die Folgen. Binnen Sekunden verwandelte sich La..."
-    },
-    {
-      "title": "GTA 6 hat für Digital Foundry die beste Grafik 2026 – Diese neun Spiele lässt Rockstar hinter sich",
-      "link": "https://www.playcentral.de/gta-6-beste-grafik-2026-digital-foundry-top-10/",
-      "pubDate": "24.12.2026 um 09:40 Uhr",
-      "timestamp": 1798105233.0,
-      "source": "PlayCentral",
-      "summary": "GTA 6 setzt sich bei Digital Foundry gegen Gears of War: E-Day und Crimson Desert durch. Die Technikredaktion hat die zehn grafisch beeindruckendsten ..."
-    },
-    {
-      "title": "Lego Die Unglaublichen fliegt mitten im Steam-Sale ohne Vorwarnung aus den Stores",
-      "link": "https://www.eurogamer.de/lego-unglaublichen-steam-stores-entfernt",
-      "pubDate": "24.12.2026 um 09:40 Uhr",
-      "timestamp": 1798105210.0,
-      "source": "Eurogamer.de News",
-      "summary": "Wenn ihr euch in den n&auml;chsten Tagen noch Lego Die Unglaublichen g&ouml;nnen wolltet, guckt ihr jetzt leider in die R&ouml;hre. Mehr"
     }
   ],
   "int": [
     {
-      "title": "Disney’s 23-Minute Mickey Mouse Christmas Special Is a Holiday Comedy Masterpiece",
-      "link": "https://www.polygon.com/duck-the-halls-mickey-mouse-christmas-special/",
-      "pubDate": "24.12.2026 um 13:00 Uhr",
-      "timestamp": 1798117219.0,
-      "source": "Polygon.com",
-      "summary": "The 2016 holiday special Duck the Halls: A Mickey Mouse Christmas Special is a hilarious special to watch on Disney Plus"
-    },
-    {
-      "title": "Fable devs know some players \"just want to break s***\" so they built the RPG \"warts and all\"",
-      "link": "https://www.gamesradar.com/games/rpg/fable-devs-know-some-players-just-want-to-break-s-because-its-inherently-funny-so-they-built-the-rpg-warts-and-all/",
-      "pubDate": "24.12.2026 um 13:00 Uhr",
-      "timestamp": 1798117200.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "Choice is the spice of life, after all"
-    },
-    {
-      "title": "Confusing us all, Joe Russo says Doom ascended to God Emperor Doom status before Avengers: Doomsday",
-      "link": "https://www.gamesradar.com/entertainment/marvel-movies/confusing-us-all-joe-russo-says-victor-von-doom-ascended-to-god-emperor-doom-status-before-the-events-of-avengers-doomsday/",
-      "pubDate": "24.12.2026 um 12:49 Uhr",
-      "timestamp": 1798116545.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "All hail Doom"
-    },
-    {
-      "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
-      "link": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
-      "pubDate": "24.12.2026 um 12:41 Uhr",
-      "timestamp": 1798116070.0,
-      "source": "Eurogamer.net News",
-      "summary": "Quality Assurance workers are often the unsung heroes of game development, but Capcom depends on them - and praises them - for helping release so many..."
-    },
-    {
-      "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
-      "link": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
-      "pubDate": "24.12.2026 um 12:40 Uhr",
-      "timestamp": 1798116010.0,
-      "source": "Eurogamer.net News",
-      "summary": "As 2026 comes to a close, AI-powered malware attacks have taken  two more victims: the Steam Workshop page for indie top-down shooter Brotato, and bel..."
-    },
-    {
-      "title": "Where to Watch the Charlie Brown Christmas Special on Streaming",
-      "link": "https://www.polygon.com/charlie-brown-christmas-special-streaming-where-to-watch/",
-      "pubDate": "24.12.2026 um 12:30 Uhr",
-      "timestamp": 1798115418.0,
-      "source": "Polygon.com",
-      "summary": "A Charlie Brown Christmas and the new 12 Days of Snoopy specials are officially streaming on Apple TV."
-    },
-    {
-      "title": "All the GTA 6 Christmas easter eggs to enjoy this holiday",
-      "link": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-christmas/",
-      "pubDate": "24.12.2026 um 12:05 Uhr",
-      "timestamp": 1798113938.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "There are a few GTA 6 holiday secrets hidden around Leonida, so here's where to find them all"
-    },
-    {
-      "title": "The 4 best new shows and movies streaming this weekend on Netflix and HBO Max (December 25-27)",
-      "link": "https://www.gamesradar.com/entertainment/streaming-services/best-new-shows-movies-streaming-netflix-hbo-max-december-18-21/",
-      "pubDate": "24.12.2026 um 12:04 Uhr",
-      "timestamp": 1798113870.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "Your Christmas streaming watchlist is here"
-    },
-    {
-      "title": "The Best Puzzle Games of 2026 Completely Broke Our Brains",
-      "link": "https://www.polygon.com/best-puzzle-games-of-2026/",
-      "pubDate": "24.12.2026 um 12:00 Uhr",
-      "timestamp": 1798113618.0,
-      "source": "Polygon.com",
-      "summary": "Despite not getting much recognition at The Game Awards, 2026's fantastic slate of puzzle games is worthy of praise."
-    },
-    {
-      "title": "6 board games like The Traitors for the ultimate cloak-and-dagger deception",
-      "link": "https://www.gamesradar.com/games/board-games/6-board-games-like-the-traitors-for-the-ultimate-cloak-and-dagger-deception/",
-      "pubDate": "24.12.2026 um 12:00 Uhr",
-      "timestamp": 1798113600.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "With the show returning in the New Year, our expert has rounded up a handful of board games like The Traitors that let you play out the backstabbing a..."
-    },
-    {
-      "title": "Avengers: Doomsday storyboards reveal cut moment where Bucky and Captain America fought Doom guards",
-      "link": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-storyboards-reveal-scrapped-moment-where-bucky-and-captain-america-fought-dooms-guards-with-swords/",
-      "pubDate": "24.12.2026 um 11:45 Uhr",
-      "timestamp": 1798112749.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "En garde"
-    },
-    {
-      "title": "Tokyo’s Many Gaming Christmas Lights Are Cool, But Exist For A Reason",
-      "link": "https://kotaku.com/tokyos-many-gaming-christmas-lights-are-cool-but-exist-for-a-reason-2001012919",
-      "pubDate": "24.12.2026 um 11:30 Uhr",
-      "timestamp": 1798111842.0,
-      "source": "Kotaku",
-      "summary": "A visit to Japan's special gaming illuminations, and the reasons they're an increasingly-common sight every winter"
-    },
-    {
-      "title": "5 Perfect ‘Peanuts’ Comics That Capture the Excitement of Christmas Eve",
-      "link": "https://www.polygon.com/best-peanuts-christmas-eve-comics/",
-      "pubDate": "24.12.2026 um 11:01 Uhr",
-      "timestamp": 1798110079.0,
-      "source": "Polygon.com",
-      "summary": "Christmas is a big deal for Charles Schulz’s Peanuts charcters, and that’s also true for Chistmas Eve. Here are 5 comics that capture that excitment."
-    },
-    {
-      "title": "Every Harry Potter Movie, Ranked",
-      "link": "https://www.polygon.com/harry-potter-movies-ranked/",
-      "pubDate": "24.12.2026 um 10:57 Uhr",
-      "timestamp": 1798109838.0,
-      "source": "Polygon.com",
-      "summary": "Eight movies, 25 years of arguments and one clear winner. Here's every Harry Potter movie ranked, from Sorcerer's Stone to Deathly Hallows"
-    },
-    {
-      "title": "The Russos reveal what Doom’s experiment was for in Avengers: Doomsday",
-      "link": "https://www.gamesradar.com/entertainment/marvel-movies/the-russos-reveal-what-dooms-experiment-was-for-in-avengers-doomsday-and-it-explains-why-he-took-so-many-risks/",
-      "pubDate": "24.12.2026 um 10:45 Uhr",
-      "timestamp": 1798109132.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "Doom was using his intellect for good"
-    },
-    {
-      "title": "Valve is terrorising its own MOBA with game-breaking items",
-      "link": "https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/",
-      "pubDate": "24.12.2026 um 10:39 Uhr",
-      "timestamp": 1798108751.0,
+      "title": "Fortnite players get another $48 million in refunds from the US government",
+      "link": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+      "pubDate": "24.12.2026 um 19:33 Uhr",
+      "timestamp": 1798140784.0,
       "source": "PCGamer latest",
-      "summary": "The naughty elves have run amok in Deadlock."
+      "summary": "The payout is the latest round of refunds to emerge from Epic's settlement with the FTC over COPPA violations and \"dark patterns.\""
     },
     {
-      "title": "Final Fantasy 7 Revelation lead is on his 51st playthrough of the JRPG before it's even out",
-      "link": "https://www.gamesradar.com/games/final-fantasy/final-fantasy-7-revelation-director-is-now-on-his-51st-playthrough-of-the-jrpg-but-hes-only-completed-the-original-4-or-5-times/",
-      "pubDate": "24.12.2026 um 10:19 Uhr",
-      "timestamp": 1798107548.0,
+      "title": "What time are the Infinite Hours in Fortnite Infinite Season 1?",
+      "link": "https://www.polygon.com/fortnite-infinite-season-1-hours-start-time/",
+      "pubDate": "24.12.2026 um 19:25 Uhr",
+      "timestamp": 1798140313.0,
+      "source": "Polygon.com",
+      "summary": "Infinite Hours grant you higher odds at finding certain sprites in Fortnite Infinite Season 1. Here's what time they start in your time zone."
+    },
+    {
+      "title": "Is Die Hard a Christmas Movie? Streaming News",
+      "link": "https://www.polygon.com/bruce-willis-action-film-die-hard-leaving-hulu/",
+      "pubDate": "24.12.2026 um 19:19 Uhr",
+      "timestamp": 1798139958.0,
+      "source": "Polygon.com",
+      "summary": "He's definitely not ordering a pizza"
+    },
+    {
+      "title": "Everything We Loved In 2026 (That Wasn’t A Video Game)",
+      "link": "https://kotaku.com/everything-we-loved-in-2026-that-wasnt-video-games-2001013011",
+      "pubDate": "24.12.2026 um 19:00 Uhr",
+      "timestamp": 1798138808.0,
+      "source": "Kotaku",
+      "summary": "Film, music, TV, literature, and kitchen gadgets! We didn't just spend all year playing games, you know"
+    },
+    {
+      "title": "Of all the GTA 6 details, throwing dog poop at NPCs is one Rockstar boss Rob Nelson's favorites",
+      "link": "https://www.gamesradar.com/games/grand-theft-auto/despite-all-of-gta-6s-details-throwing-dog-poop-at-npcs-is-one-rockstar-boss-rob-nelsons-favorites/",
+      "pubDate": "24.12.2026 um 19:00 Uhr",
+      "timestamp": 1798138800.0,
       "source": "Latest from GamesRadar+",
-      "summary": "He wants to get the trilogy-ender right"
+      "summary": "\"You can do this thing with dog s***\""
     },
     {
-      "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
-      "link": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
-      "pubDate": "24.12.2026 um 10:00 Uhr",
-      "timestamp": 1798106450.0,
-      "source": "Eurogamer.net News",
-      "summary": "Pearl Abyss's CEO Heo Jin-young has announced its next project will be another MMO set in the Desert franchise. This comes after the smash success of ..."
+      "title": "Save 20% on Select eGift Cards for the Perfect Last-Minute Gift",
+      "link": "https://www.ign.com/articles/egift-card-deals-december-2026",
+      "pubDate": "24.12.2026 um 18:40 Uhr",
+      "timestamp": 1798137600.0,
+      "source": "IGN All",
+      "summary": "Wrap up your holiday shopping with gift card deals from DoorDash, Starbucks, Fandango, Nintendo, and more."
+    },
+    {
+      "title": "Overwatch Had Its Boldest Year in 2026 — Its Creators Explain How",
+      "link": "https://www.polygon.com/overwatch-2026-blizzard-interview-aaron-keller-alec-dawson/",
+      "pubDate": "24.12.2026 um 18:31 Uhr",
+      "timestamp": 1798137079.0,
+      "source": "Polygon.com",
+      "summary": "2026 was a radical year of change for Blizzard Entertainment's Overwatch. Game directors Aaron Keller and Alec Dawson explain how it happened."
+    },
+    {
+      "title": "Fable Makes Divorce So Expensive That You Probably Won't Be Able To Marry Every NPC You Come Across",
+      "link": "https://www.ign.com/articles/fable-cant-marry-every-npc-divorce",
+      "pubDate": "24.12.2026 um 18:26 Uhr",
+      "timestamp": 1798136772.0,
+      "source": "IGN All",
+      "summary": "You can still marry whoever you want in Fable, but if they divorce you, they're taking half your money."
+    },
+    {
+      "title": "Save 50% Off a 1-Year Paramount+ Premium (Ad-Free) Subscription With This Limited Time Coupon Code",
+      "link": "https://www.ign.com/articles/paramount-plus-subscription-deal-december-2026",
+      "pubDate": "24.12.2026 um 18:15 Uhr",
+      "timestamp": 1798136100.0,
+      "source": "IGN All",
+      "summary": "Catch up on the complete first season of Avatar: Seven Havens."
+    },
+    {
+      "title": "The Crunchyroll Year End Sale Gives You Ad-Free Access to Hundreds of Animes Starting at $4/Month",
+      "link": "https://www.ign.com/articles/crunchyroll-year-end-sale-2026",
+      "pubDate": "24.12.2026 um 18:15 Uhr",
+      "timestamp": 1798136100.0,
+      "source": "IGN All",
+      "summary": "Just in time for the Winter 2027 simulcasts."
+    },
+    {
+      "title": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
+      "link": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
+      "pubDate": "24.12.2026 um 18:03 Uhr",
+      "timestamp": 1798135413.0,
+      "source": "PCGamer latest",
+      "summary": "A staggering achievement in the loot-driven genre that feels years ahead of its contemporaries."
+    },
+    {
+      "title": "GTA San Andreas technical director: \"We were just trying to stay ahead of the pack\"",
+      "link": "https://www.gamesradar.com/games/grand-theft-auto/quote-of-the-day-from-gta-san-andreas-technical-director-we-were-just-trying-to-stay-ahead-of-the-pack/",
+      "pubDate": "24.12.2026 um 18:00 Uhr",
+      "timestamp": 1798135200.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "Obbe Vermeij doesn't think Rockstar was an industry leader in the early '00s"
+    },
+    {
+      "title": "\"The genre shifted, but the ambition didn't\": Crimson Desert's MMORPG to \"everything game\" evolution",
+      "link": "https://www.gamesradar.com/games/action-rpg/the-genre-shifted-but-the-ambition-didnt-how-crimson-desert-evolved-from-mmorpg-prequel-to-award-winning-everything-game/",
+      "pubDate": "24.12.2026 um 18:00 Uhr",
+      "timestamp": 1798135200.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "Year in Review 2026 | Pearl Abyss marking director William Powers on genre-defying scope and why feature creep itself can be a feature"
+    },
+    {
+      "title": "Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb",
+      "link": "https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb/",
+      "pubDate": "24.12.2026 um 18:00 Uhr",
+      "timestamp": 1798135200.0,
+      "source": "PCGamer latest",
+      "summary": "Scrib that one doon."
+    },
+    {
+      "title": "The New 2026 Legion 5a 15\" OLED RTX 5070 Gaming Laptop Drops to Just $1,299 at Walmart",
+      "link": "https://www.ign.com/articles/lenovo-legion-5a-gaming-laptop-deal-december-2026",
+      "pubDate": "24.12.2026 um 17:55 Uhr",
+      "timestamp": 1798134900.0,
+      "source": "IGN All",
+      "summary": "Best deal on a Lenovo gaming laptop right now."
+    },
+    {
+      "title": "Better Than Black Friday: The Audible Holiday Sale Now Gives You 4 Months of Paid Membership for $0.99/mo",
+      "link": "https://www.ign.com/articles/audible-holiday-sale-2026",
+      "pubDate": "24.12.2026 um 17:50 Uhr",
+      "timestamp": 1798134600.0,
+      "source": "IGN All",
+      "summary": "Also get $20 in bonus Audible credit good for your next audiobook purchase."
+    },
+    {
+      "title": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
+      "link": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/",
+      "pubDate": "24.12.2026 um 17:36 Uhr",
+      "timestamp": 1798133797.0,
+      "source": "PCGamer latest",
+      "summary": "The ruling also forbids Meta from using recordings of citizens in the country to train AI."
+    },
+    {
+      "title": "When HBO's New Harry Potter Series Officially Arrives on Christmas Day",
+      "link": "https://www.polygon.com/harry-potter-tv-series-hbo-release-date-time/",
+      "pubDate": "24.12.2026 um 17:30 Uhr",
+      "timestamp": 1798133418.0,
+      "source": "Polygon.com",
+      "summary": "Harry Potter and the Philosopher's Stone, season 1 of HBO's new Harry Potter TV series, officially releases on Christmas Day. Here's when to watch."
     }
   ],
   "sim": [
+    {
+      "title": "Gran Turismo 7 Online Time Trial: The 12Cs of Christmas",
+      "link": "https://www.gtplanet.net/gran-turismo-7-online-time-trial-the-12cs-of-christmas-20261224/",
+      "pubDate": "24.12.2026 um 19:30 Uhr",
+      "timestamp": 1798140602.0,
+      "source": "GTPlanet",
+      "summary": "The McLaren MP4-12C '10 heads to Circuit Gilles-Villeneuve in this week's GT7 Online Time Trial, one of five time trials running in the game over Chri..."
+    },
+    {
+      "title": "Gran Turismo 7 Weekly Challenges: All I Want Ford Christmas Is You",
+      "link": "https://www.gtplanet.net/gran-turismo-7-weekly-challenges-all-i-want-ford-christmas-is-you-20261224/",
+      "pubDate": "24.12.2026 um 19:10 Uhr",
+      "timestamp": 1798139455.0,
+      "source": "GTPlanet",
+      "summary": "This week's Gran Turismo 7 Weekly Challenges go live on Christmas Day with a Ford Mustang Gr..."
+    },
+    {
+      "title": "iRacing Career Mode // Sports Car Ladder",
+      "link": "https://www.iracing.com/iracing-career-mode-sports-car-ladder/",
+      "pubDate": "24.12.2026 um 18:00 Uhr",
+      "timestamp": 1798135214.0,
+      "source": "iRacing.com",
+      "summary": "iRacing’s Career Mode is available now! It’s the ultimate sim racing experience, featuring multiple full games’ worth of racing journeys as you fight ..."
+    },
+    {
+      "title": "Why BMW is doubling down on the Gran Turismo World Series",
+      "link": "https://traxion.gg/why-bmw-is-doubling-down-on-the-gran-turismo-world-series/",
+      "pubDate": "24.12.2026 um 14:06 Uhr",
+      "timestamp": 1798121185.0,
+      "source": "Traxion.GG",
+      "summary": "BMW won’t ‘just’ become a Gran Turismo World Series partner. It is offering a reward for the top qualifier and hopes to see its latest GT3 car in Gran..."
+    },
     {
       "title": "Every racing game releasing in 2027",
       "link": "https://traxion.gg/every-racing-game-releasing-in-2027/",
       "pubDate": "24.12.2026 um 06:00 Uhr",
       "timestamp": 1798092000.0,
       "source": "Traxion.GG",
-      "summary": "2027 promises to be another stacked year for racing, driving and simulation fans, so here&#8217;s a preview of what to expect. Confirmed Let’s begin w..."
+      "summary": "There's plenty to look forward to for racing games in 2027, and the existing sim racing platforms have several interesting updates too. The post Every..."
     },
     {
       "title": "Gran Turismo 7 Is Giving Every Player a Free Ferrari for Christmas",
@@ -397,44 +429,12 @@
       "summary": "Playing ‘spot the difference’ with this almost identical arcade sequel from 1994. The post Ridge Racer 2 Arcade Archives review: Small but welcome imp..."
     },
     {
-      "title": "Japanese Drift Master to receive demon-infested combat spin-off",
-      "link": "https://traxion.gg/japanese-drift-master-to-receive-demon-infested-combat-spin-off/",
-      "pubDate": "21.12.2026 um 07:00 Uhr",
-      "timestamp": 1797836400.0,
-      "source": "Traxion.GG",
-      "summary": "JDM: Ph4ntom Driver turns the open-world racing game into a spirit-infested brawler. The post Japanese Drift Master to receive demon-infested combat s..."
-    },
-    {
       "title": "iRacing Career Mode // Touring Car Ladder",
       "link": "https://www.iracing.com/iracing-career-mode-touring-car-ladder/",
       "pubDate": "19.12.2026 um 18:00 Uhr",
       "timestamp": 1797703225.0,
       "source": "iRacing.com",
       "summary": "iRacing’s Career Mode is available now! It’s the ultimate sim racing experience, featuring multiple full games’ worth of racing journeys as you fight ..."
-    },
-    {
-      "title": "Fanatec’s PlayStation Wheels Are at the Lowest Prices We’ve Seen All Year",
-      "link": "https://www.gtplanet.net/fanatecs-playstation-wheels-are-at-the-lowest-prices-weve-seen-all-year-20261218/",
-      "pubDate": "18.12.2026 um 23:00 Uhr",
-      "timestamp": 1797634852.0,
-      "source": "GTPlanet",
-      "summary": "Fanatec has added the Gran Turismo DD Pro Wheel Base to its Boxing Week sale at $499..."
-    },
-    {
-      "title": "Gran Turismo 7 Online Time Trial: It’s Beginning to Look a Lago Like Christmas",
-      "link": "https://www.gtplanet.net/gran-turismo-7-online-time-trial-its-beginning-to-look-a-lago-like-christmas-20261217/",
-      "pubDate": "17.12.2026 um 19:35 Uhr",
-      "timestamp": 1797536159.0,
-      "source": "GTPlanet",
-      "summary": "The Nissan GT-R GT500 '99 heads to Lago Maggiore in this week's GT7 Online Time Trial, one of five events now running in the game's Online Trials menu..."
-    },
-    {
-      "title": "Gran Turismo 7 Weekly Challenges: Rockin’ Around the Autumn Ring",
-      "link": "https://www.gtplanet.net/gran-turismo-7-weekly-challenges-rockin-around-the-autumn-ring-20261217/",
-      "pubDate": "17.12.2026 um 19:09 Uhr",
-      "timestamp": 1797534576.0,
-      "source": "GTPlanet",
-      "summary": "Autumn Ring appears twice in this week's Gran Turismo 7 Weekly Challenges, with a Japanese FR Special Event on the reverse layout and a 140,000cr Worl..."
     }
   ]
 }
