@@ -1,6 +1,30 @@
 {
   "de": [
     {
+      "title": "Streit mit Epic Games: Apple weist Vorwürfe zu zu­rück­gehaltenen Dokumenten zurück",
+      "link": "https://www.computerbase.de/news/wirtschaft/streit-mit-epic-games-apple-weist-vorwuerfe-zu-zurueckgehaltenen-dokumenten-zurueck.100972/",
+      "pubDate": "24.12.2026 um 06:30 Uhr",
+      "timestamp": 1798090200.0,
+      "source": "ComputerBase",
+      "summary": "Im Streit um Provisionen für externe Zahlungen weist Apple den Vorwurf von Epic Games zurück, mindestens 390 Dokumente zu Unrecht zurückgehalten zu ha..."
+    },
+    {
+      "title": "Reality Redemption: Nach 3 Jahren ist das Fan-Remaster von Red Dead Redemption fertig",
+      "link": "https://www.computerbase.de/news/gaming/reality-redemption-nach-3-jahren-ist-das-fan-remaster-von-red-dead-redemption-fertig.100970/",
+      "pubDate": "24.12.2026 um 06:00 Uhr",
+      "timestamp": 1798088400.0,
+      "source": "ComputerBase",
+      "summary": "14 Jahre mussten sich PC-Spieler bis zur Portierung von Red Dead Redemption gedulden. Schon vor deren Veröffentlichung hatte sich der Modder BadassBab..."
+    },
+    {
+      "title": "WoW Forever schafft etwas, das kein anderes WoW bisher konnte",
+      "link": "https://mein-mmo.de/wow-forever-schafft-wirtschaft-kein-anderes-wow/",
+      "pubDate": "24.12.2026 um 04:30 Uhr",
+      "timestamp": 1798086600.0,
+      "source": "Mein-MMO",
+      "summary": "Auch nach fast zwei Monaten schafft es WoW Forever, eine stabile Wirtschaft zu haben. Ungewöhnlich, denn das ist sonst anders. Der Beitrag WoW Forever..."
+    },
+    {
       "title": "Japanische Banken blockieren Steam-Einnahmen von Indie-Entwicklern – Steuern müssen sie trotzdem zahlen",
       "link": "https://www.eurogamer.de/steam-japan-banken-blockieren-einnahmen-indie-entwickler-debanking",
       "pubDate": "23.12.2026 um 16:18 Uhr",
@@ -119,33 +143,81 @@
       "timestamp": 1798032320.0,
       "source": "Eurogamer.de News",
       "summary": "PlatinumGames legt die Entwicklung des Superheldenspiels Project G.G. vorerst auf Eis. Das Studio hatte den Titel schon 2020 angek&uuml;ndigt &ndash; ..."
-    },
-    {
-      "title": "Resident Evil Requiem: Capcom verrät neue Details zum Story-DLC und gibt einen wichtigen Tipp",
-      "link": "https://www.playcentral.de/resident-evil-requiem-details-story-dlc-tipp/",
-      "pubDate": "23.12.2026 um 13:23 Uhr",
-      "timestamp": 1798032229.0,
-      "source": "PlayCentral",
-      "summary": "Mit „Echoes of Spencer“ erhält Resident Evil Requiem im kommenden Jahr eine umfangreiche Story-Erweiterung. Statt auf einen der etablierten Serienheld..."
-    },
-    {
-      "title": "TCL P80 Ultra im Test: Ein mattes OLED-Display zum Bruchteil eines iPhone Duo",
-      "link": "https://www.computerbase.de/artikel/smartphones/tcl-p80-ultra-test.100814/",
-      "pubDate": "23.12.2026 um 14:00 Uhr",
-      "timestamp": 1798030800.0,
-      "source": "ComputerBase",
-      "summary": "Ein mattes OLED-Display ging zuletzt vor allem aufgrund des iPhone Duo durch die Medien. Über einen wahlweise matten Bildschirm verfügten davor in ers..."
-    },
-    {
-      "title": "„Was, wenn ich diesem Typen das Spiel klaue?“ – Streamer xQc spielt Steam-Demo, macht direkt danach live einen KI-Klon",
-      "link": "https://mein-mmo.de/xqc-kopiert-steam-demo-mit-ki-im-livestream/",
-      "pubDate": "23.12.2026 um 13:00 Uhr",
-      "timestamp": 1798030800.0,
-      "source": "Mein-MMO",
-      "summary": "Ein Solo-Entwickler sieht mit an, wie der Streamer xQc seine Demo auf Steam in kürzester Zeit live mit KI nachbaut. Der Beitrag „Was, wenn ich diesem ..."
     }
   ],
   "int": [
+    {
+      "title": "Dwayne Johnson’s Jumanji Movies Are Better Than Robin Williams’ — and It’s Not Even Close",
+      "link": "https://www.polygon.com/best-jumanji-movies-dwayne-johnson-the-rock-vs-robin-williams/",
+      "pubDate": "24.12.2026 um 03:30 Uhr",
+      "timestamp": 1798083017.0,
+      "source": "Polygon.com",
+      "summary": "The reboot of Jumanji starring Dwayne Johnson, Kevin Hart, Karen Gillan, and Jack Black are way better than the Robin Williams original"
+    },
+    {
+      "title": "Sonic the Hedgehog Is Officially Being Cut from Streaming in December",
+      "link": "https://www.polygon.com/sonic-the-hedgehog-streaming-paramount-plus-december-2026/",
+      "pubDate": "24.12.2026 um 03:10 Uhr",
+      "timestamp": 1798081817.0,
+      "source": "Polygon.com",
+      "summary": "Sonic the Hedgehog is leaving Paramount Plus in December. Catch the original before Sonic the Hedgehog 4 arrives in theaters in March 2027."
+    },
+    {
+      "title": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
+      "link": "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/",
+      "pubDate": "24.12.2026 um 01:58 Uhr",
+      "timestamp": 1798077528.0,
+      "source": "PCGamer latest",
+      "summary": "This is my boomstick. No, trust me."
+    },
+    {
+      "title": "27 Years Since its Launch, LEGO Racers Just Got New Tracks",
+      "link": "https://www.ign.com/articles/27-years-since-its-launch-lego-racers-just-got-new-tracks",
+      "pubDate": "24.12.2026 um 01:35 Uhr",
+      "timestamp": 1798076101.0,
+      "source": "IGN All",
+      "summary": "Fan-made modern recreation of LEGO Racers partners with original developers, using source material from the original development."
+    },
+    {
+      "title": "GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar",
+      "link": "https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital/",
+      "pubDate": "24.12.2026 um 01:00 Uhr",
+      "timestamp": 1798074017.0,
+      "source": "Polygon.com",
+      "summary": "Volvy's Adventure: Reslimed started as a Devolver Digital joke tweet that went head to head with Grand Theft Auto 6's historic release date."
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Ends With an Overlooked Mystery About Steve Rogers",
+      "link": "https://www.polygon.com/avengers-doomsday-ending-steve-rogers-mjolnir-worthy/",
+      "pubDate": "24.12.2026 um 01:00 Uhr",
+      "timestamp": 1798074017.0,
+      "source": "Polygon.com",
+      "summary": "In Avengers: Doomsday, Steve Rogers loses the ability to wield Thor’s hammer, Mjolnir. Let's explore what's really happening."
+    },
+    {
+      "title": "Pazuzu, King Of The Wind Demons’ Head Found In Luggage, So It’s Definitely The End Times",
+      "link": "https://kotaku.com/ancient-wind-demon-head-pazuzu-found-in-luggage-end-times-2001013091",
+      "pubDate": "24.12.2026 um 00:58 Uhr",
+      "timestamp": 1798073918.0,
+      "source": "Kotaku",
+      "summary": "Make your peace, for dark times are coming"
+    },
+    {
+      "title": "Jurassic Park: Survival \"has to blow people away,\" says Saber boss, but \"it's taken a long time\"",
+      "link": "https://www.gamesradar.com/games/survival-horror/jurassic-park-survival-has-to-blow-people-away-says-saber-boss-and-although-its-taken-a-long-time-the-devs-now-feel-really-really-good-about-where-were-going/",
+      "pubDate": "24.12.2026 um 00:39 Uhr",
+      "timestamp": 1798072784.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "It's been about \"making sure that whatever we did had a zero chance—or a low chance—of disappointing anybody\""
+    },
+    {
+      "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
+      "link": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
+      "pubDate": "23.12.2026 um 23:59 Uhr",
+      "timestamp": 1798070370.0,
+      "source": "PCGamer latest",
+      "summary": "It had 87% positive user reviews, so it was probably one of the good ones."
+    },
     {
       "title": "Valve Surprises Deadlock Players With 67 Christmas-Themed Items That Destroy The Game’s Ranked Mode",
       "link": "https://kotaku.com/valve-surprises-deadlock-players-with-67-christmas-themed-items-that-destroy-the-games-ranked-mode-2001013066",
@@ -153,6 +225,22 @@
       "timestamp": 1798068652.0,
       "source": "Kotaku",
       "summary": "Merry asbestos-induced Christmas to everybody (except ranked players)"
+    },
+    {
+      "title": "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing?",
+      "link": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
+      "pubDate": "23.12.2026 um 23:15 Uhr",
+      "timestamp": 1798067734.0,
+      "source": "IGN All",
+      "summary": "Call of Duty sales appear to be down and fans seem to be checked out. Are we witnessing the fall of a gaming empire?"
+    },
+    {
+      "title": "5 Ways GTA 6 Out-Horizons Forza (and One Important Way it Doesn’t)",
+      "link": "https://www.ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt",
+      "pubDate": "23.12.2026 um 22:49 Uhr",
+      "timestamp": 1798066193.0,
+      "source": "IGN All",
+      "summary": "How GTA 6 puts the auto in Grand Theft Auto better than any other game in the series."
     },
     {
       "title": "Survival games are in their \"third generation,\" Palworld lead says, predicting \"soft-MMO\" co-op wave",
@@ -201,94 +289,6 @@
       "timestamp": 1798061429.0,
       "source": "Polygon.com",
       "summary": "From Boba Fett to Judge Dredd, these five iconic pop culture characters drew inspiration from Clint Eastwood."
-    },
-    {
-      "title": "Steam review study finds players reject gen AI that misses \"what players need\"",
-      "link": "https://www.gamesradar.com/games/steam-review-study-finds-players-reject-gen-ai-focused-on-what-it-can-automate-rather-than-on-what-players-need-and-are-quick-to-call-out-slop/",
-      "pubDate": "23.12.2026 um 21:24 Uhr",
-      "timestamp": 1798061045.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "The study singles out \"what makes development cheaper\""
-    },
-    {
-      "title": "How is Capcom releasing so many hit games? Pragmata producer shares one secret weapon",
-      "link": "https://www.gamesradar.com/games/action/how-is-capcom-releasing-so-many-hit-games-pragmata-producer-says-one-secret-weapon-is-one-of-the-most-underrated-parts-of-game-dev/",
-      "pubDate": "23.12.2026 um 21:14 Uhr",
-      "timestamp": 1798060467.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "Pragmata developer provides insight into Capcom's production process"
-    },
-    {
-      "title": "5 Huge Marvel Moments ‘Avengers: Doomsday’ Never Bothered to Show Us",
-      "link": "https://www.polygon.com/avengers-doomsday-offscreen-moments/",
-      "pubDate": "23.12.2026 um 21:01 Uhr",
-      "timestamp": 1798059677.0,
-      "source": "Polygon.com",
-      "summary": "Avengers: Doomsday featured many offscreen developments that we should have seen in the movie. These are the top five"
-    },
-    {
-      "title": "Subnautica 2 is \"deeply uncomfortable\" on purpose, even if the horror comes naturally",
-      "link": "https://www.gamesradar.com/games/survival/subnautica-2-is-deeply-uncomfortable-on-purpose-even-if-the-horror-comes-naturally/",
-      "pubDate": "23.12.2026 um 21:00 Uhr",
-      "timestamp": 1798059600.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "Year in Review 2026 | Creative director Anthony Gallegos outlines what makes Subnautica 2 work and how Unknown Worlds crafts that experience"
-    },
-    {
-      "title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
-      "link": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
-      "pubDate": "23.12.2026 um 20:58 Uhr",
-      "timestamp": 1798059480.0,
-      "source": "Eurogamer.net News",
-      "summary": "To make amends for anyone who had to suffer through two long games worth of Chadley - the Final Fantasy 7 Remake trilogy's android intern, who absolut..."
-    },
-    {
-      "title": "For the Next WoW Raid, Team Liquid Raid Leader Describes How He's Using AI to Prepare for the Race to World First",
-      "link": "https://www.ign.com/articles/five-time-race-to-world-first-champion-details-how-hes-using-ai-for-wow-raiding",
-      "pubDate": "23.12.2026 um 20:56 Uhr",
-      "timestamp": 1798059382.0,
-      "source": "IGN All",
-      "summary": "Even though Blizzard has delayed World of Warcraft Midnight's final season, the best guilds in the world are actively preparing for the Race to World ..."
-    },
-    {
-      "title": "Valve Forced To Take Beloved Indie Roguelike’s Steam Workshop Offline After It’s Flooded With AI-Generated Malware Mods",
-      "link": "https://kotaku.com/valve-forced-to-take-beloved-indie-roguelikes-steam-workshop-offline-after-its-flooded-with-ai-generated-malware-mods-2001012992",
-      "pubDate": "23.12.2026 um 20:52 Uhr",
-      "timestamp": 1798059127.0,
-      "source": "Kotaku",
-      "summary": "Steam's slop problem, which now apparently includes malware, is only getting worse"
-    },
-    {
-      "title": "GTA 6's Lucia and Travis Scott Just Gave Fans a Taste of a GTA Movie",
-      "link": "https://www.polygon.com/gta-6-travis-scott-burn-this-shit-down-full-music-video-mv-manni-perez-lucia/",
-      "pubDate": "23.12.2026 um 20:47 Uhr",
-      "timestamp": 1798058847.0,
-      "source": "Polygon.com",
-      "summary": "Manni Perez assumes the role of GTA 6's Lucia for the ‘Burn This Shit Down’ MV"
-    },
-    {
-      "title": "No, You Probably Won’t Get to Play as Chris Redfield in Resident Evil Requiem’s Echoes of Spencer DLC",
-      "link": "https://www.ign.com/articles/no-you-probably-wont-get-to-play-as-chris-redfield-in-resident-evil-requiems-echoes-of-spencer-dlc",
-      "pubDate": "23.12.2026 um 20:45 Uhr",
-      "timestamp": 1798058725.0,
-      "source": "IGN All",
-      "summary": "Speaking with Karim Chaoui, senior brand marketing manager at Capcom, producer Masato Kumazawa explained why the team chose to introduce a new charact..."
-    },
-    {
-      "title": "Lucia Actress Manni L. Perez Reprises GTA 6 Role in Newly Released Travis Scott Music Video",
-      "link": "https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video",
-      "pubDate": "23.12.2026 um 20:40 Uhr",
-      "timestamp": 1798058443.0,
-      "source": "IGN All",
-      "summary": "Lucia actress Manni L. Perez has reprised her GTA 6 role in a newly released music video of Travis Scott's \"Burn This S**t Down.\""
-    },
-    {
-      "title": "The Lord of the Rings Officially Heads to Fortnite in New Year's Event",
-      "link": "https://www.polygon.com/fortnite-lord-of-the-rings-lotr-release-date-leak/",
-      "pubDate": "23.12.2026 um 20:39 Uhr",
-      "timestamp": 1798058352.0,
-      "source": "Polygon.com",
-      "summary": "Leakers have dug into Fortnite game files and uncovered that the Lord of the Rings collab will begin with the New Year’s countdown."
     }
   ],
   "sim": [
