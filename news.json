@@ -1,6 +1,14 @@
 {
   "de": [
     {
+      "title": "Ich bin mit Lenkrad und Pedalen auf virtuellen Rennstrecken gefahren, dabei saß ich noch nie am Steuer eines echten Autos",
+      "link": "https://mein-mmo.de/dariusz-lenkrad-kolumne/",
+      "pubDate": "28.12.2026 um 19:00 Uhr",
+      "timestamp": 1798484400.0,
+      "source": "Mein-MMO",
+      "summary": "MeinMMO-Redakteur Dariusz wollte wissen, wie es sich anfühlt, Rennspiele mit einem Lenkrad und Pedalen zu spielen, wenn man keinen Führerschein hat – ..."
+    },
+    {
       "title": "Nintendo Switch 2 & Switch: Pokémon Pokopia und Rhythm Heaven Groove sind Japans Top-Downloads 2026",
       "link": "https://www.eurogamer.de/nintendo-switch-download-charts-japan-2026",
       "pubDate": "28.12.2026 um 18:31 Uhr",
@@ -17,7 +25,7 @@
       "summary": "Eine Sicherheitslücke in einem WLAN-Treiber von MediaTek ermöglicht es Angreifern, betroffene Router in Funkreichweite ohne Netzwerkzugriff zu überneh..."
     },
     {
-      "title": "1-Euro-ESP32-C3: Forscher machen WLAN-Chip zum Entfernungs­messer",
+      "title": "Entfernungsmessung per WLAN: 1-Euro-Chip liefert auf 1,5 Nanosekunden genaue Zeitstempel",
       "link": "https://www.computerbase.de/news/smart-home/1-euro-esp32-c3-forscher-machen-wlan-chip-zum-entfernungsmesser.101004/",
       "pubDate": "28.12.2026 um 18:46 Uhr",
       "timestamp": 1798479960.0,
@@ -135,163 +143,179 @@
       "timestamp": 1798463160.0,
       "source": "ComputerBase",
       "summary": "Anthropic soll in Claude Desktop bei einem Teil der Nutzer unbemerkt umfangreiche Systemabfragen durchgeführt haben. Dabei soll das Modul Umber Finch ..."
-    },
-    {
-      "title": "ARC Raiders bekommt einen neuen Boss-Gegner, vor dem ihr in keiner Deckung sicher seid – aber deutsche Spieler dürfen nicht gegen ihn kämpfen",
-      "link": "https://mein-mmo.de/arc-raiders-neuer-boss-aber-nicht-fuer-alle-spieler/",
-      "pubDate": "28.12.2026 um 13:00 Uhr",
-      "timestamp": 1798462824.0,
-      "source": "Mein-MMO",
-      "summary": "In ARC Raiders wird es bald einen neuen, mächtigen Gegner mit Feuer-Attacken geben, den deutsche Spieler wohl nie zu Gesicht bekommen. Der Beitrag ARC..."
     }
   ],
   "int": [
     {
-      "title": "KOTOR 2 lead calls the Star Wars RPG's release \"miserable\" because it was \"an unfinished product\"",
-      "link": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-2-lead-disregards-lucasfilm-praise-because-releasing-an-unfinished-product-that-makes-a-lot-of-money-is-not-a-victory/",
-      "pubDate": "28.12.2026 um 18:31 Uhr",
-      "timestamp": 1798482686.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "The Force wasn't quite with the RPG"
-    },
-    {
-      "title": "In a year full of roguelike deckbuilders, Slay the Spire 2 is the only one that has the sauce",
-      "link": "https://www.gamesradar.com/games/roguelike/in-a-year-full-of-roguelike-deckbuilders-slay-the-spire-2-is-the-only-one-that-has-the-sauce/",
-      "pubDate": "28.12.2026 um 18:00 Uhr",
-      "timestamp": 1798480800.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "Year in Review 2026 | Believe in the heart of the cards"
-    },
-    {
-      "title": "Stellar Blade and Dispatch Switch 2 publisher says \"We actually never considered the Game-Key Card\"",
-      "link": "https://www.gamesradar.com/platforms/nintendo-switch-2/stellar-blade-and-dispatch-switch-2-publisher-says-we-actually-never-considered-the-game-key-card/",
-      "pubDate": "28.12.2026 um 17:53 Uhr",
-      "timestamp": 1798480386.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "PM Studios CEO Michael Yum says \"I was able to convince\" developers to go full physical"
-    },
-    {
-      "title": "All active Petit Planet codes list",
-      "link": "https://www.polygon.com/petit-planet-codes-list-redeem-how-to/",
-      "pubDate": "28.12.2026 um 17:38 Uhr",
-      "timestamp": 1798479520.0,
+      "title": "Brad Pitt's Return to an Oscar-Winning Role Is the Biggest Movie on Netflix Right Now",
+      "link": "https://www.polygon.com/brad-pitt-cliff-booth-netflix-streaming-success-december-2026/",
+      "pubDate": "28.12.2026 um 23:37 Uhr",
+      "timestamp": 1798501048.0,
       "source": "Polygon.com",
-      "summary": "Petit Planet codes give you free currency like Sea Whistles and Lucasprouts. These are all the active Petit Planet codes and how to redeem them"
+      "summary": "The Once Upon a Time in Hollywood follow-up starring Brad Pitt has topped Netflix’s movie chart."
     },
     {
-      "title": "In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling",
-      "link": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/",
-      "pubDate": "28.12.2026 um 17:29 Uhr",
-      "timestamp": 1798478960.0,
-      "source": "PCGamer latest",
-      "summary": "Sometimes a game can hit all the right notes in a single session."
-    },
-    {
-      "title": "Rockstar devs didn't want GTA 6's postgame to feel like GTA 4's \"purgatory\"",
-      "link": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia/",
-      "pubDate": "28.12.2026 um 17:24 Uhr",
-      "timestamp": 1798478678.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "\"Why would they still be criminals?\""
-    },
-    {
-      "title": "PlayStation Quietly Changes Privacy Policy, and Your Data Can Now Train AI",
-      "link": "https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/",
-      "pubDate": "28.12.2026 um 17:20 Uhr",
-      "timestamp": 1798478411.0,
+      "title": "Indie Studio Pre-Releases Game on Roblox to Stay Ahead of AI Clones",
+      "link": "https://www.polygon.com/draw-a-line-roblox-pre-release-ai-clones/",
+      "pubDate": "28.12.2026 um 23:05 Uhr",
+      "timestamp": 1798499124.0,
       "source": "Polygon.com",
-      "summary": "Sony's new privacy policy adds disclosure that PlayStation Account holders' personal information can be used to train AI."
+      "summary": "To prevent AI clones from popping up before launch, an indie studio has published it on Roblox ahead of release."
     },
     {
-      "title": "What to Expect from PlayStation in 2027",
-      "link": "https://www.ign.com/articles/what-to-expect-from-playstation-in-2027",
-      "pubDate": "28.12.2026 um 17:00 Uhr",
-      "timestamp": 1798477200.0,
+      "title": "Sony Takes Down AI-Generated Demon Slayer Movie, Creator Responds",
+      "link": "https://www.ign.com/articles/sony-takes-down-ai-generated-demon-slayer-movie-creator-responds",
+      "pubDate": "28.12.2026 um 22:55 Uhr",
+      "timestamp": 1798498546.0,
       "source": "IGN All",
-      "summary": "God of War Laufey, Final Fantasy 7 Revelation, and every other game coming to PS5. Here's what to Expect from PlayStation in 2027."
+      "summary": "The creator of a popular AI Demon Slayer movie has spoken out after Sony Pictures stepped in to have the full 103-minute video taken down."
     },
     {
-      "title": "PC Gamer's hardware reviews of 2026: The PC gear which scored the highest... and the pariahs which scored the lowest",
-      "link": "https://www.pcgamer.com/hardware/pc-gamers-hardware-reviews-of-2026-the-pc-gear-which-scored-the-highest-and-the-pariahs-which-scored-the-lowest/",
-      "pubDate": "28.12.2026 um 17:00 Uhr",
-      "timestamp": 1798477200.0,
-      "source": "PCGamer latest",
-      "summary": "We've reviewed 205 different products this year. It was definitely not a fallow 12 months."
-    },
-    {
-      "title": "GTA 6's Chapter 4 Comes With A Ragebaiting Catch",
-      "link": "https://www.polygon.com/gta-6-chapter-4-3-hotel-y-fast-travel-tablet-hideout/",
-      "pubDate": "28.12.2026 um 16:47 Uhr",
-      "timestamp": 1798476448.0,
-      "source": "Polygon.com",
-      "summary": "A critical PSA for anyone leaving chapter 3 in GTA 6 that's useful to know even if you're already in the middle of chapter 4"
-    },
-    {
-      "title": "Cult of the Lamb Publisher Is Officially Entering a New Era of Freedom",
-      "link": "https://www.polygon.com/devolver-reflecting-on-going-private/",
-      "pubDate": "28.12.2026 um 16:45 Uhr",
-      "timestamp": 1798476314.0,
-      "source": "Polygon.com",
-      "summary": "'As long as we stay kind of faithful to that and give fans what they want, then there'll always be a place for us'"
-    },
-    {
-      "title": "Steam \"feels very one-dimensional and detrimental to niche work,\" explains indie dev",
-      "link": "https://www.gamesradar.com/games/steam-feels-very-one-dimensional-and-detrimental-to-niche-work-explains-indie-dev-who-says-publishing-his-open-world-game-on-valves-store-was-absolutely-dreadful/",
-      "pubDate": "28.12.2026 um 16:44 Uhr",
-      "timestamp": 1798476275.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "\"I wanted to see if a game like this can find its audience organically\""
-    },
-    {
-      "title": "Today’s Top Deals: MSI Claw 8 AI+ Handheld Gaming PC, 65\" LG OLED Evo C6 Smart TV, and BowFlex Dumbbells",
-      "link": "https://www.ign.com/articles/best-deals-for-december-28-2026",
-      "pubDate": "28.12.2026 um 16:30 Uhr",
-      "timestamp": 1798475400.0,
+      "title": "Robert Eggers Has No Interest in a Dark Souls or Bloodborne Movie, Despite Fans Wanting Him to Direct One",
+      "link": "https://www.ign.com/articles/robert-eggers-has-no-interest-in-a-dark-souls-or-bloodborne-movie-despite-fans-wanting-him-to-direct-one",
+      "pubDate": "28.12.2026 um 22:53 Uhr",
+      "timestamp": 1798498397.0,
       "source": "IGN All",
-      "summary": "Even with the holidays behind us, today’s savings are still pretty epic."
+      "summary": "Robert Eggers knows you want him to make a Dark Souls or Bloodborne movie, but he's not particularly interested."
     },
     {
-      "title": "Deus Ex 'would have had to think about Marxism' if it was made in the age of AI, says one of its writers, but instead it came at 'the end of history'",
-      "link": "https://www.pcgamer.com/games/rpg/deus-ex-would-have-had-to-think-about-marxism-if-it-was-made-in-the-age-of-ai-says-one-of-its-writers-but-instead-it-came-at-the-end-of-history/",
-      "pubDate": "28.12.2026 um 16:00 Uhr",
-      "timestamp": 1798473600.0,
-      "source": "PCGamer latest",
-      "summary": "A time which now seems quite distant."
-    },
-    {
-      "title": "It might not be the best gaming mouse to launch in 2026, but my heart is with the Logitech G Pro X2 Superstrike and its revolutionary analog click tech",
-      "link": "https://www.pcgamer.com/hardware/gaming-mice/it-might-not-be-the-best-gaming-mouse-to-launch-in-2026-but-my-heart-is-with-the-logitech-g-pro-x2-superstrike-and-its-revolutionary-analog-click-tech/",
-      "pubDate": "28.12.2026 um 16:00 Uhr",
-      "timestamp": 1798473600.0,
-      "source": "PCGamer latest",
-      "summary": "I'm here for the tech if not fully for the mouse itself."
-    },
-    {
-      "title": "Grand Theft Auto 6 Actor Says He’s Not Gonna Play It: ‘To Me, That’s The Definition Of Wasted Time’",
-      "link": "https://kotaku.com/grand-theft-auto-6-gta6-kordell-voice-actor-michael-jai-white-2001014165",
-      "pubDate": "28.12.2026 um 15:30 Uhr",
-      "timestamp": 1798471842.0,
+      "title": "The 17 Biggest Video Game Disappointments Of 2026",
+      "link": "https://kotaku.com/the-17-biggest-video-game-disappointments-of-2026-2001013055",
+      "pubDate": "28.12.2026 um 22:45 Uhr",
+      "timestamp": 1798497947.0,
       "source": "Kotaku",
-      "summary": "Michael Jai White plays Kordell, one of the antagonists of the game’s fourth chapter"
+      "summary": "AI slop was everywhere, more people were laid off, PlayStation announced the death of the disc, and other horrible video game news from the last 12 mo..."
     },
     {
-      "title": "Sony Updates PlayStation Privacy Policy To Retroactively Allow For The ‘Developing And Training’ Of AI, And Users Seemingly Can’t Opt Out",
-      "link": "https://kotaku.com/sony-updates-playstation-privacy-policy-to-retroactively-allow-for-the-developing-and-training-of-ai-and-users-seemingly-cant-opt-out-2001014144",
-      "pubDate": "28.12.2026 um 15:00 Uhr",
-      "timestamp": 1798470002.0,
+      "title": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
+      "link": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
+      "pubDate": "28.12.2026 um 22:42 Uhr",
+      "timestamp": 1798497768.0,
+      "source": "PCGamer latest",
+      "summary": "Berserk Games' AI statement attempts to address the community's biggest concerns about AI."
+    },
+    {
+      "title": "Tumblr Revolts Against Harry Potter HBO Show And Gets Grilled Cheese Trending Instead",
+      "link": "https://kotaku.com/tumblr-revolts-against-harry-potter-hbo-show-and-gets-grilled-cheese-trending-instead-2001014232",
+      "pubDate": "28.12.2026 um 21:55 Uhr",
+      "timestamp": 1798494954.0,
       "source": "Kotaku",
-      "summary": "PlayStation account-holders reportedly began receiving the updated Privacy Policy email on December 26th, even though it actually went into effect on ..."
+      "summary": "#grilled cheese #goncharov"
     },
     {
-      "title": "‘We Really Wanted the Feeling of Having Swords Clash’ – How Capcom’s Swordplay Masters Used 160 Hours of Motion Capture Footage To Create Onimusha: Way of the Sword’s Hero",
-      "link": "https://www.ign.com/articles/we-really-wanted-the-feeling-of-having-swords-clash-how-capcoms-swordplay-masters-used-160-hours-of-motion-capture-footage-to-create-onimusha-way-of-the-swords-hero",
-      "pubDate": "28.12.2026 um 15:00 Uhr",
-      "timestamp": 1798470000.0,
+      "title": "Harry Potter Series Premiere Conjures 46.8 Million Viewers in First 3 Days, Destroying HBO Records",
+      "link": "https://www.ign.com/articles/harry-potter-series-premiere-conjures-468-million-viewers-in-first-3-days-destroying-hbo-records",
+      "pubDate": "28.12.2026 um 21:37 Uhr",
+      "timestamp": 1798493872.0,
       "source": "IGN All",
-      "summary": "Capcom used 160 hours of motion capture footage to ensure Onimusha: Way of the Sword's combat really felt like \"having swords clash\"."
+      "summary": "HBO's Harry Potter series premiere conjured an unbelievable 46.8 million viewers in its first three days, obliterating the network's previous records ..."
+    },
+    {
+      "title": "Lego Batman: Legacy of the Dark Knight is a \"definitive story\" made possible by a love of the material",
+      "link": "https://www.gamesradar.com/games/action/lego-batman-legacy-of-the-dark-knight-is-a-definitive-story-only-made-possible-by-a-love-of-the-source-material-we-pour-our-hearts-into-it/",
+      "pubDate": "28.12.2026 um 21:00 Uhr",
+      "timestamp": 1798491600.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "Year in Review 2026 | TT Games' Jonathan Smith on striking the right emotional balance and deep cuts"
+    },
+    {
+      "title": "One of the Year's Best Indie Games Was Made Largely in 40-Minute Increments",
+      "link": "https://www.polygon.com/titanium-court-ap-thomson-interview/",
+      "pubDate": "28.12.2026 um 20:46 Uhr",
+      "timestamp": 1798490808.0,
+      "source": "Polygon.com",
+      "summary": "Titanium Court developer AP Thomson explains how the quirky indie was built in short spurts that defined its design."
+    },
+    {
+      "title": "PlayStation Is Now Getting Roasted Over Cardboard Boxes",
+      "link": "https://kotaku.com/playstation-is-now-getting-roasted-over-cardboard-boxes-2001014216",
+      "pubDate": "28.12.2026 um 20:45 Uhr",
+      "timestamp": 1798490712.0,
+      "source": "Kotaku",
+      "summary": "The PS5 maker spent 2026 getting owned on social media"
+    },
+    {
+      "title": "Save 50% Off a 1-Year Paramount+ Premium (Ad-Free) Subscription With This Limited Time Coupon Code",
+      "link": "https://www.ign.com/articles/paramount-plus-subscription-deal-december-2026",
+      "pubDate": "28.12.2026 um 20:45 Uhr",
+      "timestamp": 1798490700.0,
+      "source": "IGN All",
+      "summary": "Catch up on the complete first season of Avatar: Seven Havens."
+    },
+    {
+      "title": "8 Near-Perfect Thriller Miniseries That Hook You in the First Episode",
+      "link": "https://www.polygon.com/8-near-perfect-thriller-miniseries-instant-hook/",
+      "pubDate": "28.12.2026 um 20:42 Uhr",
+      "timestamp": 1798490541.0,
+      "source": "Polygon.com",
+      "summary": "Ripley, Sharp Objects, and The Night Of are taut miniseries that understand the gap between show and tell."
+    },
+    {
+      "title": "Save 50% Off the ASUS ROG Pelta Wireless Gaming Headset With 50mm Drivers and Tri-Mode Connectivity",
+      "link": "https://www.ign.com/articles/asus-rog-pelta-wireless-gaming-headset-deal-december-2026",
+      "pubDate": "28.12.2026 um 20:20 Uhr",
+      "timestamp": 1798489200.0,
+      "source": "IGN All",
+      "summary": "The best wireless gaming headset under $100."
+    },
+    {
+      "title": "One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL",
+      "link": "https://www.polygon.com/gta-6-hospital-violence-acep-letter/",
+      "pubDate": "28.12.2026 um 20:17 Uhr",
+      "timestamp": 1798489072.0,
+      "source": "Polygon.com",
+      "summary": "The American College of Emergency Physicians is urging Rockstar to make GTA 6 hospitals safe zones and support health care workers."
+    },
+    {
+      "title": "103-Minute AI-Generated Demon Slayer ‘Movie’ Earns Over A Million Views Before Being Nuked By Sony",
+      "link": "https://kotaku.com/103-minute-ai-generated-demon-slayer-movie-earns-over-a-million-views-before-being-nuked-by-sony-2001014169",
+      "pubDate": "28.12.2026 um 20:01 Uhr",
+      "timestamp": 1798488089.0,
+      "source": "Kotaku",
+      "summary": "The ‘non-profit fan animation’ covers everything that Ufotable’s Demon Slayer films have yet to adapt"
+    },
+    {
+      "title": "How to hunt animals in GTA 6",
+      "link": "https://www.polygon.com/gta-6-hunting-unlock-sell-how-to/",
+      "pubDate": "28.12.2026 um 19:46 Uhr",
+      "timestamp": 1798487209.0,
+      "source": "Polygon.com",
+      "summary": "Here's how to unlock hunting in GTA 6, how hunting works, and how to sell animals you have hunted to earn money."
+    },
+    {
+      "title": "Better Than Black Friday: The Audible Holiday Sale Now Gives You 4 Months of Paid Membership for $0.99/mo",
+      "link": "https://www.ign.com/articles/audible-holiday-sale-2026",
+      "pubDate": "28.12.2026 um 19:45 Uhr",
+      "timestamp": 1798487100.0,
+      "source": "IGN All",
+      "summary": "Also get $20 in bonus Audible credit good for your next audiobook purchase."
     }
   ],
   "sim": [
+    {
+      "title": "This Week in iRacing | December 29th, 2026 to January 4th, 2027",
+      "link": "https://www.iracing.com/this-week-in-iracing-december-29th-2026-to-january-4th-2027/",
+      "pubDate": "28.12.2026 um 22:00 Uhr",
+      "timestamp": 1798495259.0,
+      "source": "iRacing.com",
+      "summary": "Welcome back to This Week in iRacing, your guide to the daily, even hourly racing that members can get into, based on where their license level is at...."
+    },
+    {
+      "title": "The Story Behind Gran Turismo’s Funky Menu Music",
+      "link": "https://www.gtplanet.net/the-story-behind-gran-turismos-funky-menu-music-20261228/",
+      "pubDate": "28.12.2026 um 19:22 Uhr",
+      "timestamp": 1798485779.0,
+      "source": "GTPlanet",
+      "summary": "Isamu Ohira, the composer behind Gran Turismo's classic menu and dealership music, has been sharing the stories behind his work on X..."
+    },
+    {
+      "title": "Gran Turismo 7 Daily Races: Seca You Next Year",
+      "link": "https://www.gtplanet.net/gran-turismo-7-daily-races-seca-you-next-year-20261228/",
+      "pubDate": "28.12.2026 um 18:54 Uhr",
+      "timestamp": 1798484046.0,
+      "source": "GTPlanet",
+      "summary": "A Gr..."
+    },
     {
       "title": "CarX Rally jumps into PC early access February ‘27",
       "link": "https://traxion.gg/carx-rally-jumps-into-pc-early-access-february-27/",
@@ -411,30 +435,6 @@
       "timestamp": 1797962457.0,
       "source": "iRacing.com",
       "summary": "iRacing’s Career Mode is available now! It’s the ultimate sim racing experience, featuring multiple full games’ worth of racing journeys as you fight ..."
-    },
-    {
-      "title": "This Week in iRacing | December 22nd to December 28th, 2026",
-      "link": "https://www.iracing.com/this-week-in-iracing-december-22nd-to-december-28th-2026/",
-      "pubDate": "21.12.2026 um 22:00 Uhr",
-      "timestamp": 1797890433.0,
-      "source": "iRacing.com",
-      "summary": "Welcome back to This Week in iRacing, your guide to the daily, even hourly racing that members can get into, based on where their license level is at...."
-    },
-    {
-      "title": "Gran Turismo 7 Daily Races: Rudolph the Red Bull Reindeer",
-      "link": "https://www.gtplanet.net/gran-turismo-7-daily-races-rudolph-the-red-bull-reindeer-20261221/",
-      "pubDate": "21.12.2026 um 18:48 Uhr",
-      "timestamp": 1797878925.0,
-      "source": "GTPlanet",
-      "summary": "A Toyota Prius one-make at Sugo and the first Daily Race on Autumn Ring West lead a Christmas week set of Gran Turismo 7 Daily Races packed with updat..."
-    },
-    {
-      "title": "World of Outlaws iRacing Pro Series Late Model Championship starts January 4th",
-      "link": "https://www.iracing.com/world-of-outlaws-iracing-pro-series-late-model-championship-starts-january-4th/",
-      "pubDate": "21.12.2026 um 16:00 Uhr",
-      "timestamp": 1797868830.0,
-      "source": "iRacing.com",
-      "summary": "With the World of Outlaws iRacing Pro Series Sprint Car Championship in the books, the Late Models are set to take center stage at the start of the ne..."
     }
   ]
 }
