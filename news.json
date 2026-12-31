@@ -1,151 +1,191 @@
 {
   "de": [
     {
-      "title": "Claude Desktop: Umber Finch war offen­bar nicht allein",
-      "link": "https://www.computerbase.de/news/apps/claude-desktop-hinweise-auf-zwei-weitere-fingerprinting-verfahren-bei-anthropic.101045/",
-      "pubDate": "30.12.2026 um 22:55 Uhr",
-      "timestamp": 1798667700.0,
-      "source": "ComputerBase",
-      "summary": "Nach dem Ende des Tests mit Umber Finch gibt es Hinweise auf zwei weitere Fingerprinting-Verfahren in Claude Desktop. Bei der Anmeldung soll die Anwen..."
-    },
-    {
-      "title": "Hogwarts Legacy: Fan-Mod ArcaneMP bietet Multiplayer für bis zu 1.024 Spieler",
-      "link": "https://www.computerbase.de/news/gaming/hogwarts-legacy-fan-mod-arcanemp-bietet-multiplayer-fuer-bis-zu-1-024-spieler.101041/",
-      "pubDate": "30.12.2026 um 20:58 Uhr",
-      "timestamp": 1798660680.0,
-      "source": "ComputerBase",
-      "summary": "Gemeinsam die Ländereien rund um Hogwarts erkunden, auf Besen durch die schottischen Highlands fliegen oder sich ein Zauberduell liefern: Was Avalanch..."
-    },
-    {
-      "title": "Mod des Jahres 2026: Half-Life-Mods belegen alle drei Podiumsplätze",
-      "link": "https://www.computerbase.de/news/gaming/mod-des-jahres-2026-half-life-mods-belegen-alle-drei-podiumsplaetze.101044/",
-      "pubDate": "30.12.2026 um 20:41 Uhr",
-      "timestamp": 1798659660.0,
-      "source": "ComputerBase",
-      "summary": "Aus rund 5.700 nominierten Projekten haben die Nutzer von ModDB mit knapp 57.500 Stimmen die beliebtesten Modifikationen des Jahres 2026 gewählt. Bei ..."
-    },
-    {
-      "title": "MariaDB: KI darf programmieren, der Mensch haftet aller­dings dafür",
-      "link": "https://www.computerbase.de/news/apps/mariadb-ki-darf-programmieren-der-mensch-haftet-allerdings-dafuer.101039/",
-      "pubDate": "30.12.2026 um 20:12 Uhr",
-      "timestamp": 1798657920.0,
-      "source": "ComputerBase",
-      "summary": "Die MariaDB Foundation hat nach eigenen Angaben im vergangenen Jahr mehr externe Beiträge erhalten als je zuvor, dazu hat auch der Einsatz künstlicher..."
-    },
-    {
-      "title": "MediaMarkt startet zu Neujahr die große MwSt.-Aktion: Warum sich das Warten bis Freitag für Gamer richtig lohnt!",
-      "link": "https://mein-mmo.de/mediamarkt-startet-zu-neujahr-die-grosse-mwst-aktion-warum-sich-das-warten-bis-freitag-fuer-gamer-richtig-lohnt/",
-      "pubDate": "30.12.2026 um 19:01 Uhr",
-      "timestamp": 1798657260.0,
+      "title": "„Ich glaube, Valve hatte Mitleid mit uns“ – Entwickler berichtet, wie Steam ihnen half, als ihr Spiel zu beliebt wurde",
+      "link": "https://mein-mmo.de/steam-half-project-zomboid/",
+      "pubDate": "31.12.2026 um 10:17 Uhr",
+      "timestamp": 1798712225.0,
       "source": "Mein-MMO",
-      "summary": "Pünktlich zum Jahreswechsel zündet MediaMarkt wieder den wohl beliebtesten Preis-Turbo überhaupt. Ab Neujahr bekommt ihr die Mehrwertsteuer geschenkt ..."
+      "summary": "Der Entwickler eines Indie-Hits gönnt Steam den hohen Anteil an den Einnahmen, weil Valve seinem Team half. Der Beitrag „Ich glaube, Valve hatte Mitle..."
     },
     {
-      "title": "Medusa Point: AMDs 44-Thread-Monster kommt zur CES",
-      "link": "https://www.computerbase.de/news/prozessoren/medusa-point-amds-44-thread-monster-kommt-zur-ces.101042/",
-      "pubDate": "30.12.2026 um 17:26 Uhr",
-      "timestamp": 1798647960.0,
-      "source": "ComputerBase",
-      "summary": "AMD wird auf der CES neue Prozessoren für Notebooks enthüllen, so viel steht schon fest. Erwartet werden die ersten Zen-6-APUs namens Medusa Point, di..."
+      "title": "MMORPGs 2027: Die 6 hoffnungsvollsten Online-Rollenspiele, die wir nächstes Jahr spielen können",
+      "link": "https://mein-mmo.de/mmorpgs-2027-online-rollenspiele-vorschau/",
+      "pubDate": "31.12.2026 um 10:00 Uhr",
+      "timestamp": 1798711200.0,
+      "source": "Mein-MMO",
+      "summary": "Genre-Fans erwartet ein spannendes MMORPG-Jahr 2027. MeinMMO stellt euch die kommenden Online-RPGs mit dem größten Spaß-Potenzial vor. Der Beitrag MMO..."
     },
     {
-      "title": "LibreOffice: 13 Schwachstellen ermög­lichen weitrei­chende Angriffe",
-      "link": "https://www.computerbase.de/news/apps/libreoffice-dokumentvorschau-ermoeglicht-code-ausfuehrung.101037/",
-      "pubDate": "30.12.2026 um 16:41 Uhr",
-      "timestamp": 1798645260.0,
-      "source": "ComputerBase",
-      "summary": "Um auf einer großen Chatplattform für Unternehmen eigenen Code auszuführen, genügte Sicherheitsforschern ein präpariertes Dokument. Das Öffnen übernah..."
-    },
-    {
-      "title": "Steam: Nur zwei Releases aus 2026 landen bei den meistgespielten Titeln in der Platin-Stufe",
-      "link": "https://www.eurogamer.de/steam-bestenliste-2026-topseller-meistgespielt",
-      "pubDate": "30.12.2026 um 15:10 Uhr",
-      "timestamp": 1798643410.0,
-      "source": "Eurogamer.de News",
-      "summary": "Valves Liste \"Die Besten des Jahres 2026\" zeigt: Steam-Spieler kehrten 2026 &uuml;ber weite Strecken zu &auml;lteren Spielen zur&uuml;ck. Mehr"
-    },
-    {
-      "title": "GTA 6: Versteckte Option könnte endlich die starke Vignettierung abschalten",
-      "link": "https://www.eurogamer.de/gta-6-versteckte-option-vignettierung",
-      "pubDate": "30.12.2026 um 15:09 Uhr",
-      "timestamp": 1798643340.0,
-      "source": "Eurogamer.de News",
-      "summary": "Der ein oder andere von euch st&ouml;rt sich vielleicht auch daran, wie sehr Rockstar Games in GTA 6 auf Vignettierung setzt und damit die Bildr&auml;..."
-    },
-    {
-      "title": "Stalker 2 überrascht Fans zum Jahresende mit einem mysteriösen Teaser – Das steckt dahinter",
-      "link": "https://www.playcentral.de/stalker-2-zweiter-story-dlc-monolith-teaser/",
-      "pubDate": "30.12.2026 um 15:03 Uhr",
-      "timestamp": 1798643026.0,
+      "title": "GTA 6 – Schauspieler verklagt Rockstar wegen Boobie Ike",
+      "link": "https://www.playcentral.de/gta-6-boobie-ike-klage-george-anthony-richardson/",
+      "pubDate": "31.12.2026 um 09:45 Uhr",
+      "timestamp": 1798710300.0,
       "source": "PlayCentral",
-      "summary": "Drei Kämpfer, ein Lagerfeuer und ein paar Totenschädel in der Glut. So sieht der Jahresausklang in der Zone aus. Den wohl wichtigsten Hinweis darauf, ..."
+      "summary": "George Anthony Richardson arbeitete an GTA 6 mit. Jetzt streitet er mit Rockstar darüber, ob seine Aufnahmen auch als Vorlage für Boobie Ike dienten."
     },
     {
-      "title": "Matt Mercer von Critical Role enthüllt, welche seine Lieblingsklasse in D&D ist – wieso stand das überhaupt zur Frage?",
-      "link": "https://mein-mmo.de/matt-mercer-von-critical-role-lieblingsklasse-in-dungeons-dragons/",
-      "pubDate": "30.12.2026 um 15:00 Uhr",
-      "timestamp": 1798642800.0,
-      "source": "Mein-MMO",
-      "summary": "Matt Mercer von Critical Role enthüllt, welche Klasse in D&#038;D er am liebsten mag. Und eigentlich müsste das offensichtlich sein. Der Beitrag Matt ..."
-    },
-    {
-      "title": "Xbox Series S Portable: Tüftler baut sich in sieben Monaten seinen eigenen Xbox-Handheld",
-      "link": "https://www.eurogamer.de/xbox-series-s-handheld-eigenbau",
-      "pubDate": "30.12.2026 um 14:53 Uhr",
-      "timestamp": 1798642410.0,
+      "title": "PlayStation gegen Xbox: Für Ex-Sony-Chef Shawn Layden war der Konsolenkrieg größtenteils Theater",
+      "link": "https://www.eurogamer.de/playstation-xbox-konsolenkrieg-shawn-layden",
+      "pubDate": "31.12.2026 um 09:32 Uhr",
+      "timestamp": 1798709540.0,
       "source": "Eurogamer.de News",
-      "summary": "Wer noch immer auf einen hauseigenen Xbox-Handheld von Microsoft wartet, muss sich weiter in Geduld &uuml;ben. Es gibt zwar Optionen von Drittanbieter..."
+      "summary": "Der Konsolenkrieg zwischen PlayStation, Xbox und Nintendo war zumindest f&uuml;r die daran beteiligten F&uuml;hrungskr&auml;fte der drei Unternehmen e..."
     },
     {
-      "title": "Valve verrät, welche neuen Games sich 2026 auf Steam am besten verkauft haben – Könnt ihr die 12 Top-Seller benennen? [Quiz]",
-      "link": "https://mein-mmo.de/quiz-erkenne-die-steam-top-seller-2026/",
-      "pubDate": "30.12.2026 um 14:40 Uhr",
-      "timestamp": 1798641654.0,
+      "title": "Monopoly GO Events – Alles zu den aktuellen im Dezember 2026",
+      "link": "https://mein-mmo.de/monopoly-go-events-alles-zum-aktuellen-event/",
+      "pubDate": "31.12.2026 um 09:15 Uhr",
+      "timestamp": 1798708502.0,
       "source": "Mein-MMO",
-      "summary": "Valve hat Steams Top-Seller des Jahres 2026 bekanntgegeben. Könnt ihr sie benennen? Findet es in unserem Quiz heraus! Der Beitrag Valve verrät, welche..."
+      "summary": "Jeden Tag finden bei Monopoly GO Events statt, die euch Belohnungen wie Würfel geben, wir verraten euch mehr zum aktuellen Event. Der Beitrag Monopoly..."
     },
     {
-      "title": "Ex-PlayStation-Chef erklärt, warum Expedition 33 ein Vorbild für die Spielebranche ist",
-      "link": "https://www.playcentral.de/clair-obscur-expedition-33-shawn-layden-aa-vorbild/",
-      "pubDate": "30.12.2026 um 14:11 Uhr",
-      "timestamp": 1798639912.0,
-      "source": "PlayCentral",
-      "summary": "Für Shawn Layden ist Clair Obscur: Expedition 33 der Beweis, dass kreative Ideen nicht zwangsläufig ein gigantisches Produktionsbudget benötigen. Der ..."
+      "title": "PS Plus im Januar 2027: Sony spendiert vier Spiele für PS5 und PS4 – mit Ghost of Yōtei Legends und Kena",
+      "link": "https://www.eurogamer.de/ps-plus-januar-2027-essential-spiele-ps5-ps4",
+      "pubDate": "31.12.2026 um 09:07 Uhr",
+      "timestamp": 1798708040.0,
+      "source": "Eurogamer.de News",
+      "summary": "Sony hat die PS-Plus-Spiele f&uuml;r Januar 2027 bekannt gegeben. Ab dem 5. Januar k&ouml;nnt ihr euch Ghost of Y&amp;omacrtei Legends, Kena: Bridge o..."
     },
     {
-      "title": "Fans pilgern in Scharen zu interaktivem MMO-Friedhof, stellen Kerzen auf und teilen herzerwärmende Erinnerungen",
-      "link": "https://mein-mmo.de/necropolis-interaktiver-mmo-friedhof/",
-      "pubDate": "30.12.2026 um 14:00 Uhr",
-      "timestamp": 1798639200.0,
+      "title": "Monopoly GO: Alle gratis Würfel im Dezember 2026 – Die neuen Codes von heute",
+      "link": "https://mein-mmo.de/monopoly-go-kostenlose-wuerfel-bekommen/",
+      "pubDate": "31.12.2026 um 09:00 Uhr",
+      "timestamp": 1798707600.0,
       "source": "Mein-MMO",
-      "summary": "Ein MMORPG-Fan hat einen interaktiven Friedhof für Online-Rollenspiele gebaut, dem ihr unbedingt einen Besuch abstatten solltet. Der Beitrag Fans pilg..."
+      "summary": "In Monopoly GO! kostenlose Würfel bekommen, ist nicht schwer. In unserem Guide zeigen wir euch, wie ihr ganz einfach an Würfel kommt. Der Beitrag Mono..."
     },
     {
-      "title": "2026 erschienen auf Steam über 35.000 neue Games, fast 15.000 mehr als im Vorjahr, und 2027 kann das noch heftiger ausfallen",
-      "link": "https://mein-mmo.de/steam-spielereleases-2026-35-000-games-trend-steigend/",
-      "pubDate": "30.12.2026 um 14:00 Uhr",
-      "timestamp": 1798639200.0,
+      "title": "Wenn ihr den besten Godzilla-Film am 31. Dezember zum richtigen Zeitpunkt startet, feiert ihr das neue Jahr mit einer beeindruckenden Zerstörung",
+      "link": "https://mein-mmo.de/silvester-abend-godzilla-explosion/",
+      "pubDate": "31.12.2026 um 09:00 Uhr",
+      "timestamp": 1798707600.0,
       "source": "Mein-MMO",
-      "summary": "Valves neue Identitätsprüfung sowie der heftige Anstieg von Spielereleases in 2026 bieten einen Vorgeschmack auf die nächsten Jahre. Der Beitrag 2026 ..."
+      "summary": "MeinMMO stellt euch eine gute Möglichkeit vor, Silvester zu feiern. Ihr braucht nur Netflix und eine Vorliebe für Riesenechsen. Der Beitrag Wenn ihr d..."
     },
     {
-      "title": "Hanseatic Bank: Online-Banking abge­schal­tet, Abbuchungen laufen weiter",
-      "link": "https://www.computerbase.de/news/wirtschaft/hanseatic-bank-nach-cyberangriff-bleiben-app-und-online-banking-offline.101035/",
-      "pubDate": "30.12.2026 um 14:41 Uhr",
-      "timestamp": 1798638060.0,
+      "title": "Jurassic Park: Survival – Selbst dem Saber-Chef dauert die Entwicklung mittlerweile zu lange",
+      "link": "https://www.eurogamer.de/jurassic-park-survival-release-verzoegerung",
+      "pubDate": "31.12.2026 um 08:55 Uhr",
+      "timestamp": 1798707300.0,
+      "source": "Eurogamer.de News",
+      "summary": "Falls ihr euch schon gefragt habt, ob die Dinosaurier in Jurassic Park: Survival zwischenzeitlich ein zweites Mal ausgestorben sind, kann ich euch ber..."
+    },
+    {
+      "title": "Japan-Charts 2026 – Nur GTA 6 verhindert Nintendos Durchmarsch im Einzelhandel",
+      "link": "https://www.eurogamer.de/japan-meistverkaufte-spiele-2026-nintendo-switch-gta-6",
+      "pubDate": "31.12.2026 um 08:39 Uhr",
+      "timestamp": 1798706390.0,
+      "source": "Eurogamer.de News",
+      "summary": "Falls ihr euch in den vergangenen Monaten gelegentlich dar&uuml;ber gewundert habt, dass Nintendo auch anderthalb Jahre nach dem Verkaufsstart der Swi..."
+    },
+    {
+      "title": "Ghost of Yotei Legends erscheint als eigenständiges PS5-Spiel und ist direkt in PS Plus enthalten",
+      "link": "https://www.eurogamer.de/ghost-of-yotei-legends-ps-plus-ohne-hauptspiel",
+      "pubDate": "31.12.2026 um 08:24 Uhr",
+      "timestamp": 1798705470.0,
+      "source": "Eurogamer.de News",
+      "summary": "Ghost of Yotei Legends erscheint am 5. Januar 2027 als eigenst&auml;ndiges Spiel f&uuml;r die PS5 und geh&ouml;rt zu den vier monatlichen Spielen f&uu..."
+    },
+    {
+      "title": "Was wurde aus dem 15-Jährigen, den Mama für Fortnite aus der Schule nahm?",
+      "link": "https://mein-mmo.de/was-wurde-aus-dem-15-jaehrigen-den-mama-fuer-fortnite-aus-der-schule-nahm/",
+      "pubDate": "31.12.2026 um 08:00 Uhr",
+      "timestamp": 1798704000.0,
+      "source": "Mein-MMO",
+      "summary": "Für Fortnite verließ ein Brite mit 15 die Schule. Inzwischen ist er 22 und hat dem Battle Royale den Rücken zugedreht. Das macht er heute. Der Beitrag..."
+    },
+    {
+      "title": "Spiele im Januar: Witchbrook hängt Tropico und Warhammer auf Steam ab",
+      "link": "https://www.computerbase.de/news/gaming/spiele-im-januar-titan-quest-ii-wird-fertig-und-el-presidente-versetzt-berge.100973/",
+      "pubDate": "31.12.2026 um 08:30 Uhr",
+      "timestamp": 1798702200.0,
       "source": "ComputerBase",
-      "summary": "Seit neun Tagen waren Online-Banking und App der Hanseatic Bank nicht mehr erreichbar. Die Bank sprach von Wartungsarbeiten. Doch jetzt wurde der wahr..."
+      "summary": "Nach den Weihnachtsferien nimmt die Spielebranche im Januar wieder Fahrt auf. Mehr als 30 relevante Veröffentlichungen stehen im ersten Monat des neue..."
     },
     {
-      "title": "Trainer zeigt ein Feature für Pokémon GO, um Spielern viel Ärger zu ersparen, und die sind sich trotzdem einig: Selbst das wird einige nicht retten",
-      "link": "https://mein-mmo.de/pokemon-go-pin-fuer-meisterball-idee/",
-      "pubDate": "30.12.2026 um 13:00 Uhr",
-      "timestamp": 1798635600.0,
+      "title": "Desktop-PCs der Redaktion: Mit diesen PCs spielen und arbeiten wir – und womit ihr?",
+      "link": "https://www.computerbase.de/artikel/gaming/die-gaming-pcs-der-computerbase-redakteure-2026.100746/",
+      "pubDate": "31.12.2026 um 08:00 Uhr",
+      "timestamp": 1798700400.0,
+      "source": "ComputerBase",
+      "summary": "Das Jahr 2026 stellte für PC-Bastler durchaus eine Herausforderung dar, sofern aktiv am Gaming-Rechner geschraubt wurde: Hardware-Preise stiegen bei A..."
+    },
+    {
+      "title": "5 Arten von Charakteren, die ihr in Dungeons & Dragons besser nicht spielen solltet",
+      "link": "https://mein-mmo.de/dungeons-dragons-charaktere-die-man-nicht-spielen-sollte-evergreen/",
+      "pubDate": "31.12.2026 um 07:00 Uhr",
+      "timestamp": 1798700400.0,
       "source": "Mein-MMO",
-      "summary": "Ein Trainer hat sich eine simple, aber effektive Lösung für genau die Trainer überlegt, die fahrlässig mit ihren Meisterbällen umgehen. Der Beitrag Tr..."
+      "summary": "Spieler kommen für ihre Charaktere in Dungeons &#038; Dragons auf die verschiedensten Ideen. Doch manche sollte man lieber nicht wirklich spielen. Der..."
+    },
+    {
+      "title": "Sparen statt Store: LibreCodec liefert HEVC und Co. gratis für Windows 11",
+      "link": "https://www.computerbase.de/news/audio-video-foto/sparen-statt-store-librecodec-liefert-hevc-und-co-gratis-fuer-windows-11.101046/",
+      "pubDate": "31.12.2026 um 06:30 Uhr",
+      "timestamp": 1798695000.0,
+      "source": "ComputerBase",
+      "summary": "Beim Öffnen eines HEVC-kodierten Videos verweist Windows unter Umständen auf eine kostenpflichtige Erweiterung im Microsoft Store. Das vom Entwickler ..."
+    },
+    {
+      "title": "Ladybird: Alternativer Browser mit eige­ner Engine erreicht Windows",
+      "link": "https://www.computerbase.de/news/apps/ladybird-alternativer-browser-mit-eigener-engine-erreicht-windows.101047/",
+      "pubDate": "31.12.2026 um 06:00 Uhr",
+      "timestamp": 1798693200.0,
+      "source": "ComputerBase",
+      "summary": "Die bislang für Linux und macOS verfügbare Alpha-Version des Webbrowsers Ladybird lässt sich ab sofort auch unter Windows ausprobieren. Anders als Edg..."
+    },
+    {
+      "title": "WoW Forever muss das Crafting fixen, denn es ist nur bescheuert",
+      "link": "https://mein-mmo.de/wow-forever-crafting-fixen-nur-bescheuert/",
+      "pubDate": "31.12.2026 um 04:30 Uhr",
+      "timestamp": 1798691400.0,
+      "source": "Mein-MMO",
+      "summary": "Die Handwerksberufe in World of Warcraft Forever brauchen dringend ein wenig Aufmerksamkeit. Da ist vieles im Argen. Der Beitrag WoW Forever muss das ..."
     }
   ],
   "int": [
+    {
+      "title": "Magic: The Gathering’s Best and Worst Draft Formats of 2026 Expose a Bigger Problem",
+      "link": "https://www.polygon.com/mtg-magic-the-gathering-2026-draft-limited-review/",
+      "pubDate": "31.12.2026 um 10:00 Uhr",
+      "timestamp": 1798711221.0,
+      "source": "Polygon.com",
+      "summary": "2026 had some great MTG sets to draft, like Reality Fracture, but also some total duds like Star Trek, and it all points to one big issue."
+    },
+    {
+      "title": "The seventh RPS Christmas Cracker 2026",
+      "link": "https://www.rockpapershotgun.com/the-seventh-rps-christmas-cracker-2026",
+      "pubDate": "31.12.2026 um 10:00 Uhr",
+      "timestamp": 1798711200.0,
+      "source": "Rock Paper Shotgun News",
+      "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its ..."
+    },
+    {
+      "title": "31 Years Later, One 'Calvin and Hobbes' Line Remains The Greatest Quote In Comic Strip History",
+      "link": "https://www.polygon.com/calvin-and-hobbes-best-quote-ever/",
+      "pubDate": "31.12.2026 um 09:04 Uhr",
+      "timestamp": 1798707861.0,
+      "source": "Polygon.com",
+      "summary": "What's your pick for your favorite Calvin and Hobbes strip? Here's ours"
+    },
+    {
+      "title": "9 Perfect ‘Peanuts’ Comics That Capture the Spirit of New Year’s Eve",
+      "link": "https://www.polygon.com/9-best-peanuts-new-years-eve-comics/",
+      "pubDate": "31.12.2026 um 09:00 Uhr",
+      "timestamp": 1798707620.0,
+      "source": "Polygon.com",
+      "summary": "These are some of Charles Schulz’s best Peanuts comics that ran on New Years Eve, showcasing a range of feelings about the holiday."
+    },
+    {
+      "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
+      "link": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+      "pubDate": "31.12.2026 um 03:06 Uhr",
+      "timestamp": 1798686364.0,
+      "source": "PCGamer latest",
+      "summary": "A beloved game development resource is in conflict with a vibecoded \"alternative\" made for AI users."
+    },
     {
       "title": "The Baseus 20,000mAh 100W Power Bank With Dual USB-C Cables Drops to Just $33.29",
       "link": "https://www.ign.com/articles/baseus-20000mah-100w-power-bank-deal-december-2026",
@@ -249,49 +289,17 @@
       "timestamp": 1798666800.0,
       "source": "IGN All",
       "summary": "Equivalent to having two 27\" QHD monitors placed side by side (with no bezel)."
-    },
-    {
-      "title": "Proton’s Holiday Deal Brings Our Favorite VPN Down to Its Lowest Price Yet",
-      "link": "https://www.ign.com/articles/proton-black-friday-deal-brings-our-favorite-vpn-down-to-its-lowest-price-yet",
-      "pubDate": "30.12.2026 um 21:35 Uhr",
-      "timestamp": 1798666500.0,
-      "source": "IGN All",
-      "summary": "Get two years for 70% off."
-    },
-    {
-      "title": "Save 43% Off a Sonos Pro-Ject T1 Evo Phono Turntable",
-      "link": "https://www.ign.com/articles/sonos-pro-ject-t1-evo-phono-turntable-deal-december-2026",
-      "pubDate": "30.12.2026 um 21:35 Uhr",
-      "timestamp": 1798666500.0,
-      "source": "IGN All",
-      "summary": "Time to start compiling your video game vinyl LP collection."
-    },
-    {
-      "title": "19 Of The Biggest Games That Were Pronounced Dead Or Disappeared Forever In 2026",
-      "link": "https://kotaku.com/19-of-the-biggest-games-that-were-pronounced-dead-or-disappeared-forever-in-2026-2001014821",
-      "pubDate": "30.12.2026 um 21:30 Uhr",
-      "timestamp": 1798666242.0,
-      "source": "Kotaku",
-      "summary": "From Anthem to Power Rangers, releases big and small bit the dust this year"
-    },
-    {
-      "title": "Soundtrack Your New Year With Three Months of Amazon Music Unlimited Completely Free",
-      "link": "https://www.ign.com/articles/amazon-music-unlimited-deal-december-2026",
-      "pubDate": "30.12.2026 um 21:30 Uhr",
-      "timestamp": 1798666200.0,
-      "source": "IGN All",
-      "summary": "Stream over 100 million songs ad-free and enjoy a free audiobook every month."
-    },
-    {
-      "title": "Queen’s Domain 2 Isn’t Happening, Devs Say, But They Want To Make A Resident Evil-Like In The Same Universe",
-      "link": "https://kotaku.com/queens-domain-2-isnt-happening-devs-say-but-they-want-to-make-a-resident-evil-like-in-the-same-universe-2001014916",
-      "pubDate": "30.12.2026 um 21:21 Uhr",
-      "timestamp": 1798665707.0,
-      "source": "Kotaku",
-      "summary": "Eating well"
     }
   ],
   "sim": [
+    {
+      "title": "Opinion: Why sim racing was better in the old days… kind of",
+      "link": "https://traxion.gg/why-sim-racing-was-better-in-the-old-days/",
+      "pubDate": "31.12.2026 um 06:00 Uhr",
+      "timestamp": 1798696800.0,
+      "source": "Traxion.GG",
+      "summary": "In this season of goodwill and festive cheer, it’s time for Traxion’s resident Scrooge, Ross McGregor, to bring the mood down. The post Opinion: Why s..."
+    },
     {
       "title": "Automobilista 2’s 1971 Le Mans and third historic endurance car DLC released",
       "link": "https://traxion.gg/automobilista-2s-1971-le-mans-and-third-historic-endurance-car-pack-released/",
@@ -387,14 +395,6 @@
       "timestamp": 1798383600.0,
       "source": "Traxion.GG",
       "summary": "British racing and track car manufacturer Revolution commissioned an Assetto Corsa mod to train customers, and deliver an interesting vehicle for sim ..."
-    },
-    {
-      "title": "Why Automobilista 2 is sim racing’s sleeping giant",
-      "link": "https://traxion.gg/why-automobilista-2-is-sim-racings-sleeping-giant/",
-      "pubDate": "27.12.2026 um 06:00 Uhr",
-      "timestamp": 1798351200.0,
-      "source": "Traxion.GG",
-      "summary": "Silence from Reiza for a long period of time is never worrying… it normally means something big is coming - and in version 1.7 that does seem to be th..."
     },
     {
       "title": "You Can Build a Complete Sim Racing Rig for Under $900 This Week",
