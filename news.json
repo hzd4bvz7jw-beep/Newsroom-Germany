@@ -1,6 +1,14 @@
 {
   "de": [
     {
+      "title": "Nach Microslop: Wie Microsoft Windows 11 verbessert hat. Und wo es hakt",
+      "link": "https://www.computerbase.de/news/betriebssysteme/design-ki-kontenzwang-wo-microsoft-windows-11-verbessert-hat-und-wo-es-hakt.101057/",
+      "pubDate": "01.01.2027 um 17:30 Uhr",
+      "timestamp": 1798821000.0,
+      "source": "ComputerBase",
+      "summary": "Anfang 2026 trendete der Begriff Microslop. Bei Windows 11 knarzte es an so vielen Stellen, dass sich die Reputation des Betriebssystems auf einem Tie..."
+    },
+    {
       "title": "Das nächste Halo soll Spielern mehr Freiheiten lassen – erste Hinweise aus den Stellenanzeigen des neuen Studios",
       "link": "https://www.playcentral.de/halo-neues-spiel-methodical-games-stellenanzeigen-leveldesign/",
       "pubDate": "01.01.2027 um 16:00 Uhr",
@@ -135,17 +143,97 @@
       "timestamp": 1798791904.0,
       "source": "Mein-MMO",
       "summary": "Ein beliebtes und erfolgreiches Spiel wie Path of Exile 2 lockt auch Betrüger an. In einem angeblich hilfreichem Tool versteckt sich Malware. Der Beit..."
-    },
-    {
-      "title": "10 Arten von Spielern, die jeder von euch in Gruppen schon getroffen hat",
-      "link": "https://mein-mmo.de/10-arten-von-spieler-in-gruppen-mmorpgs-evergreen/",
-      "pubDate": "01.01.2027 um 07:00 Uhr",
-      "timestamp": 1798786800.0,
-      "source": "Mein-MMO",
-      "summary": "In MMORPGs gibt es viele Arten von Spielern. Doch gerade in Gruppen-Content trifft man oft Klischees bei den „Randoms“. 10 davon zeigen wir euch hier...."
     }
   ],
   "int": [
+    {
+      "title": "Every Free Game on Steam Right Now (Jan. 1-7)",
+      "link": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-jan-1-7/",
+      "pubDate": "01.01.2027 um 22:00 Uhr",
+      "timestamp": 1798840821.0,
+      "source": "Polygon.com",
+      "summary": "Check out the free games you can try out this week across all digital platforms."
+    },
+    {
+      "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (January 1 – 3)",
+      "link": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-january-1-3/",
+      "pubDate": "01.01.2027 um 22:00 Uhr",
+      "timestamp": 1798840821.0,
+      "source": "Polygon.com",
+      "summary": "In this week's streaming movie column, there's one of the biggest blockbusters of the year, an underwatched action-thriller, and a polarizing drama."
+    },
+    {
+      "title": "8 New TV Shows to Watch This Weekend on Netflix, Paramount, and Peacock (January 1 – 3)",
+      "link": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-january-1-3/",
+      "pubDate": "01.01.2027 um 21:00 Uhr",
+      "timestamp": 1798837221.0,
+      "source": "Polygon.com",
+      "summary": "In this week's TV column, there's an intriguing doppelganger thriller, the return of a beloved police procedural, and more."
+    },
+    {
+      "title": "Today Only: Snag a 512GB SanDisk Memory Card for Switch 2 for Just $69.99",
+      "link": "https://www.ign.com/articles/sandisk-microsd-express-card-deal-january-2027",
+      "pubDate": "01.01.2027 um 19:10 Uhr",
+      "timestamp": 1798830600.0,
+      "source": "IGN All",
+      "summary": "Make room for more games in 2027 without breaking the bank."
+    },
+    {
+      "title": "3 Underrated Sci-Fi Movies on Netflix That Are 10/10 Masterpieces",
+      "link": "https://www.polygon.com/3-sci-fi-masterpieces-netflix-watch-january-2027/",
+      "pubDate": "01.01.2027 um 19:00 Uhr",
+      "timestamp": 1798830021.0,
+      "source": "Polygon.com",
+      "summary": "A time-traveling hitman, a city-leveling monster, and a hungry UFO: stream these three sci-fi masterpieces on Netflix in January 2027."
+    },
+    {
+      "title": "Dying is an inevitable part of games - but when it happens so often, how can devs make it have an impact?",
+      "link": "https://www.gamesradar.com/games/the-meaning-of-death-dying-is-an-inevitable-part-of-games-but-when-it-happens-so-often-how-can-devs-make-it-have-an-impact/",
+      "pubDate": "01.01.2027 um 18:00 Uhr",
+      "timestamp": 1798826400.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "Putting the 'dead' in Red Dead Redemption"
+    },
+    {
+      "title": "What we expect to see at CES 2027 – from next-gen Intel and AMD CPUs to stunning new OLED gaming monitors, I'm off to Vegas to cover the lot",
+      "link": "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/",
+      "pubDate": "01.01.2027 um 18:00 Uhr",
+      "timestamp": 1798826400.0,
+      "source": "PCGamer latest",
+      "summary": "Place your bets."
+    },
+    {
+      "title": "It's happening! Skyblivion finally has a release date",
+      "link": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
+      "pubDate": "01.01.2027 um 17:50 Uhr",
+      "timestamp": 1798825825.0,
+      "source": "PCGamer latest",
+      "summary": "And since it's Skyblivion, there's also over 30 minutes of new footage to gawk at."
+    },
+    {
+      "title": "‘Dracula,’ ‘Frankenstein,’ and More Classics Officially Enter the Public Domain in 2027",
+      "link": "https://www.polygon.com/public-domain-list-2027/",
+      "pubDate": "01.01.2027 um 17:00 Uhr",
+      "timestamp": 1798822822.0,
+      "source": "Polygon.com",
+      "summary": "Discover the movies, books, and characters entering the U.S. public domain in 2027, including the 1931 films Dracula and Frankenstein."
+    },
+    {
+      "title": "Mattel Reveals an Epic Lineup of DC Comics Figures for 2027",
+      "link": "https://www.ign.com/articles/mattel-reveals-an-epic-lineup-of-dc-comics-figures-for-2027",
+      "pubDate": "01.01.2027 um 17:00 Uhr",
+      "timestamp": 1798822800.0,
+      "source": "IGN All",
+      "summary": "Mattel has regained the rights to DC's vast multiverse of heroes and villains, and they're kicking off 2027 by revealing an epic lineup of new figures..."
+    },
+    {
+      "title": "Today’s Top Deals: 512GB Switch 2 Memory Card for $70, 77\" Sony Bravia 6 OLED TV, and Mac mini M6",
+      "link": "https://www.ign.com/articles/best-deals-for-january-1-2027",
+      "pubDate": "01.01.2027 um 16:45 Uhr",
+      "timestamp": 1798821900.0,
+      "source": "IGN All",
+      "summary": "It’s a new year with plenty of new savings to take advantage of."
+    },
     {
       "title": "10 Best Sci-Fi and Fantasy TV Shows of 2026, Ranked",
       "link": "https://www.polygon.com/best-science-fiction-fantasy-tv-shows-2026/",
@@ -187,14 +275,6 @@
       "summary": "PC and PS5 players can dive into Vindictus: Defying Fate via its open beta test, starting on January 6, 2027."
     },
     {
-      "title": "BG3's Romances Finally Get a Fan-Demanded Update After 3 Years",
-      "link": "https://www.polygon.com/baldurs-gate-3-romance-mod-romantic-pursuits/",
-      "pubDate": "01.01.2027 um 14:00 Uhr",
-      "timestamp": 1798812021.0,
-      "source": "Polygon.com",
-      "summary": "Romantic Pursuits lets you share a bedroll with your Baldur’s Gate 3 partner during long rests, with approval checks and new companion lines."
-    },
-    {
       "title": "Final Fantasy Resonance Map and Guide: Your 100% Completion Companion",
       "link": "https://www.ign.com/articles/final-fantasy-resonance-map-and-guide-your-100-completion-companion",
       "pubDate": "01.01.2027 um 14:00 Uhr",
@@ -209,86 +289,6 @@
       "timestamp": 1798812000.0,
       "source": "PCGamer latest",
       "summary": "Josh is going off on one about MUDs again, lads."
-    },
-    {
-      "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
-      "link": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
-      "pubDate": "01.01.2027 um 14:00 Uhr",
-      "timestamp": 1798812000.0,
-      "source": "PCGamer latest",
-      "summary": "I didn't think Cyberleek would elude capture this long, and now I'm wondering if they're actually going to get away with it."
-    },
-    {
-      "title": "Legend of Zelda Nintendo Switch 2 stock is on its way this month, here's where to buy the special edition handheld",
-      "link": "https://www.gamesradar.com/hardware/legend-of-zelda-nintendo-switch-2-stock-is-on-its-way-this-month-heres-where-to-buy-the-special-edition-handheld/",
-      "pubDate": "01.01.2027 um 13:00 Uhr",
-      "timestamp": 1798808400.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "Legend of Zelda Nintendo Switch 2 restocks are heading our way this month, so it's time to get your retailer priorities sorted and work out where's be..."
-    },
-    {
-      "title": "Where to start with Magic: The Gathering: Everything a beginner needs to begin playing MTG",
-      "link": "https://www.gamesradar.com/tabletop-gaming/where-to-start-with-magic-the-gathering-everything-a-beginner-needs-to-begin-playing-mtg/",
-      "pubDate": "01.01.2027 um 12:00 Uhr",
-      "timestamp": 1798804800.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "Our expert has a quick and easy guide on where to start with Magic: The Gathering, with advice on accessories and game modes to try"
-    },
-    {
-      "title": "The 50 Most Anticipated Games of 2027",
-      "link": "https://www.polygon.com/most-anticipated-games-2027/",
-      "pubDate": "01.01.2027 um 11:00 Uhr",
-      "timestamp": 1798801221.0,
-      "source": "Polygon.com",
-      "summary": "The most anticipated games of 2027 include new AAA hits like God of War Laufey and FF7 Revelation in addition to plenty of breakout indies."
-    },
-    {
-      "title": "Creative XF1 review: \"A studio-looking speaker but at half the price and size\"",
-      "link": "https://www.gamesradar.com/hardware/desktop-pc/creative-xf1-review/",
-      "pubDate": "01.01.2027 um 11:00 Uhr",
-      "timestamp": 1798801200.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "These speakers are a space-saving, sophisticated masterclass with only a few sub-standard details."
-    },
-    {
-      "title": "The final RPS Christmas Cracker 2026",
-      "link": "https://www.rockpapershotgun.com/the-final-rps-christmas-cracker-2026",
-      "pubDate": "01.01.2027 um 10:00 Uhr",
-      "timestamp": 1798797600.0,
-      "source": "Rock Paper Shotgun News",
-      "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its ..."
-    },
-    {
-      "title": "37 Years Later, 'Calvin and Hobbes' Still Has the Perfect Response to New Year’s Resolutions",
-      "link": "https://www.polygon.com/calvin-and-hobbes-new-years-resolutions/",
-      "pubDate": "01.01.2027 um 09:00 Uhr",
-      "timestamp": 1798794020.0,
-      "source": "Polygon.com",
-      "summary": "Two classic Calvin and Hobbes comics from 1989 reveal Bill Watterson’s hilariously cynical take on New Year’s resolutions."
-    },
-    {
-      "title": "Robert Eggers breaks down the most disturbing scene in Werwulf: \"You need to see a glimpse of it\"",
-      "link": "https://www.gamesradar.com/entertainment/horror-movies/robert-eggers-breaks-down-the-most-disturbing-scene-in-werwulf-and-when-he-knows-where-to-draw-the-line-you-need-to-see-a-glimpse-of-it/",
-      "pubDate": "01.01.2027 um 08:00 Uhr",
-      "timestamp": 1798790400.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "Exclusive: Robert Eggers explains why he chose to include the darkest scene in new movie Werwulf, and why he chose to shoot it that way"
-    },
-    {
-      "title": "Robert Eggers' research into medieval werewolf lore led him to explore \"childhood trauma\" and \"shame\" in Werwulf",
-      "link": "https://www.gamesradar.com/entertainment/horror-movies/robert-eggers-research-into-medieval-werewolf-lore-led-him-to-explore-childhood-trauma-and-immense-shame-in-werwulf-i-was-reading-between-the-lines/",
-      "pubDate": "01.01.2027 um 08:00 Uhr",
-      "timestamp": 1798790400.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "Exclusive | Werwulf director Robert Eggers explains where the protagonist's dark childhood background came from, and how it was influenced by werewolf..."
-    },
-    {
-      "title": "10 Perfect 'Peanuts' Comics to Help You Ring in the New Year",
-      "link": "https://www.polygon.com/best-peanuts-new-years-day-comics/",
-      "pubDate": "01.01.2027 um 05:00 Uhr",
-      "timestamp": 1798779622.0,
-      "source": "Polygon.com",
-      "summary": "Celebrate New Year’s Day with 10 classic Peanuts comics from Charles Schulz, starring Snoopy, Charlie Brown, Lucy, and the rest of the gang."
     }
   ],
   "sim": [
