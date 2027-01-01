@@ -1,151 +1,287 @@
 {
   "de": [
     {
+      "title": "Das nächste Halo soll Spielern mehr Freiheiten lassen – erste Hinweise aus den Stellenanzeigen des neuen Studios",
+      "link": "https://www.playcentral.de/halo-neues-spiel-methodical-games-stellenanzeigen-leveldesign/",
+      "pubDate": "01.01.2027 um 16:00 Uhr",
+      "timestamp": 1798819200.0,
+      "source": "PlayCentral",
+      "summary": "Wie viel Spielraum bekommt ihr in den Missionen des nächsten Halo? Zwei Stellenanzeigen verraten, was Methodical Games bei den Levels und der Kampagne..."
+    },
+    {
+      "title": "Auf Steam erschienen 2026 im Schnitt fast 100 neue Spiele pro Tag",
+      "link": "https://www.playcentral.de/steam-2026-veroeffentlichungen-rekord-36144-spiele/",
+      "pubDate": "01.01.2027 um 14:45 Uhr",
+      "timestamp": 1798814700.0,
+      "source": "PlayCentral",
+      "summary": "2026 kamen auf Steam an einem durchschnittlichen Tag 99 neue Spiele hinzu. Ein Jahr zuvor waren es noch 58. Der Abstand zum bisherigen Rekord ist unge..."
+    },
+    {
+      "title": "RageWare Edition: GTA III erwacht in der Engine von GTA V zu neuem Leben",
+      "link": "https://www.computerbase.de/news/gaming/rageware-edition-gta-iii-erwacht-in-der-engine-von-gta-v-zu-neuem-leben.101054/",
+      "pubDate": "01.01.2027 um 15:33 Uhr",
+      "timestamp": 1798813980.0,
+      "source": "ComputerBase",
+      "summary": "Als GTA III im Oktober 2001 für die PlayStation 2 erschien, verabschiedete sich die Spielereihe von der Vogelperspektive. Gut 25 Jahre später arbeitet..."
+    },
+    {
+      "title": "Hideo Kojima läutet für sein mysteriöses Horrorspiel OD eine entscheidende Phase ein",
+      "link": "https://www.playcentral.de/hideo-kojima-od-physint-entwicklung-2027/",
+      "pubDate": "01.01.2027 um 13:30 Uhr",
+      "timestamp": 1798810200.0,
+      "source": "PlayCentral",
+      "summary": "Bei OD stehen noch Aufnahmen aus. Trotzdem will Hideo Kojima 2027 damit beginnen, die Teile des Horrorspiels auf echter Hardware zusammenzuführen."
+    },
+    {
+      "title": "Werwulf: Wie historische Werwolfprozesse Robert Eggers zu seinem neuen Horrorfilm inspirierten",
+      "link": "https://www.eurogamer.de/werwulf-robert-eggers-werwolfprozesse-kindheitstrauma",
+      "pubDate": "01.01.2027 um 13:14 Uhr",
+      "timestamp": 1798809240.0,
+      "source": "Eurogamer.de News",
+      "summary": "Dass man fr&uuml;her ausgesprochen schlechte Karten hatte, wenn einen die Nachbarn der Hexerei bezichtigten, ist hinl&auml;nglich bekannt. Mir war all..."
+    },
+    {
+      "title": "Spielleiter von Dungeons & Dragons fragt seinen Crush mit einem Rätsel nach einem Date, bekommt eins zurück und kann es nicht lösen",
+      "link": "https://mein-mmo.de/dungeons-dragons-raetsel-date-evergreen/",
+      "pubDate": "01.01.2027 um 12:30 Uhr",
+      "timestamp": 1798806600.0,
+      "source": "Mein-MMO",
+      "summary": "Ein Spielleiter von Dungeons &#038; Dragons fragt einen anderen mit einem Rätsel nach einem Date. Als Antwort erhält er ebenfalls eines - und weiß nic..."
+    },
+    {
+      "title": "Marvel Rivals verschenkt zum neuen Jahr eine Belohnung, die ihr mit einem kurzen Besuch abholen könnt",
+      "link": "https://www.playcentral.de/marvel-rivals-neujahr-2027-gratis-titel-times-square/",
+      "pubDate": "01.01.2027 um 12:15 Uhr",
+      "timestamp": 1798805700.0,
+      "source": "PlayCentral",
+      "summary": "Das Feuerwerk in Marvel Rivals ist vorbei. Den Neujahrstitel könnt ihr euch aber noch bis Sonntagmorgen mit einem Abstecher zum Times Square sichern."
+    },
+    {
+      "title": "Epic und GOG verschenken zum Jahresstart zwei Spiele, eines davon nur noch bis morgen",
+      "link": "https://www.playcentral.de/gratis-spiele-epic-gog-payday-3-annas-quest/",
+      "pubDate": "01.01.2027 um 11:33 Uhr",
+      "timestamp": 1798803231.0,
+      "source": "PlayCentral",
+      "summary": "Bei GOG bleibt euch für Anna’s Quest nur noch bis Samstag Zeit. Für den nächsten Banküberfall mit eurer Crew gibt euch Epic ein paar Tage mehr."
+    },
+    {
+      "title": "Die lustigste Folge von „Star Trek“ gilt auch nach 59 Jahren noch als eine Glanzleistung der Serie",
+      "link": "https://mein-mmo.de/lustige-folge-star-trek-original-tribbles/",
+      "pubDate": "01.01.2027 um 11:33 Uhr",
+      "timestamp": 1798803206.0,
+      "source": "Mein-MMO",
+      "summary": "Vor 59 Jahren erschien eine Folge zu Stark Trek, die bis heute als einer der besten der Serie gilt: Die Tribbles sorgten für Chaos. Der Beitrag Die lu..."
+    },
+    {
+      "title": "Twitch-Wüterich von LoL verpasste Faker Kulturshock, fütterte ihn mit 5000-Kalorien-Burger",
+      "link": "https://mein-mmo.de/twitch-wueterich-von-lol-verpasste-faker-kulturshock/",
+      "pubDate": "01.01.2027 um 11:00 Uhr",
+      "timestamp": 1798801200.0,
+      "source": "Mein-MMO",
+      "summary": "Tyler1 und Faker könnten verschiedener nicht sein, doch vor 6 Jahren trafen sie sich zum Essen mit extremen Kalorien. Der Beitrag Twitch-Wüterich von ..."
+    },
+    {
+      "title": "5 Fehler, die jeder schon mal in Survival-Spielen gemacht hat",
+      "link": "https://mein-mmo.de/survival-spiele-fehler/",
+      "pubDate": "01.01.2027 um 10:00 Uhr",
+      "timestamp": 1798797600.0,
+      "source": "Mein-MMO",
+      "summary": "Es gibt Fehler, die jeder schon mal in Survival-Spielen gemacht hat. Hier sind fünf besonders gemeine Fallstricke.  Der Beitrag 5 Fehler, die jeder sc..."
+    },
+    {
+      "title": "Ein Spiel zeigt geade, wie ein guter Kopierschutz funktioniert: Es verwandelt sich in ein Horrorspiel mit 7 Akten, 3 Enden und Jumpscares",
+      "link": "https://mein-mmo.de/spiel-kopierschutz-verwandelt-horrorspiel-steam/",
+      "pubDate": "01.01.2027 um 09:37 Uhr",
+      "timestamp": 1798796259.0,
+      "source": "Mein-MMO",
+      "summary": "Ein Kopierschutz ist jetzt besonders originell: Denn er verwandelt eine Ameisensimulation in ein Horror-Spiel mit eigener Story. Der Beitrag Ein Spiel..."
+    },
+    {
+      "title": "Die Entwickler von Queen’s Domain wollen keine Fortsetzung und liebäugeln mit einem Spiel im Stil von Resident Evil",
+      "link": "https://www.eurogamer.de/queens-domain-2-entwickler-resident-evil-survival-action",
+      "pubDate": "01.01.2027 um 09:31 Uhr",
+      "timestamp": 1798795890.0,
+      "source": "Eurogamer.de News",
+      "summary": "Wenn sich das Rollenspiel eines gerade einmal zwei Mann starken Entwicklerstudios innerhalb von sieben Wochen mehr als eine halbe Million Mal verkauft..."
+    },
+    {
+      "title": "Thick as Thieves wird Open Source – das letzte Lebenszeichen der Entwickler um Deus-Ex-Schöpfer Warren Spector?",
+      "link": "https://www.eurogamer.de/thick-as-thieves-open-source-quellcode-github-warren-spector",
+      "pubDate": "01.01.2027 um 09:18 Uhr",
+      "timestamp": 1798795090.0,
+      "source": "Eurogamer.de News",
+      "summary": "Rund sieben Monate nach der Ver&ouml;ffentlichung von Thick as Thieves hat OtherSide Entertainment den Quellcode des Schleichspiels auf GitHub ver&oum..."
+    },
+    {
+      "title": "Linux-Jahresrückblick 2026: Gaming-Leistung, Steam Machine, Fortnite & Anti-Cheat",
+      "link": "https://www.computerbase.de/artikel/betriebssysteme/linux-jahresrueckblick-2026.100925/",
+      "pubDate": "01.01.2027 um 10:00 Uhr",
+      "timestamp": 1798794000.0,
+      "source": "ComputerBase",
+      "summary": "Auch 2026 ist wieder viel rund um Linux geschehen. Wir werfen einen Blick auf die Meilensteine des freien Betriebssystems mit Community-Bezug. Darunte..."
+    },
+    {
+      "title": "Welche MMOs sterben 2027? Für 5 Spiele könnte es eng werden",
+      "link": "https://mein-mmo.de/mmos-sterben-2027-vorhersage/",
+      "pubDate": "01.01.2027 um 09:00 Uhr",
+      "timestamp": 1798794000.0,
+      "source": "Mein-MMO",
+      "summary": "MeinMMO-Redakteurin Jasmin führt eine ausgelassene Tradition wieder fort. Sie sagt vorher, welche MMOs in 2027 sterben werden.  Der Beitrag Welche MMO..."
+    },
+    {
+      "title": "Nützliches Tool für Path of Exile 2 entpuppt sich als Malware und klaut eure Zugangsdaten von Steam",
+      "link": "https://mein-mmo.de/nutzliches-tool-path-of-exile-2-malware-klaut-zugangsdaten/",
+      "pubDate": "01.01.2027 um 08:25 Uhr",
+      "timestamp": 1798791904.0,
+      "source": "Mein-MMO",
+      "summary": "Ein beliebtes und erfolgreiches Spiel wie Path of Exile 2 lockt auch Betrüger an. In einem angeblich hilfreichem Tool versteckt sich Malware. Der Beit..."
+    },
+    {
       "title": "10 Arten von Spielern, die jeder von euch in Gruppen schon getroffen hat",
       "link": "https://mein-mmo.de/10-arten-von-spieler-in-gruppen-mmorpgs-evergreen/",
       "pubDate": "01.01.2027 um 07:00 Uhr",
       "timestamp": 1798786800.0,
       "source": "Mein-MMO",
       "summary": "In MMORPGs gibt es viele Arten von Spielern. Doch gerade in Gruppen-Content trifft man oft Klischees bei den „Randoms“. 10 davon zeigen wir euch hier...."
-    },
-    {
-      "title": "WoW Forever: Die Lösung gegen Ninja-Looter gibt’s schon seit 15 Jahren",
-      "link": "https://mein-mmo.de/wow-forever-loesung-ninja-looter-15-jahre/",
-      "pubDate": "01.01.2027 um 04:30 Uhr",
-      "timestamp": 1798777800.0,
-      "source": "Mein-MMO",
-      "summary": "Seltene Beute in WoW Forever lockt Begehrlichkeiten. Doch gegen Ninja-Looter gab es schon vor 15 Jahren eine Lösung. Der Beitrag WoW Forever: Die Lösu..."
-    },
-    {
-      "title": "[Quiz] Erkenne den Shooter – Erkennt ihr das Spiel anhand eines einzigen Bildes?",
-      "link": "https://mein-mmo.de/quiz-erkenne-den-shooter-erkennt-ihr-das-spiel-anhand-eines-einzigen-bildes/",
-      "pubDate": "31.12.2026 um 19:00 Uhr",
-      "timestamp": 1798743600.0,
-      "source": "Mein-MMO",
-      "summary": "Erkennst du 15 bekannte First-Person-Shooter nur anhand eines Screenshots ohne HUD? Teste dein Wissen in unserem Shooter-Quiz! Der Beitrag [Quiz] Erke..."
-    },
-    {
-      "title": "SLI-Comeback: Zwei GeForce RTX 5090 brechen den 3DMark-Grafikrekord",
-      "link": "https://www.computerbase.de/news/grafikkarten/sli-comeback-zwei-geforce-rtx-5090-brechen-den-3dmark-grafikrekord.101051/",
-      "pubDate": "31.12.2026 um 19:30 Uhr",
-      "timestamp": 1798741800.0,
-      "source": "ComputerBase",
-      "summary": "Zwei Grafikkarten in einem Gaming-PC sind längst aus der Mode gekommen. Overclocker haben Nvidias Multi-GPU-Technik SLI nach eigenen Angaben auf der G..."
-    },
-    {
-      "title": "Danke für 2026! Das PlayCentral-Team wünscht euch einen guten Rutsch",
-      "link": "https://www.playcentral.de/playcentral-silvester-2026-danke-guten-rutsch/",
-      "pubDate": "31.12.2026 um 18:00 Uhr",
-      "timestamp": 1798740000.0,
-      "source": "PlayCentral",
-      "summary": "Zum Jahreswechsel möchten wir euch für all die Gespräche, Tipps und kleinen Hinweise danken, die PlayCentral 2026 ein Stück besser gemacht haben."
-    },
-    {
-      "title": "Linux Gaming 2026: Meistgespielt auf dem Steam Deck",
-      "link": "https://www.computerbase.de/news/gaming/linux-gaming-2026-meistgespielt-auf-dem-steam-deck.101052/",
-      "pubDate": "31.12.2026 um 18:55 Uhr",
-      "timestamp": 1798739700.0,
-      "source": "ComputerBase",
-      "summary": "Manchmal offenbart ein Blick in die Steam-Statistiken interessante Dinge. Im Spielejahr 2026 haben bestimmte Spiele klar dominiert, wenn es um die Spi..."
-    },
-    {
-      "title": "NAND-Flash: Überangebot im Jahr 2027 soll Preise drücken",
-      "link": "https://www.computerbase.de/news/wirtschaft/speicherpreise-2027-trendforce-bekraeftigt-prognose-fuer-guenstigeren-flash.101050/",
-      "pubDate": "31.12.2026 um 17:45 Uhr",
-      "timestamp": 1798735500.0,
-      "source": "ComputerBase",
-      "summary": "Im Jahr 2027 sollen die Preise für NAND-Flash-Speicher allmählich wieder sinken. Diese Prognose gab TrendForce bereits Ende November ab. In der jüngst..."
-    },
-    {
-      "title": "Stalker 2: Mysteriöser Teaser deutet auf den zweiten Story-DLC für 2027 hin",
-      "link": "https://www.eurogamer.de/stalker-2-zweiter-story-dlc-2027-teaser-monolith",
-      "pubDate": "31.12.2026 um 16:21 Uhr",
-      "timestamp": 1798734100.0,
-      "source": "Eurogamer.de News",
-      "summary": "Die Entwickler von Stalker 2: Heart of Chornobyl schicken euch mit einem kleinen R&auml;tsel ins neue Jahr. In einem gut f&uuml;nfmin&uuml;tigen Video..."
-    },
-    {
-      "title": "Microsoft zeigt den letzten Xbox-Controller der Breaker-Reihe in Rot und Gold",
-      "link": "https://www.playcentral.de/xbox-controller-lunar-new-year-special-edition-rot-gold/",
-      "pubDate": "31.12.2026 um 15:45 Uhr",
-      "timestamp": 1798731900.0,
-      "source": "PlayCentral",
-      "summary": "Das goldene Steuerkreuz fällt sofort auf. Mit der Lunar New Year Special Edition vervollständigt Microsoft seine vierteilige Controller-Reihe."
-    },
-    {
-      "title": "Guild Wars Afterlife verschiebt sich, weil das Grundspiel erneut geprüft werden muss",
-      "link": "https://www.playcentral.de/guild-wars-afterlife-verschoben-altersfreigabe-charakterplatz/",
-      "pubDate": "31.12.2026 um 15:00 Uhr",
-      "timestamp": 1798729200.0,
-      "source": "PlayCentral",
-      "summary": "Für den ersten neuen DLC seit fast 20 Jahren muss eine Prüfstelle zunächst Guild Wars Reforged neu einstufen. ArenaNet verlängert den Vorbestellerraba..."
-    },
-    {
-      "title": "EndeavourOS: Triton setzt auf Wayland und wirft Desktops raus",
-      "link": "https://www.computerbase.de/news/betriebssysteme/endeavouros-triton-setzt-auf-wayland-und-wirft-desktops-raus.101049/",
-      "pubDate": "31.12.2026 um 15:57 Uhr",
-      "timestamp": 1798729020.0,
-      "source": "ComputerBase",
-      "summary": "Nahezu unverändertes Arch Linux, mit komfortablem Installer und fertig eingerichtet? Genau das bietet EndeavourOS seit Jahren und mit dem neuesten Upd..."
-    },
-    {
-      "title": "Street Fighter wird 40 – Capcom feiert vom Neujahrstag bis weit ins Jahr 2028",
-      "link": "https://www.playcentral.de/street-fighter-40-jahre-capcom-tifa-jubilaeum/",
-      "pubDate": "31.12.2026 um 14:15 Uhr",
-      "timestamp": 1798726500.0,
-      "source": "PlayCentral",
-      "summary": "Der Geburtstag von Street Fighter fällt auf den 30. August. Capcom fängt schon im Januar an zu feiern und hat auch außerhalb von Street Fighter 6 etwa..."
-    },
-    {
-      "title": "KI-Firma bedient sich ungefragt an sechs Jahren Arbeit – Gründer der Game UI Database ruft zum Widerstand auf",
-      "link": "https://www.eurogamer.de/game-ui-database-opengame-ki-screenshots",
-      "pubDate": "31.12.2026 um 14:08 Uhr",
-      "timestamp": 1798726080.0,
-      "source": "Eurogamer.de News",
-      "summary": "Sechs Jahre lang hat der britische Designer Edd Coates die Benutzeroberfl&auml;chen von Videospielen dokumentiert und die Ergebnisse seiner Arbeit kos..."
-    },
-    {
-      "title": "Dead Island 2 für Nintendo Switch 2 geleakt – Altersfreigabe in Taiwan aufgetaucht",
-      "link": "https://www.eurogamer.de/dead-island-2-nintendo-switch-2-release-leak",
-      "pubDate": "31.12.2026 um 13:33 Uhr",
-      "timestamp": 1798724030.0,
-      "source": "Eurogamer.de News",
-      "summary": "Dead Island 2 erscheint offenbar f&uuml;r die Nintendo Switch 2. In Taiwan hat das Zombie-Action-Rollenspiel von Dambuster Studios eine Altersfreigabe..."
-    },
-    {
-      "title": "Final Fantasy Tactics wird 30 – Der Regisseur des Remasters macht neugierig auf 2027",
-      "link": "https://www.playcentral.de/final-fantasy-tactics-maehiro-ausblick-2027/",
-      "pubDate": "31.12.2026 um 13:30 Uhr",
-      "timestamp": 1798723800.0,
-      "source": "PlayCentral",
-      "summary": "Zum 30. Geburtstag von Final Fantasy Tactics dürfen Fans auf Neuigkeiten hoffen. Ob sie das Remaster betreffen, lässt der Regisseur offen."
-    },
-    {
-      "title": "Analyse zeigt, wie viel Geld Path of Exile 2 damit machen soll, kostenlos zu sein",
-      "link": "https://mein-mmo.de/poe-2-einnahmen-free-to-play/",
-      "pubDate": "31.12.2026 um 12:45 Uhr",
-      "timestamp": 1798721143.0,
-      "source": "Mein-MMO",
-      "summary": "Path of Exile 2 ist aktuell eines der erfolgreichsten Spiele auf Steam. Obwohl – oder gerade weil – es kostenlos ist, soll es den Entwicklern richtig ..."
-    },
-    {
-      "title": "Switch 2 in Japan – Pokémon Pokopia liegt 2026 vor Zelda und Mario Kart",
-      "link": "https://www.playcentral.de/nintendo-switch-2-japan-download-ranking-2026-pokemon-pokopia/",
-      "pubDate": "31.12.2026 um 12:45 Uhr",
-      "timestamp": 1798721100.0,
-      "source": "PlayCentral",
-      "summary": "Nintendo hat seine japanische Jahresliste veröffentlicht. Mario Kart World landet auf Platz sieben. Auf der ersten Switch gewinnt ein Rhythmusspiel."
-    },
-    {
-      "title": "Seit zehn Jahren spiele ich während der Feiertage ein und dasselbe Spiel und es fühlt sich noch immer an wie nach Hause kommen",
-      "link": "https://mein-mmo.de/zehn-jahren-feiertage-ein-und-dasselbe-spiel-nach-hause-kommen-evergreen/",
-      "pubDate": "31.12.2026 um 12:30 Uhr",
-      "timestamp": 1798720200.0,
-      "source": "Mein-MMO",
-      "summary": "In der Zeit zwischen Weihnachten und Silvester taucht MeinMMO-Redakteur Christoph Waldboth in ein fiktives Universum ab. Der Beitrag Seit zehn Jahren ..."
     }
   ],
   "int": [
+    {
+      "title": "10 Best Sci-Fi and Fantasy TV Shows of 2026, Ranked",
+      "link": "https://www.polygon.com/best-science-fiction-fantasy-tv-shows-2026/",
+      "pubDate": "01.01.2027 um 16:00 Uhr",
+      "timestamp": 1798819221.0,
+      "source": "Polygon.com",
+      "summary": "From epic fantasy adventures to ambitious sci-fi dramas, these are the 10 best science fiction and fantasy TV shows of 2026, ranked."
+    },
+    {
+      "title": "PC Gamer crusty RPG obsessive Ted Litchfield's top 10 games of the year",
+      "link": "https://www.pcgamer.com/games/pc-gamer-crusty-rpg-obsessive-ted-litchfields-top-10-games-of-the-year/",
+      "pubDate": "01.01.2027 um 15:57 Uhr",
+      "timestamp": 1798819053.0,
+      "source": "PCGamer latest",
+      "summary": "Number six will ASTONISH you. Just kidding, it's Bloodborne."
+    },
+    {
+      "title": "2026’s Most Overlooked R-Rated Sci-Fi Thriller Is Now Streaming on HBO Max",
+      "link": "https://www.polygon.com/onslaught-2026-streaming-release-hbo-max/",
+      "pubDate": "01.01.2027 um 15:00 Uhr",
+      "timestamp": 1798815621.0,
+      "source": "Polygon.com",
+      "summary": "Director Adam Wingard's most recent horror-thriller may still find its footing."
+    },
+    {
+      "title": "The cozy game launches in January are bringing all the flavors of simulation from godly prophecies to animal villages",
+      "link": "https://www.pcgamer.com/games/new-cozy-games-january-2027/",
+      "pubDate": "01.01.2027 um 15:00 Uhr",
+      "timestamp": 1798815600.0,
+      "source": "PCGamer latest",
+      "summary": "Run a restaurant, become a priestess, and restore ships from the bottom of the sea. It's sims all the way down this month."
+    },
+    {
+      "title": "How to Join the Vindictus: Defying Fate Open Beta Test",
+      "link": "https://www.polygon.com/vindictus-defying-fate-open-beta-details/",
+      "pubDate": "01.01.2027 um 14:30 Uhr",
+      "timestamp": 1798813821.0,
+      "source": "Polygon.com",
+      "summary": "PC and PS5 players can dive into Vindictus: Defying Fate via its open beta test, starting on January 6, 2027."
+    },
+    {
+      "title": "BG3's Romances Finally Get a Fan-Demanded Update After 3 Years",
+      "link": "https://www.polygon.com/baldurs-gate-3-romance-mod-romantic-pursuits/",
+      "pubDate": "01.01.2027 um 14:00 Uhr",
+      "timestamp": 1798812021.0,
+      "source": "Polygon.com",
+      "summary": "Romantic Pursuits lets you share a bedroll with your Baldur’s Gate 3 partner during long rests, with approval checks and new companion lines."
+    },
+    {
+      "title": "Final Fantasy Resonance Map and Guide: Your 100% Completion Companion",
+      "link": "https://www.ign.com/articles/final-fantasy-resonance-map-and-guide-your-100-completion-companion",
+      "pubDate": "01.01.2027 um 14:00 Uhr",
+      "timestamp": 1798812000.0,
+      "source": "IGN All",
+      "summary": ""
+    },
+    {
+      "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
+      "link": "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/",
+      "pubDate": "01.01.2027 um 14:00 Uhr",
+      "timestamp": 1798812000.0,
+      "source": "PCGamer latest",
+      "summary": "Josh is going off on one about MUDs again, lads."
+    },
+    {
+      "title": "Does gaming finally have its own D.B. Cooper? After 4 months and numerous brazen leaks, Cyberleek remains anonymous and at large",
+      "link": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
+      "pubDate": "01.01.2027 um 14:00 Uhr",
+      "timestamp": 1798812000.0,
+      "source": "PCGamer latest",
+      "summary": "I didn't think Cyberleek would elude capture this long, and now I'm wondering if they're actually going to get away with it."
+    },
+    {
+      "title": "Legend of Zelda Nintendo Switch 2 stock is on its way this month, here's where to buy the special edition handheld",
+      "link": "https://www.gamesradar.com/hardware/legend-of-zelda-nintendo-switch-2-stock-is-on-its-way-this-month-heres-where-to-buy-the-special-edition-handheld/",
+      "pubDate": "01.01.2027 um 13:00 Uhr",
+      "timestamp": 1798808400.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "Legend of Zelda Nintendo Switch 2 restocks are heading our way this month, so it's time to get your retailer priorities sorted and work out where's be..."
+    },
+    {
+      "title": "Where to start with Magic: The Gathering: Everything a beginner needs to begin playing MTG",
+      "link": "https://www.gamesradar.com/tabletop-gaming/where-to-start-with-magic-the-gathering-everything-a-beginner-needs-to-begin-playing-mtg/",
+      "pubDate": "01.01.2027 um 12:00 Uhr",
+      "timestamp": 1798804800.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "Our expert has a quick and easy guide on where to start with Magic: The Gathering, with advice on accessories and game modes to try"
+    },
+    {
+      "title": "The 50 Most Anticipated Games of 2027",
+      "link": "https://www.polygon.com/most-anticipated-games-2027/",
+      "pubDate": "01.01.2027 um 11:00 Uhr",
+      "timestamp": 1798801221.0,
+      "source": "Polygon.com",
+      "summary": "The most anticipated games of 2027 include new AAA hits like God of War Laufey and FF7 Revelation in addition to plenty of breakout indies."
+    },
+    {
+      "title": "Creative XF1 review: \"A studio-looking speaker but at half the price and size\"",
+      "link": "https://www.gamesradar.com/hardware/desktop-pc/creative-xf1-review/",
+      "pubDate": "01.01.2027 um 11:00 Uhr",
+      "timestamp": 1798801200.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "These speakers are a space-saving, sophisticated masterclass with only a few sub-standard details."
+    },
+    {
+      "title": "The final RPS Christmas Cracker 2026",
+      "link": "https://www.rockpapershotgun.com/the-final-rps-christmas-cracker-2026",
+      "pubDate": "01.01.2027 um 10:00 Uhr",
+      "timestamp": 1798797600.0,
+      "source": "Rock Paper Shotgun News",
+      "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its ..."
+    },
+    {
+      "title": "37 Years Later, 'Calvin and Hobbes' Still Has the Perfect Response to New Year’s Resolutions",
+      "link": "https://www.polygon.com/calvin-and-hobbes-new-years-resolutions/",
+      "pubDate": "01.01.2027 um 09:00 Uhr",
+      "timestamp": 1798794020.0,
+      "source": "Polygon.com",
+      "summary": "Two classic Calvin and Hobbes comics from 1989 reveal Bill Watterson’s hilariously cynical take on New Year’s resolutions."
+    },
+    {
+      "title": "Robert Eggers breaks down the most disturbing scene in Werwulf: \"You need to see a glimpse of it\"",
+      "link": "https://www.gamesradar.com/entertainment/horror-movies/robert-eggers-breaks-down-the-most-disturbing-scene-in-werwulf-and-when-he-knows-where-to-draw-the-line-you-need-to-see-a-glimpse-of-it/",
+      "pubDate": "01.01.2027 um 08:00 Uhr",
+      "timestamp": 1798790400.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "Exclusive: Robert Eggers explains why he chose to include the darkest scene in new movie Werwulf, and why he chose to shoot it that way"
+    },
+    {
+      "title": "Robert Eggers' research into medieval werewolf lore led him to explore \"childhood trauma\" and \"shame\" in Werwulf",
+      "link": "https://www.gamesradar.com/entertainment/horror-movies/robert-eggers-research-into-medieval-werewolf-lore-led-him-to-explore-childhood-trauma-and-immense-shame-in-werwulf-i-was-reading-between-the-lines/",
+      "pubDate": "01.01.2027 um 08:00 Uhr",
+      "timestamp": 1798790400.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "Exclusive | Werwulf director Robert Eggers explains where the protagonist's dark childhood background came from, and how it was influenced by werewolf..."
+    },
     {
       "title": "10 Perfect 'Peanuts' Comics to Help You Ring in the New Year",
       "link": "https://www.polygon.com/best-peanuts-new-years-day-comics/",
@@ -153,142 +289,6 @@
       "timestamp": 1798779622.0,
       "source": "Polygon.com",
       "summary": "Celebrate New Year’s Day with 10 classic Peanuts comics from Charles Schulz, starring Snoopy, Charlie Brown, Lucy, and the rest of the gang."
-    },
-    {
-      "title": "Eye of Sauron and The One Ring location in Fortnite Infinite Season 1",
-      "link": "https://www.polygon.com/fortnite-infinite-eye-sauron-one-ring-location-live-event/",
-      "pubDate": "31.12.2026 um 22:05 Uhr",
-      "timestamp": 1798754732.0,
-      "source": "Polygon.com",
-      "summary": "The Eye of Sauron greets you for the new year in Fortnite Infinite Season 1, but it also points to almighty and precious One Ring."
-    },
-    {
-      "title": "The Video Games We Played the Most in 2026",
-      "link": "https://www.polygon.com/most-played-video-games-2026-hours/",
-      "pubDate": "31.12.2026 um 22:00 Uhr",
-      "timestamp": 1798754421.0,
-      "source": "Polygon.com",
-      "summary": "They might not all be the newest games out there, but these are the ones we truly could not get enough of in 2026"
-    },
-    {
-      "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
-      "link": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
-      "pubDate": "31.12.2026 um 22:00 Uhr",
-      "timestamp": 1798754400.0,
-      "source": "PCGamer latest",
-      "summary": "Thick as Thieves will live on through the community."
-    },
-    {
-      "title": "Look Back Review",
-      "link": "https://www.ign.com/articles/look-back-live-action-review",
-      "pubDate": "31.12.2026 um 21:47 Uhr",
-      "timestamp": 1798753638.0,
-      "source": "IGN All",
-      "summary": "Hirokazu Kore-eda adapts Chainsaw Man artist Tatsuki Fujimoto’s most delicate work into a warm hug of a live-action feature film."
-    },
-    {
-      "title": "Baywatch Revival Episode 1 — 'Lost Girl' Review",
-      "link": "https://www.ign.com/articles/baywatch-revival-episode-1-lost-girl-review",
-      "pubDate": "31.12.2026 um 21:23 Uhr",
-      "timestamp": 1798752189.0,
-      "source": "IGN All",
-      "summary": "The new Baywatch knows why you’d be watching the new Baywatch, earnestly and amusingly delivering a new generation of oh-so beautiful and oh-so heroic..."
-    },
-    {
-      "title": "Ace Combat 8: Wings of Theve succeeds, in part, because it sticks to \"three basic concepts\" that are \"vital to the series\"",
-      "link": "https://www.gamesradar.com/games/action/ace-combat-8-wings-of-theve-succeeds-in-part-because-it-sticks-to-three-basic-concepts-that-are-vital-to-the-series/",
-      "pubDate": "31.12.2026 um 21:00 Uhr",
-      "timestamp": 1798750800.0,
-      "source": "Latest from GamesRadar+",
-      "summary": "Year in Review 2026 | According to director Kazutoki Kono and producer Manabu Shimomoto, anyway"
-    },
-    {
-      "title": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
-      "link": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
-      "pubDate": "31.12.2026 um 20:43 Uhr",
-      "timestamp": 1798749817.0,
-      "source": "PCGamer latest",
-      "summary": "Eric Berger thinks the world needs more survival action games and he's not wrong."
-    },
-    {
-      "title": "The Lisen 6,800mAh Power Bank and Wall Charger Duo Drops to Just $19.99 With Amazon Coupon",
-      "link": "https://www.ign.com/articles/lisen-power-bank-and-wall-charger-duo-deal-december-2026",
-      "pubDate": "31.12.2026 um 20:40 Uhr",
-      "timestamp": 1798749600.0,
-      "source": "IGN All",
-      "summary": "Power bank, wall charger, and USB cable all in one device."
-    },
-    {
-      "title": "The Witcher 3 Director Spent 14 years in Geralt's World. His New RPG Needed To Get away from It",
-      "link": "https://www.polygon.com/blood-dawnwalker-director-witcher-3-geralt-interview/",
-      "pubDate": "31.12.2026 um 20:30 Uhr",
-      "timestamp": 1798749021.0,
-      "source": "Polygon.com",
-      "summary": "The Blood of Dawnwalker's director spoke with Polygon about creating a new series and life after The Witcher 3."
-    },
-    {
-      "title": "59 Years Later, Captain Kirk’s Funniest ‘Star Trek’ Episode Is Still a Sci-Fi Classic",
-      "link": "https://www.polygon.com/star-trek-trouble-with-tribbles-59th-anniversary/",
-      "pubDate": "31.12.2026 um 19:30 Uhr",
-      "timestamp": 1798745422.0,
-      "source": "Polygon.com",
-      "summary": "Star Trek’s “The Trouble with Tribbles” turns 59 this year, and William Shatner’s comedic performance as Captain Kirk remains as entertaining as ever."
-    },
-    {
-      "title": "5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026",
-      "link": "https://www.polygon.com/steam-best-selling-top-played-2026-analysis/",
-      "pubDate": "31.12.2026 um 19:25 Uhr",
-      "timestamp": 1798745118.0,
-      "source": "Polygon.com",
-      "summary": "Valve's best-selling games of 2026 charts illuminate unexpected trends for AI games, sport titles, and even GTA 6's PC port."
-    },
-    {
-      "title": "Planning a Trip for 2027? Maya Mobile’s Helpful eSIM Plans Now Can Cater to Single-Destination Trips",
-      "link": "https://www.ign.com/articles/maya-mobile-esim-plan-now-caters-to-single-destination-trips",
-      "pubDate": "31.12.2026 um 19:10 Uhr",
-      "timestamp": 1798744200.0,
-      "source": "IGN All",
-      "summary": "One country, extra savings."
-    },
-    {
-      "title": "Snap’s SPECS AR Glasses Have Landed: Here’s What You Should Know",
-      "link": "https://www.ign.com/articles/snaps-specs-ar-glasses-have-landed-heres-what-you-should-know",
-      "pubDate": "31.12.2026 um 19:10 Uhr",
-      "timestamp": 1798744200.0,
-      "source": "IGN All",
-      "summary": "A new form of computing is here."
-    },
-    {
-      "title": "The Baseus 20,000mAh 100W Power Bank With Dual USB-C Cables Drops to Just $33.29",
-      "link": "https://www.ign.com/articles/baseus-20000mah-100w-power-bank-deal-december-2026",
-      "pubDate": "31.12.2026 um 19:10 Uhr",
-      "timestamp": 1798744200.0,
-      "source": "IGN All",
-      "summary": "High capacity and high output at an affordable price."
-    },
-    {
-      "title": "Anti-Piracy Measure Reportedly Morphs Cutesy New Ant Colony Sim Into A Horror Game With Multiple Endings",
-      "link": "https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289",
-      "pubDate": "31.12.2026 um 19:00 Uhr",
-      "timestamp": 1798743614.0,
-      "source": "Kotaku",
-      "summary": "The pirated version of the Steam indie game Antopolis: The Ant Colony Simulator sounds like something straight out of a creepypasta"
-    },
-    {
-      "title": "Save 50% Off a 1-Year Paramount+ Premium (Ad-Free) Subscription With This Limited Time Coupon Code",
-      "link": "https://www.ign.com/articles/paramount-plus-subscription-deal-december-2026",
-      "pubDate": "31.12.2026 um 19:00 Uhr",
-      "timestamp": 1798743600.0,
-      "source": "IGN All",
-      "summary": "Catch up on the complete first season of Avatar: Seven Havens."
-    },
-    {
-      "title": "The Beginner-Friendly Bambu Lab A1 Combo Multi-Color 3D Printer Drops to $360 at Best Buy",
-      "link": "https://www.ign.com/articles/bambu-lab-a1-3d-printer-deal-december-2026",
-      "pubDate": "31.12.2026 um 19:00 Uhr",
-      "timestamp": 1798743600.0,
-      "source": "IGN All",
-      "summary": "Pick up a new skill as part of your New Year's resolutions."
     }
   ],
   "sim": [
