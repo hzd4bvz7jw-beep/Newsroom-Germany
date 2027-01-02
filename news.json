@@ -1,6 +1,78 @@
 {
   "de": [
     {
+      "title": "Weil ich auf einen Kollegen gehört habe, bin ich jetzt John Wick in einem Sci-Fi-Shooter",
+      "link": "https://mein-mmo.de/starker-steam-shooter-cyber-john-wick/",
+      "pubDate": "02.01.2027 um 11:00 Uhr",
+      "timestamp": 1798887600.0,
+      "source": "Mein-MMO",
+      "summary": "Dank der Empfehlung eines Kollegen ist MeinMMO-Redakteur Nikolas Hernes auf einen starken Sci-Fi-Shooter gestoßen. Der Beitrag Weil ich auf einen Koll..."
+    },
+    {
+      "title": "Xbox-CEO Asha Sharma sieht für 2027 eine große Rolle von KI in der Videospielentwicklung",
+      "link": "https://www.eurogamer.de/xbox-asha-sharma-ki-superintelligenz-2027",
+      "pubDate": "02.01.2027 um 10:39 Uhr",
+      "timestamp": 1798886360.0,
+      "source": "Eurogamer.de News",
+      "summary": "In einem Social-Media-Post zum Jahreswechsel hat die Gesch&auml;ftsf&uuml;hrerin von Xbox, Asha Sharma, ihre Gedanken zur Weiterentwicklung der Indust..."
+    },
+    {
+      "title": "Vor 27 Jahren musste Disney 3,4 Millionen VHS zurückrufen, weil sich eine nackte Frau im Film versteckte",
+      "link": "https://mein-mmo.de/anstoessiges-bild-in-disney-film-versteckt/",
+      "pubDate": "02.01.2027 um 10:00 Uhr",
+      "timestamp": 1798884000.0,
+      "source": "Mein-MMO",
+      "summary": "Disney gilt als familienfreundliches Unternehmen, aber 1999 musste das Studio einen Film zurückrufen, wegen einem versteckten Bild. Der Beitrag Vor 27..."
+    },
+    {
+      "title": "NZXT H7 RGB+ im Test: Drei Glaselemente für ein RGB-Halleluja",
+      "link": "https://www.computerbase.de/artikel/gehaeuse/nzxt-h7-rgb-test.100783/",
+      "pubDate": "02.01.2027 um 10:00 Uhr",
+      "timestamp": 1798880400.0,
+      "source": "ComputerBase",
+      "summary": "Mit dem H7 RGB+ setzt NZXT auf eine besonders auffällige Präsentation der verbauten Hardware. Gebogenes Glas, Reverse-Lüfter und eine umfangreiche RGB..."
+    },
+    {
+      "title": "WoW Forever Quiz: Wie gut kennt ihr Blizzards MMORPG?",
+      "link": "https://mein-mmo.de/wow-forever-quiz-wie-gut-kennt-ihr-blizzards-mmorpg/",
+      "pubDate": "02.01.2027 um 09:00 Uhr",
+      "timestamp": 1798880400.0,
+      "source": "Mein-MMO",
+      "summary": "In unserem Quiz erfahrt ihr, wie es um euer Wissen rund um WoW Forever steht. Seid ihr ein hausgemachter Noob oder waschechter Forever-Freak? Der Beit..."
+    },
+    {
+      "title": "Ocarina of Time ist leicht wie ein Kinderspiel, aber die Story ist so düster",
+      "link": "https://mein-mmo.de/zelda-ocarina-of-time-so-finster/",
+      "pubDate": "02.01.2027 um 08:00 Uhr",
+      "timestamp": 1798876800.0,
+      "source": "Mein-MMO",
+      "summary": "MeinMMO-Dämon Cortyn hat das neuste Zelda durchgezockt. Erst dabei kam die Erinnerung zurück, wie finster das Schicksal von Link ist. Der Beitrag Ocar..."
+    },
+    {
+      "title": "Im Test vor 15 Jahren: Star Wars The Old Republic wollte WoW vom Thron stoßen",
+      "link": "https://www.computerbase.de/news/gaming/im-test-vor-15-jahren-star-wars-the-old-republic-wollte-wow-vom-thron-stossen.101055/",
+      "pubDate": "02.01.2027 um 08:00 Uhr",
+      "timestamp": 1798873200.0,
+      "source": "ComputerBase",
+      "summary": "Star Wars: The Old Republic galt im Dezember 2011 als einer der aussichtsreichsten Konkurrenten für World of Warcraft. Im Test vor 15 Jahren überzeugt..."
+    },
+    {
+      "title": "7 Bösewichte aus Animes, die eigentlich Gutes im Sinn haben",
+      "link": "https://mein-mmo.de/7-boesewichte-animes-recht-meinmmo-classic-evergreen/",
+      "pubDate": "02.01.2027 um 07:00 Uhr",
+      "timestamp": 1798873200.0,
+      "source": "Mein-MMO",
+      "summary": "Viele Bösewichte machen es unseren liebsten Anime-Helden schwer. Doch es gibt auch Schurken, deren Beweggründe wir nachvollziehen können. Der Beitrag ..."
+    },
+    {
+      "title": "Pokémon Go: Community Day Classic mit Geckarbor startet heute – alle Boni und Infos",
+      "link": "https://www.eurogamer.de/pokemon-go-community-day-classic-geckarbor",
+      "pubDate": "02.01.2027 um 06:30 Uhr",
+      "timestamp": 1798871400.0,
+      "source": "Eurogamer.de News",
+      "summary": "Zum Start ins neue Jahr erwartet euch auch schon der erste Community Day Classic in Pok&eacute;mon Go. Im Mittelpunkt steht heute von 14 bis 17 Uhr da..."
+    },
+    {
       "title": "Nach Microslop: Wie Microsoft Windows 11 verbessert hat. Und wo es hakt",
       "link": "https://www.computerbase.de/news/betriebssysteme/design-ki-kontenzwang-wo-microsoft-windows-11-verbessert-hat-und-wo-es-hakt.101057/",
       "pubDate": "01.01.2027 um 17:30 Uhr",
@@ -71,120 +143,80 @@
       "timestamp": 1798803231.0,
       "source": "PlayCentral",
       "summary": "Bei GOG bleibt euch für Anna’s Quest nur noch bis Samstag Zeit. Für den nächsten Banküberfall mit eurer Crew gibt euch Epic ein paar Tage mehr."
-    },
-    {
-      "title": "Die lustigste Folge von „Star Trek“ gilt auch nach 59 Jahren noch als eine Glanzleistung der Serie",
-      "link": "https://mein-mmo.de/lustige-folge-star-trek-original-tribbles/",
-      "pubDate": "01.01.2027 um 11:33 Uhr",
-      "timestamp": 1798803206.0,
-      "source": "Mein-MMO",
-      "summary": "Vor 59 Jahren erschien eine Folge zu Stark Trek, die bis heute als einer der besten der Serie gilt: Die Tribbles sorgten für Chaos. Der Beitrag Die lu..."
-    },
-    {
-      "title": "Twitch-Wüterich von LoL verpasste Faker Kulturshock, fütterte ihn mit 5000-Kalorien-Burger",
-      "link": "https://mein-mmo.de/twitch-wueterich-von-lol-verpasste-faker-kulturshock/",
-      "pubDate": "01.01.2027 um 11:00 Uhr",
-      "timestamp": 1798801200.0,
-      "source": "Mein-MMO",
-      "summary": "Tyler1 und Faker könnten verschiedener nicht sein, doch vor 6 Jahren trafen sie sich zum Essen mit extremen Kalorien. Der Beitrag Twitch-Wüterich von ..."
-    },
-    {
-      "title": "5 Fehler, die jeder schon mal in Survival-Spielen gemacht hat",
-      "link": "https://mein-mmo.de/survival-spiele-fehler/",
-      "pubDate": "01.01.2027 um 10:00 Uhr",
-      "timestamp": 1798797600.0,
-      "source": "Mein-MMO",
-      "summary": "Es gibt Fehler, die jeder schon mal in Survival-Spielen gemacht hat. Hier sind fünf besonders gemeine Fallstricke.  Der Beitrag 5 Fehler, die jeder sc..."
-    },
-    {
-      "title": "Ein Spiel zeigt geade, wie ein guter Kopierschutz funktioniert: Es verwandelt sich in ein Horrorspiel mit 7 Akten, 3 Enden und Jumpscares",
-      "link": "https://mein-mmo.de/spiel-kopierschutz-verwandelt-horrorspiel-steam/",
-      "pubDate": "01.01.2027 um 09:37 Uhr",
-      "timestamp": 1798796259.0,
-      "source": "Mein-MMO",
-      "summary": "Ein Kopierschutz ist jetzt besonders originell: Denn er verwandelt eine Ameisensimulation in ein Horror-Spiel mit eigener Story. Der Beitrag Ein Spiel..."
-    },
-    {
-      "title": "Die Entwickler von Queen’s Domain wollen keine Fortsetzung und liebäugeln mit einem Spiel im Stil von Resident Evil",
-      "link": "https://www.eurogamer.de/queens-domain-2-entwickler-resident-evil-survival-action",
-      "pubDate": "01.01.2027 um 09:31 Uhr",
-      "timestamp": 1798795890.0,
-      "source": "Eurogamer.de News",
-      "summary": "Wenn sich das Rollenspiel eines gerade einmal zwei Mann starken Entwicklerstudios innerhalb von sieben Wochen mehr als eine halbe Million Mal verkauft..."
-    },
-    {
-      "title": "Thick as Thieves wird Open Source – das letzte Lebenszeichen der Entwickler um Deus-Ex-Schöpfer Warren Spector?",
-      "link": "https://www.eurogamer.de/thick-as-thieves-open-source-quellcode-github-warren-spector",
-      "pubDate": "01.01.2027 um 09:18 Uhr",
-      "timestamp": 1798795090.0,
-      "source": "Eurogamer.de News",
-      "summary": "Rund sieben Monate nach der Ver&ouml;ffentlichung von Thick as Thieves hat OtherSide Entertainment den Quellcode des Schleichspiels auf GitHub ver&oum..."
-    },
-    {
-      "title": "Linux-Jahresrückblick 2026: Gaming-Leistung, Steam Machine, Fortnite & Anti-Cheat",
-      "link": "https://www.computerbase.de/artikel/betriebssysteme/linux-jahresrueckblick-2026.100925/",
-      "pubDate": "01.01.2027 um 10:00 Uhr",
-      "timestamp": 1798794000.0,
-      "source": "ComputerBase",
-      "summary": "Auch 2026 ist wieder viel rund um Linux geschehen. Wir werfen einen Blick auf die Meilensteine des freien Betriebssystems mit Community-Bezug. Darunte..."
-    },
-    {
-      "title": "Welche MMOs sterben 2027? Für 5 Spiele könnte es eng werden",
-      "link": "https://mein-mmo.de/mmos-sterben-2027-vorhersage/",
-      "pubDate": "01.01.2027 um 09:00 Uhr",
-      "timestamp": 1798794000.0,
-      "source": "Mein-MMO",
-      "summary": "MeinMMO-Redakteurin Jasmin führt eine ausgelassene Tradition wieder fort. Sie sagt vorher, welche MMOs in 2027 sterben werden.  Der Beitrag Welche MMO..."
-    },
-    {
-      "title": "Nützliches Tool für Path of Exile 2 entpuppt sich als Malware und klaut eure Zugangsdaten von Steam",
-      "link": "https://mein-mmo.de/nutzliches-tool-path-of-exile-2-malware-klaut-zugangsdaten/",
-      "pubDate": "01.01.2027 um 08:25 Uhr",
-      "timestamp": 1798791904.0,
-      "source": "Mein-MMO",
-      "summary": "Ein beliebtes und erfolgreiches Spiel wie Path of Exile 2 lockt auch Betrüger an. In einem angeblich hilfreichem Tool versteckt sich Malware. Der Beit..."
     }
   ],
   "int": [
     {
-      "title": "New Doom Team Game and Wolfenstein 3 Are Officially Coming From Xbox",
-      "link": "https://www.polygon.com/wolfenstein-3-doom-new-xbox-games/",
-      "pubDate": "02.01.2027 um 02:30 Uhr",
-      "timestamp": 1798857020.0,
+      "title": "Karl Urban’s R-Rated 116-Minute Action Fantasy Officially Lands on Prime Video",
+      "link": "https://www.polygon.com/mortal-kombat-2-streaming-hbo-max-prime-video/",
+      "pubDate": "02.01.2027 um 11:00 Uhr",
+      "timestamp": 1798887620.0,
       "source": "Polygon.com",
-      "summary": "id Software and MachineGames are working on new games for Xbox, including a proper Wolfenstein 3."
+      "summary": "Mortal Kombat II stars Karl Urban as Johnny Cage, recapturing the campy fun of ’90s video game adaptations. It's now streaming on Prime Video."
     },
     {
-      "title": "Pokémon Go Treecko Community Day Classic guide",
-      "link": "https://www.polygon.com/pokemon-go-treecko-community-day-classic-sceptile-moveset/",
-      "pubDate": "02.01.2027 um 02:01 Uhr",
-      "timestamp": 1798855281.0,
-      "source": "Polygon.com",
-      "summary": "Here's everything you need to know about Pokémon Go's Treecko Community Day Classic event, including Sceptile's best moveset and the event bonuses."
+      "title": "When the PS5 is costing PC money, when should you consider a gaming PC in 2027 instead?",
+      "link": "https://www.gamesradar.com/hardware/desktop-pc/when-the-ps5-is-costing-pc-money-when-should-you-consider-a-gaming-pc-instead/",
+      "pubDate": "02.01.2027 um 11:00 Uhr",
+      "timestamp": 1798887600.0,
+      "source": "Latest from GamesRadar+",
+      "summary": "The PS5 is inflated and very hard to find in stock right now, so at what point should you just bite the bullet on a gaming PC? Our hardware expert wei..."
     },
     {
-      "title": "Every Free Game on Steam Right Now (Jan. 1-7)",
-      "link": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-jan-1-7/",
-      "pubDate": "01.01.2027 um 22:00 Uhr",
-      "timestamp": 1798840821.0,
+      "title": "5 Best Gothic Horror Movies To Binge This Winter",
+      "link": "https://www.polygon.com/gothic-horror-movies-binge-winter/",
+      "pubDate": "02.01.2027 um 10:52 Uhr",
+      "timestamp": 1798887140.0,
       "source": "Polygon.com",
-      "summary": "Check out the free games you can try out this week across all digital platforms."
+      "summary": "Stories about grief, obsession, madness, and devotion."
     },
     {
-      "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (January 1 – 3)",
-      "link": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-january-1-3/",
-      "pubDate": "01.01.2027 um 22:00 Uhr",
-      "timestamp": 1798840821.0,
+      "title": "68 Years Ago, 'Peanuts' Delivered Its Most Ruthless Take on New Year’s Resolutions",
+      "link": "https://www.polygon.com/peanuts-comics-lucy-new-years/",
+      "pubDate": "02.01.2027 um 09:00 Uhr",
+      "timestamp": 1798880420.0,
       "source": "Polygon.com",
-      "summary": "In this week's streaming movie column, there's one of the biggest blockbusters of the year, an underwatched action-thriller, and a polarizing drama."
+      "summary": "From Dec. 29, 1958 until Jan. 3, 1959, Charles Schulz’s PEanuts comic featured a hilarious series starring Lucy handing each of her friends a list of"
     },
     {
-      "title": "8 New TV Shows to Watch This Weekend on Netflix, Paramount, and Peacock (January 1 – 3)",
-      "link": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-january-1-3/",
-      "pubDate": "01.01.2027 um 21:00 Uhr",
-      "timestamp": 1798837221.0,
+      "title": "James Cameron’s R-Rated 137-Minute Sci-Fi Action Masterpiece Officially Lands on Peacock",
+      "link": "https://www.polygon.com/aliens-james-cameron-peacock-streaming/",
+      "pubDate": "02.01.2027 um 04:47 Uhr",
+      "timestamp": 1798865276.0,
       "source": "Polygon.com",
-      "summary": "In this week's TV column, there's an intriguing doppelganger thriller, the return of a beloved police procedural, and more."
+      "summary": "James Cameron’s 1986 film Aliens is now on Peacock. Watch it and relive the epic final battle with the alien queen."
+    },
+    {
+      "title": "Ryan Gosling’s R-Rated 164-Minute Sci-Fi Flop Officially Lands on Netflix",
+      "link": "https://www.polygon.com/blade-runner-2049-streaming-netflix-january-2027/",
+      "pubDate": "02.01.2027 um 04:28 Uhr",
+      "timestamp": 1798864111.0,
+      "source": "Polygon.com",
+      "summary": "Ryan Gosling and Harrison Ford’s Blade Runner 2049 struggled in theaters but found a second life on streaming. Now, Denis Villeneuve’s sci-fi epic is"
+    },
+    {
+      "title": "5 Classic Nintendo Games That Are So Good They Never Need a Remake",
+      "link": "https://www.polygon.com/classic-nintendo-games-no-remakes/",
+      "pubDate": "02.01.2027 um 04:07 Uhr",
+      "timestamp": 1798862837.0,
+      "source": "Polygon.com",
+      "summary": "Remakes and remasters are all the rage, but five classics from Nintendo are good enough that no one ever needs to bother trying to improve them."
+    },
+    {
+      "title": "10 Years Later, J.J. Abrams' Near-Perfect Space Sci-Fi is Officially Free to Stream",
+      "link": "https://www.polygon.com/star-trek-beyond-streaming-tubi-january-2027/",
+      "pubDate": "02.01.2027 um 04:03 Uhr",
+      "timestamp": 1798862615.0,
+      "source": "Polygon.com",
+      "summary": "There are plenty of 'Star Trek' films to watch. But there is one that stands apart as one of the best and it is now streaming on Tubi!"
+    },
+    {
+      "title": "A Ridiculous Weather-Related Bug Helped Define the Combat in Mewgenics",
+      "link": "https://www.polygon.com/mewgenics-radical-rat-rain-bug-combat/",
+      "pubDate": "02.01.2027 um 03:17 Uhr",
+      "timestamp": 1798859843.0,
+      "source": "Polygon.com",
+      "summary": "Edmund McMillen and Tyler Glaiel explain how a rain bug left Mewgenics’ Radical Rat boss with nothing to throw, and what it taught them."
     },
     {
       "title": "Today Only: Snag a 512GB SanDisk Memory Card for Switch 2 for Just $69.99",
@@ -193,14 +225,6 @@
       "timestamp": 1798830600.0,
       "source": "IGN All",
       "summary": "Make room for more games in 2027 without breaking the bank."
-    },
-    {
-      "title": "3 Underrated Sci-Fi Movies on Netflix That Are 10/10 Masterpieces",
-      "link": "https://www.polygon.com/3-sci-fi-masterpieces-netflix-watch-january-2027/",
-      "pubDate": "01.01.2027 um 19:00 Uhr",
-      "timestamp": 1798830021.0,
-      "source": "Polygon.com",
-      "summary": "A time-traveling hitman, a city-leveling monster, and a hungry UFO: stream these three sci-fi masterpieces on Netflix in January 2027."
     },
     {
       "title": "Dying is an inevitable part of games - but when it happens so often, how can devs make it have an impact?",
@@ -227,14 +251,6 @@
       "summary": "And since it's Skyblivion, there's also over 30 minutes of new footage to gawk at."
     },
     {
-      "title": "‘Dracula,’ ‘Frankenstein,’ and More Classics Officially Enter the Public Domain in 2027",
-      "link": "https://www.polygon.com/public-domain-list-2027/",
-      "pubDate": "01.01.2027 um 17:00 Uhr",
-      "timestamp": 1798822822.0,
-      "source": "Polygon.com",
-      "summary": "Discover the movies, books, and characters entering the U.S. public domain in 2027, including the 1931 films Dracula and Frankenstein."
-    },
-    {
       "title": "Mattel Reveals an Epic Lineup of DC Comics Figures for 2027",
       "link": "https://www.ign.com/articles/mattel-reveals-an-epic-lineup-of-dc-comics-figures-for-2027",
       "pubDate": "01.01.2027 um 17:00 Uhr",
@@ -249,14 +265,6 @@
       "timestamp": 1798821900.0,
       "source": "IGN All",
       "summary": "It’s a new year with plenty of new savings to take advantage of."
-    },
-    {
-      "title": "10 Best Sci-Fi and Fantasy TV Shows of 2026, Ranked",
-      "link": "https://www.polygon.com/best-science-fiction-fantasy-tv-shows-2026/",
-      "pubDate": "01.01.2027 um 16:00 Uhr",
-      "timestamp": 1798819221.0,
-      "source": "Polygon.com",
-      "summary": "From epic fantasy adventures to ambitious sci-fi dramas, these are the 10 best science fiction and fantasy TV shows of 2026, ranked."
     },
     {
       "title": "PC Gamer crusty RPG obsessive Ted Litchfield's top 10 games of the year",
@@ -281,17 +289,17 @@
       "timestamp": 1798812000.0,
       "source": "IGN All",
       "summary": ""
-    },
-    {
-      "title": "EverQuest Legends and WoW: Forever won over this MMO hater by recalling the best parts of MUDs",
-      "link": "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/",
-      "pubDate": "01.01.2027 um 14:00 Uhr",
-      "timestamp": 1798812000.0,
-      "source": "PCGamer latest",
-      "summary": "Josh is going off on one about MUDs again, lads."
     }
   ],
   "sim": [
+    {
+      "title": "How a Fiat Multipla became Clutch’s unlikely star car",
+      "link": "https://traxion.gg/how-a-fiat-multipla-became-clutchs-unlikely-star-car/",
+      "pubDate": "02.01.2027 um 06:00 Uhr",
+      "timestamp": 1798869600.0,
+      "source": "Traxion.GG",
+      "summary": "Maverick Games explains how it’s curating Clutch’s car roster for automotive enthusiasts. The post How a Fiat Multipla became Clutch’s unlikely star c..."
+    },
     {
       "title": "Ranked: The 10 greatest fictional racing cars in gaming",
       "link": "https://traxion.gg/ranked-the-10-greatest-fictional-racing-cars-in-gaming/",
@@ -411,14 +419,6 @@
       "timestamp": 1798476888.0,
       "source": "Traxion.GG",
       "summary": "The purported rally simulation arrives with an extensive damage system on 15th February 2027. The post CarX Rally jumps into PC early access February ..."
-    },
-    {
-      "title": "Ranked: Top 10 Ridge Racer games of all time",
-      "link": "https://traxion.gg/ranked-top-10-ridge-racer-games-of-all-time/",
-      "pubDate": "28.12.2026 um 06:00 Uhr",
-      "timestamp": 1798437600.0,
-      "source": "Traxion.GG",
-      "summary": "What’s the best game in Ridge Racer’s 16-strong list of racing classics? The post Ranked: Top 10 Ridge Racer games of all time appeared first on Traxi..."
     },
     {
       "title": "You Can Build a Complete Sim Racing Rig for Under $900 This Week",
